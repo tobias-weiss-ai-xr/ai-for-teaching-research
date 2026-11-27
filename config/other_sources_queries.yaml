@@ -11,6 +11,10 @@
   query: adaptive personalized learning AI
   category: adaptive-learning
   subcategory_hint: application
+- source: crossref
+  query: AI education ethics fairness
+  category: ethics
+  subcategory_hint: theory
 - source: europepmc
   query: learning analytics student model
   category: learning-analytics

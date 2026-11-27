@@ -78,6 +78,12 @@ arxiv_queries:
     category: learning-analytics
   - query: 'cat:cs.HC AND (abs:"teacher support" OR abs:"classroom analytics")'
     category: teacher-support
+  - query: 'cat:cs.CY AND (abs:"AI education" AND (abs:"ethics" OR abs:"fairness" OR abs:"bias" OR abs:"privacy"))'
+    category: ethics
+  - query: 'cat:cs.HC AND (abs:"teacher" AND (abs:"AI" OR abs:"assistant" OR abs:"support"))'
+    category: teacher-support
+  - query: 'cat:cs.CL AND (abs:"automated grading" OR abs:"automated feedback" OR abs:"assessment")'
+    category: assessment
   - query: 'cat:cs.AI AND (abs:"AI education" OR abs:"educational AI") AND (abs:"survey" OR abs:"review")'
     category: survey
 
@@ -96,6 +102,10 @@ other_sources_queries:
     query: adaptive personalized learning AI
     category: adaptive-learning
     subcategory_hint: application
+  - source: crossref
+    query: AI education ethics fairness
+    category: ethics
+    subcategory_hint: theory
   - source: crossref
     query: AI education survey review
     category: survey
@@ -120,6 +130,12 @@ openalex_queries:
     query: "learning analytics student modeling"
   - category: ethics
     query: "AI education ethics fairness privacy"
+  - category: ethics
+    query: "AI education ethics fairness bias privacy"
+  - category: teacher-support
+    query: "teacher support AI classroom analytics"
+  - category: assessment
+    query: "automated grading feedback assessment AI"
   - category: survey
     query: "AI education survey review"
 
