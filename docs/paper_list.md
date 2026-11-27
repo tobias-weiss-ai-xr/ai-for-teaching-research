@@ -1,59 +1,26 @@
 ## 📚 Paper list
 
-- [📚 Methods & Architectures](#methods-&-architectures)
-  - [Agentic](#agentic)
-- [📚 Applications](#applications)
-  - [Non-Agentic](#non-agentic)
-- [📚 Evaluation & Benchmarks](#evaluation-&-benchmarks)
-  - [Hybrid](#hybrid)
-- [📚 Surveys & Taxonomies](#surveys-&-taxonomies)
-  - [Non-Agentic](#non-agentic)
-  - [Hybrid](#hybrid)
+- [📚 Intelligent Tutoring Systems](#intelligent-tutoring-systems)
+- [📚 Adaptive & Personalized Learning](#adaptive-&-personalized-learning)
+- [📚 Assessment & Automated Feedback](#assessment-&-automated-feedback)
+- [📚 Content Generation & Lesson Planning](#content-generation-&-lesson-planning)
+- [📚 Teacher Support & Classroom Analytics](#teacher-support-&-classroom-analytics)
+- [📚 Learning Analytics & Student Modeling](#learning-analytics-&-student-modeling)
+- [📚 Ethics, Fairness & Privacy](#ethics,-fairness-&-privacy)
+- [📚 Surveys & Reviews](#surveys-&-reviews)
 
-### Methods & Architectures
+### Intelligent Tutoring Systems
 
-#### Agentic
+### Adaptive & Personalized Learning
 
-##### 2026
+### Assessment & Automated Feedback
 
-- [2026] **Example Paper 2: An Agentic Method for Your Topic** [[paper](https://arxiv.org/abs/2603.00002)]
+### Content Generation & Lesson Planning
 
-[⬆ Back to top](#paper-list)
+### Teacher Support & Classroom Analytics
 
-### Applications
+### Learning Analytics & Student Modeling
 
-#### Non-Agentic
+### Ethics, Fairness & Privacy
 
-##### 2025
-
-- [2025] **Example Paper 3: Application Study in Your Domain** [[paper](https://arxiv.org/abs/2511.00003)]
-
-[⬆ Back to top](#paper-list)
-
-### Evaluation & Benchmarks
-
-#### Hybrid
-
-##### 2025
-
-- [2025] **Example Paper 4: An Evaluation Benchmark for Your Topic** [[paper](https://arxiv.org/abs/2508.00004)]
-
-[⬆ Back to top](#paper-list)
-
-### Surveys & Taxonomies
-
-#### Non-Agentic
-
-##### 2025
-
-- [2025] **Example Paper 5: A Survey of Your Topic Across Domains** [[paper](https://arxiv.org/abs/2505.00005)]
-
-[⬆ Back to top](#paper-list)
-
-#### Hybrid
-
-##### 2026
-
-- [2026] **Example Paper 1: A Foundational Survey of Your Topic** [[paper](https://arxiv.org/abs/2601.00001)]
-
-[⬆ Back to top](#paper-list)
+### Surveys & Reviews

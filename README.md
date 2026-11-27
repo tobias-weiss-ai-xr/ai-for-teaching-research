@@ -1,13 +1,13 @@
 <h1 align="center">
-  <strong>Research Corpus Skeleton</strong>
+  <strong>AI for Teaching Research</strong>
 </h1>
 <h3 align="center">Agentic literature review, jump-started — fork me for your own topic</h3>
 
 ### 🔗 Links
 
-- **License**: https://github.com/tobias-weiss-ai-xr/skeleton-research/blob/main/LICENSE
-- **CI**: https://github.com/<YOUR_ORG>/<YOUR_REPO>/actions/workflows/validate.yml
-- **GitHub Pages**: https://<YOUR_ORG>.github.io/<YOUR_REPO>/
+- **License**: https://github.com/tobias-weiss-ai-xr/ai-for-teaching-research/blob/main/LICENSE
+- **CI**: https://github.com/tobias-weiss-ai-xr/ai-for-teaching-research/actions/workflows/validate.yml
+- **GitHub Pages**: https://tobias-weiss-ai-xr.github.io/ai-for-teaching-research/
 - **Paper list**: [docs/paper_list.md](docs/paper_list.md) (auto-generated, grouped by taxonomy)
 
 > 🎓 **Workshop-ready:** This repository is the *skeleton* for a data-driven,
@@ -47,9 +47,9 @@ python3 scripts/setup_new_topic.py --name "Your Research Topic" \
 
 # ── or manually: ──
 # 1. Clone and rename
-git clone https://github.com/tobias-weiss-ai-xr/skeleton-research.git my-topic-research
+git clone https://github.com/tobias-weiss-ai-xr/ai-for-teaching-research.git my-topic-research
 cd my-topic-research
-git remote set-url origin https://github.com/<YOUR_ORG>/my-topic-research.git  # repoint to your fork
+git remote set-url origin https://github.com/tobias-weiss-ai-xr/my-topic-research.git  # repoint to your fork
 cd my-topic-research
 
 # 2. Define your topic & taxonomy
@@ -197,52 +197,19 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**5 papers** across **4 categories**.  
-Sources: **arXiv** 5 (100%).  
+**0 papers** across **1 categories**.  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| survey | **2** | 1 | ████████████ |
-| application | **1** | 1 | ██████░░░░░░ |
-| evaluation | **1** | 0 | ██████░░░░░░ |
-| method | **1** | 1 | ██████░░░░░░ |
-
-### By year
-
-| Year | Papers | |
-|------|--------|-|
-| 2025 | 3 | ████████████ |
-| 2026 | 2 | ████████░░░░ |
+| unknown | **0** | 0 | ░░░░░░░░░░░░ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Application | 1 | 0.1/mo | 100% | 100 |
-| Method | 1 | 0.1/mo | 100% | 100 |
-| Survey | 2 | 0.1/mo | 50% | 50 |
-| Evaluation | 1 | 0.0/mo | 0% | -100 |
-
-### Trending keywords
-
-| Keyword | Papers | Burst |
-|---------|--------|-------|
-| method | 1 | 1.67 |
-| application | 1 | 1.67 |
-| survey | 1 | 0.83 |
-| analysis | 1 | 0.83 |
-
-### Research gaps (thinnest cells)
-
-| Cell | Papers |
-|------|--------|
-| `survey/hybrid` | 1 |
-| `method/agentic` | 1 |
-| `application/non-agentic` | 1 |
-| `evaluation/hybrid` | 1 |
-| `survey/non-agentic` | 1 |
+| Unknown | 0 | 0.0/mo | 0% | 0 |
 
 *Generated 2026-11 by `scripts/standard_stats.py`.*
 
@@ -258,7 +225,7 @@ If you use this skeleton for a project, please cite:
   title = {Research Corpus Skeleton: Data-Driven Agentic Literature Review},
   year = {2026},
   publisher = {GitHub},
-  url = {https://github.com/tobias-weiss-ai-xr/skeleton-research}
+  url = {https://github.com/tobias-weiss-ai-xr/ai-for-teaching-research}
 }
 ```
 
