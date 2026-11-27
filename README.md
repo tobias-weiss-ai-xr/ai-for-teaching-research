@@ -197,19 +197,75 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**0 papers** across **1 categories**.  
+**102 papers** across **6 categories**.  
+Sources: **arXiv** 82 (80%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| unknown | **0** | 0 | ░░░░░░░░░░░░ |
+| adaptive-learning | **39** | 35 | ████████████ |
+| content-generation | **25** | 25 | ████████░░░░ |
+| learning-analytics | **21** | 21 | ██████░░░░░░ |
+| intelligent-tutoring | **11** | 11 | ███░░░░░░░░░ |
+| assessment | **5** | 5 | ██░░░░░░░░░░ |
+| survey | **1** | 1 | █░░░░░░░░░░░ |
+
+### By year
+
+| Year | Papers | |
+|------|--------|-|
+| 2024 | 1 | █░░░░░░░░░░░ |
+| 2025 | 5 | █░░░░░░░░░░░ |
+| 2026 | 96 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Unknown | 0 | 0.0/mo | 0% | 0 |
+| Adaptive Learning | 39 | 2.9/mo | 90% | 1156 |
+| Assessment | 5 | 0.4/mo | 100% | 100 |
+| Content Generation | 25 | 2.1/mo | 100% | 100 |
+| Intelligent Tutoring | 11 | 0.9/mo | 100% | 100 |
+| Learning Analytics | 21 | 1.8/mo | 100% | 100 |
+| Survey | 1 | 0.1/mo | 100% | 100 |
+
+### Trending keywords
+
+| Keyword | Papers | Burst |
+|---------|--------|-------|
+| model | 59 | 1.04 |
+| framework | 32 | 1.04 |
+| evaluation | 26 | 1.04 |
+| method | 26 | 1.04 |
+| human | 24 | 1.04 |
+| dataset | 17 | 1.04 |
+| benchmark | 14 | 1.04 |
+| analysis | 14 | 1.04 |
+
+### Top venues
+
+| Venue | Papers |
+|-------|--------|
+| MED | 7 |
+| PPR | 3 |
+| BiCED Proceeding | 2 |
+| EMNLP 2026. Code | 1 |
+| Proceedings of the 1st International Conference on Interdisciplinary Technology &amp; Science Convergence (FusionX Global) | 1 |
+| Proceedings of the 18th International Conference on Agents and Artificial Intelligence | 1 |
+| Artificial Intelligence in Learning | 1 |
+| Nanotechnology Perceptions | 1 |
+| Asian Journal of Education, Humanities and Social Science | 1 |
+
+### Research gaps (thinnest cells)
+
+| Cell | Papers |
+|------|--------|
+| `assessment/method` | 1 |
+| `assessment/application` | 1 |
+| `content-generation/application` | 1 |
+| `survey/method` | 1 |
+| `intelligent-tutoring/evaluation` | 2 |
 
 *Generated 2026-11 by `scripts/standard_stats.py`.*
 

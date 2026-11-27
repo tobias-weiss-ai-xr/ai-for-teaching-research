@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-11-27  
-**Corpus:** 0 papers across 0 categories
+**Corpus:** 102 papers across 6 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,9 +11,15 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
+| 1 | Adaptive & Personalized Learning | 39 |
+| 2 | Content Generation & Lesson Planning | 25 |
+| 3 | Learning Analytics & Student Modeling | 21 |
+| 4 | Intelligent Tutoring Systems | 11 |
+| 5 | Assessment & Automated Feedback | 5 |
+| 6 | Surveys & Reviews | 1 |
 
-**Time span:** — (median year —)
-**Dominant aspects:** —
+**Time span:** 2024–2026 (median year 2025)
+**Dominant aspects:** Method (61), Application (16), Theory (13)
 
 ---
 
@@ -21,12 +27,102 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Unknown | 0 | 0 | 0 | — | 0% | 0.0 |
+| Adaptive Learning | 39 | 35 | 3 | +1067% | 90% | 2.9 |
+| Assessment | 5 | 5 | 0 | — | 100% | 0.4 |
+| Content Generation | 25 | 25 | 0 | — | 100% | 2.1 |
+| Intelligent Tutoring | 11 | 11 | 0 | — | 100% | 0.9 |
+| Learning Analytics | 21 | 21 | 0 | — | 100% | 1.8 |
+| Survey | 1 | 1 | 0 | — | 100% | 0.1 |
+
+---
+
+## 🕳️ Research Gaps (Thinnest Cells)
+
+| Cell | Papers |
+|------|--------:|
+| `assessment/method` | 1 |
+| `assessment/application` | 1 |
+| `content-generation/application` | 1 |
+| `survey/method` | 1 |
+| `intelligent-tutoring/evaluation` | 2 |
+| `intelligent-tutoring/application` | 3 |
+| `assessment/evaluation` | 3 |
+| `content-generation/evaluation` | 3 |
 
 ---
 
 
 ## Category Insights
+
+### Adaptive & Personalized Learning (`adaptive-learning`)
+
+**Corpus size:** 39 papers
+
+**Recent papers:**
+
+- [2026-11] Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits — https://arxiv.org/abs/2611.04307
+- [2026-11] CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing — https://arxiv.org/abs/2611.03744
+- [2026-11] Hybrid Quantum Selection of Learning Rates in Language-Model Training: Termination Criteria and — https://arxiv.org/abs/2611.21701
+
+---
+
+### Content Generation & Lesson Planning (`content-generation`)
+
+**Corpus size:** 25 papers
+
+**Recent papers:**
+
+- [2026-11] Stack more levels: how to get general and human-like Mario playing — https://arxiv.org/abs/2611.16175
+- [2026-11] AgentFaultBench: State-Verified Evaluation of Tool-Fault Recovery — https://arxiv.org/abs/2611.20711
+- [2026-11] PCGRL for Complex Platformers: Synthesizing Playable and Diverse Levels via Inflated Envelopes  — https://arxiv.org/abs/2611.22250
+
+---
+
+### Learning Analytics & Student Modeling (`learning-analytics`)
+
+**Corpus size:** 21 papers
+
+**Recent papers:**
+
+- [2026-11] Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark Observational Anal — https://arxiv.org/abs/2611.27005
+- [2026-10] Participation-Sensitive Convergence and the Fragment First, Converge Later Pattern in Asynchron — https://arxiv.org/abs/2610.01738
+- [2026-10] Preference vs. Performance: EEG-Based Classification of Learner Engagement in Multimodal Instru — https://arxiv.org/abs/2610.05178
+
+---
+
+### Intelligent Tutoring Systems (`intelligent-tutoring`)
+
+**Corpus size:** 11 papers
+
+**Recent papers:**
+
+- [2026-11] To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by Realizing Short-Term  — https://arxiv.org/abs/2611.02002
+- [2026-10] Multi-sourced AI Tutor for Non-Native English Speaker Students — https://arxiv.org/abs/2610.22163
+- [2026-10] Embedding-Based Educational Taxonomies — https://arxiv.org/abs/2610.33694
+
+---
+
+### Assessment & Automated Feedback (`assessment`)
+
+**Corpus size:** 5 papers
+
+**Recent papers:**
+
+- [2026-11] Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the  — https://arxiv.org/abs/2611.07072
+- [2026-11] An evidence-traceable benchmark of clinical reasoning in large language models — https://arxiv.org/abs/2611.13562
+- [2026-10] Reliability of Language-Model Judges for Quantitative Scientific Question Answering: Evidence f — https://arxiv.org/abs/2611.31269
+
+---
+
+### Surveys & Reviews (`survey`)
+
+**Corpus size:** 1 papers
+
+**Recent papers:**
+
+- [2026-09] Teaching AI, Robotics, &amp; Community: A Hubs-Based K-12 Education Framework for Reaching Rura — https://arxiv.org/abs/2609.18072
+
+---
 
 
 ## Methodology

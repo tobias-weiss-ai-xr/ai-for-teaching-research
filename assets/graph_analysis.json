@@ -1,31 +1,799 @@
 {
  "categories": [
   {
-   "id": "unknown",
-   "name": "unknown",
-   "count": 0,
-   "trajectory": {},
+   "id": "adaptive-learning",
+   "name": "Adaptive & Personalized Learning",
+   "count": 39,
+   "trajectory": {
+    "2024": 1,
+    "2025": 5,
+    "2026": 33
+   },
    "momentum": {
-    "id": "unknown",
-    "name": "Unknown",
-    "total": 0,
-    "recent": 0,
+    "id": "adaptive-learning",
+    "name": "Adaptive Learning",
+    "total": 39,
+    "recent": 35,
+    "prior": 3,
+    "growth_pct": 1066.7,
+    "recent_share": 0.897,
+    "papers_per_month": 2.9,
+    "score": 1156.4
+   }
+  },
+  {
+   "id": "assessment",
+   "name": "Assessment & Automated Feedback",
+   "count": 5,
+   "trajectory": {
+    "2026": 5
+   },
+   "momentum": {
+    "id": "assessment",
+    "name": "Assessment",
+    "total": 5,
+    "recent": 5,
     "prior": 0,
     "growth_pct": null,
-    "recent_share": 0,
-    "papers_per_month": 0.0,
-    "score": 0
+    "recent_share": 1.0,
+    "papers_per_month": 0.4,
+    "score": 100.0
+   }
+  },
+  {
+   "id": "content-generation",
+   "name": "Content Generation & Lesson Planning",
+   "count": 25,
+   "trajectory": {
+    "2026": 25
+   },
+   "momentum": {
+    "id": "content-generation",
+    "name": "Content Generation",
+    "total": 25,
+    "recent": 25,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 1.0,
+    "papers_per_month": 2.1,
+    "score": 100.0
+   }
+  },
+  {
+   "id": "intelligent-tutoring",
+   "name": "Intelligent Tutoring Systems",
+   "count": 11,
+   "trajectory": {
+    "2026": 11
+   },
+   "momentum": {
+    "id": "intelligent-tutoring",
+    "name": "Intelligent Tutoring",
+    "total": 11,
+    "recent": 11,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 1.0,
+    "papers_per_month": 0.9,
+    "score": 100.0
+   }
+  },
+  {
+   "id": "learning-analytics",
+   "name": "Learning Analytics & Student Modeling",
+   "count": 21,
+   "trajectory": {
+    "2026": 21
+   },
+   "momentum": {
+    "id": "learning-analytics",
+    "name": "Learning Analytics",
+    "total": 21,
+    "recent": 21,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 1.0,
+    "papers_per_month": 1.8,
+    "score": 100.0
+   }
+  },
+  {
+   "id": "survey",
+   "name": "Surveys & Reviews",
+   "count": 1,
+   "trajectory": {
+    "2026": 1
+   },
+   "momentum": {
+    "id": "survey",
+    "name": "Survey",
+    "total": 1,
+    "recent": 1,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 1.0,
+    "papers_per_month": 0.1,
+    "score": 100.0
    }
   }
  ],
  "subcategories": [
   {
-   "id": "unknown",
-   "name": "unknown",
-   "count": 0
+   "id": "application",
+   "name": "Application",
+   "count": 16
+  },
+  {
+   "id": "evaluation",
+   "name": "Evaluation",
+   "count": 12
+  },
+  {
+   "id": "method",
+   "name": "Method",
+   "count": 61
+  },
+  {
+   "id": "theory",
+   "name": "Theory",
+   "count": 13
   }
  ],
- "timeline": [],
- "venues": [],
- "keyword_bursts": []
+ "timeline": [
+  [
+   "2024-09",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2025-01",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2025-01",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2025-10",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2025-12",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2025-12",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2026-01",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-04",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2026-07",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2026-08",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-08",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-08",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-08",
+   "content-generation",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "content-generation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "intelligent-tutoring",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "intelligent-tutoring",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-09",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-analytics",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-10",
+   "content-generation",
+   "evaluation"
+  ],
+  [
+   "2026-10",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "intelligent-tutoring",
+   "application"
+  ],
+  [
+   "2026-10",
+   "intelligent-tutoring",
+   "application"
+  ],
+  [
+   "2026-10",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-10",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-10",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-10",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "application"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adaptive-learning",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-11",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-11",
+   "content-generation",
+   "evaluation"
+  ],
+  [
+   "2026-11",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "content-generation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "content-generation",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "intelligent-tutoring",
+   "application"
+  ],
+  [
+   "2026-11",
+   "learning-analytics",
+   "evaluation"
+  ]
+ ],
+ "venues": [
+  {
+   "name": "MED",
+   "papers": 7
+  },
+  {
+   "name": "PPR",
+   "papers": 3
+  },
+  {
+   "name": "BiCED Proceeding",
+   "papers": 2
+  },
+  {
+   "name": "EMNLP 2026. Code",
+   "papers": 1
+  },
+  {
+   "name": "Proceedings of the 1st International Conference on Interdisciplinary Technology &amp; Science Convergence (FusionX Global)",
+   "papers": 1
+  },
+  {
+   "name": "Proceedings of the 18th International Conference on Agents and Artificial Intelligence",
+   "papers": 1
+  },
+  {
+   "name": "Artificial Intelligence in Learning",
+   "papers": 1
+  },
+  {
+   "name": "Nanotechnology Perceptions",
+   "papers": 1
+  },
+  {
+   "name": "Asian Journal of Education, Humanities and Social Science",
+   "papers": 1
+  }
+ ],
+ "keyword_bursts": [
+  {
+   "keyword": "model",
+   "recent": 59,
+   "total": 59,
+   "burst_score": 1.04,
+   "recent_share": 0.602
+  },
+  {
+   "keyword": "framework",
+   "recent": 32,
+   "total": 32,
+   "burst_score": 1.04,
+   "recent_share": 0.3265
+  },
+  {
+   "keyword": "evaluation",
+   "recent": 26,
+   "total": 26,
+   "burst_score": 1.04,
+   "recent_share": 0.2653
+  },
+  {
+   "keyword": "method",
+   "recent": 26,
+   "total": 26,
+   "burst_score": 1.04,
+   "recent_share": 0.2653
+  },
+  {
+   "keyword": "human",
+   "recent": 24,
+   "total": 24,
+   "burst_score": 1.04,
+   "recent_share": 0.2449
+  },
+  {
+   "keyword": "dataset",
+   "recent": 17,
+   "total": 17,
+   "burst_score": 1.04,
+   "recent_share": 0.1735
+  },
+  {
+   "keyword": "benchmark",
+   "recent": 14,
+   "total": 14,
+   "burst_score": 1.04,
+   "recent_share": 0.1429
+  },
+  {
+   "keyword": "analysis",
+   "recent": 14,
+   "total": 14,
+   "burst_score": 1.04,
+   "recent_share": 0.1429
+  },
+  {
+   "keyword": "real-world",
+   "recent": 12,
+   "total": 12,
+   "burst_score": 1.04,
+   "recent_share": 0.1224
+  },
+  {
+   "keyword": "novel",
+   "recent": 9,
+   "total": 9,
+   "burst_score": 1.04,
+   "recent_share": 0.0918
+  },
+  {
+   "keyword": "application",
+   "recent": 7,
+   "total": 7,
+   "burst_score": 1.04,
+   "recent_share": 0.0714
+  },
+  {
+   "keyword": "tool",
+   "recent": 6,
+   "total": 6,
+   "burst_score": 1.04,
+   "recent_share": 0.0612
+  },
+  {
+   "keyword": "scalable",
+   "recent": 5,
+   "total": 5,
+   "burst_score": 1.04,
+   "recent_share": 0.051
+  },
+  {
+   "keyword": "review",
+   "recent": 4,
+   "total": 4,
+   "burst_score": 1.04,
+   "recent_share": 0.0408
+  },
+  {
+   "keyword": "survey",
+   "recent": 2,
+   "total": 2,
+   "burst_score": 1.04,
+   "recent_share": 0.0204
+  }
+ ]
 }

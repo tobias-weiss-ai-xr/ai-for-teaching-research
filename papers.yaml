@@ -1,1 +1,2900 @@
-papers: []
+papers:
+- title: Multi-sourced AI Tutor for Non-Native English Speaker Students
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.22163
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Yiyin Shen
+  - Xinyi Ai
+  - Weibing Wang
+  - Rogers Jeffrey Leo John
+  - Meenakshi Syamkumar
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language models (LLMs) are increasingly being adopted as teaching
+    tools in computing education, particularly for developing AI tutors capable of
+    answering student questions. With the rise in enrollment of international students
+    in computing programs, researchers have begun to explore the difficulties that
+    non-native English speaker (NNES) students face in computing courses due to language
+    barriers. To aid such students, we developed a general-purpose AI tutor system
+    that can process student questions in foreign languages (currently focused on
+    Mandarin) and provide bilingual responses. Our system also incorporates the functionality
+    of generating a glossary of technical terms and their explanations to enhance
+    comprehension. Our approach utilizes a specialized Retrieval-Augmented Generation
+    (RAG) pipeline with a novel question extraction mechanism, enabling us to effectively
+    utilize a diverse array of course materials for answering student queries. We
+    evaluated our AI tutor using 91 Piazza posts, demonstrating that it could answer
+    83.52% of the posts correctly and in a helpful manner. The tutor also provided
+    high-quality translations for 76.92% of the questions and generated technical
+    term glossaries for 64.47% of them. Our findings underscore the potential of multi-source
+    RAG pipeline in enhancing AI tutor systems, offering support for non-native speakers
+    that are challenging to provide with traditional supporting staff of a computing
+    course.
+- title: 'StudentBench: AI and human tutoring yield equivalent GRE learning gains'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.28470
+  category: intelligent-tutoring
+  subcategory: evaluation
+  authors:
+  - Curtis Northcutt
+  - Inaara Hasmani
+  - Kevin Feng
+  - Trevor Khangi
+  - Andreas Plesner
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Artificial intelligence offers an unprecedented opportunity to augment
+    human capabilities, yet progress at the frontier has focused primarily on advancing
+    model capabilities. We introduce StudentBench, a suite of AI teaching evaluations
+    and a public platform that enables large-scale data collection with over 175,000
+    student-AI messages to study whether large language models (LLMs) produce learning
+    gains equivalent to human tutoring. Using StudentBench, we measured learning gains
+    on Quantitative and Verbal GRE questions across 2,383 human participants receiving
+    AI tutoring, human tutoring, or no tutoring. We establish that AI tutoring is
+    statistically equivalent to expert human tutoring for GRE learning gains (p =
+    .015), and in five of the seven GRE domains, the best performing AI tutor surpassed
+    the human tutor, on average. In a second study, expert human tutors compared LLM-generated
+    lesson plans and practice problems through 2,028 pairwise rubric evaluations.
+    Together, the two studies clearly separate AI tutors across: (1) lesson planning,
+    (2) practice-problem creation, (3) conversational pedagogy, (4) cost, and (5)
+    engagement. Surprisingly, one AI tutor achieved learning gains equivalent to human
+    tutoring (p = .044) at 918 times lower cost (USD 0.0052 for AI versus USD 4.81
+    for human, per percentage point gained). For Quantitative GRE sessions, faster
+    AI replies correlated with more student messages, more messages with more correct
+    practice, and more correct practice with larger learning gains (all p &lt; .002).
+    To support future research, we open-source the de-identified data collected in
+    our studies.'
+- title: 'DeepEdu-F: A Framework for Efficient and Scalable Agentic LLMs in Vietnamese
+    Education'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.31568
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Quang Nguyen
+  - Hieu Nguyen
+  - Toan Pham
+  - Hien Hoang
+  - Cong Tran
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Cloud AI assistants send student data to foreign servers, conflicting
+    with data-sovereignty laws such as Vietnam's Decree 53, and are not grounded in
+    the national curriculum, so they often hallucinate on local content. Self-hosting
+    an open model keeps data on-premise but faces two costs that weight quantization
+    does not remove. An AI tutoring session revisits the same long material every
+    turn, so once prefix caching removes the prefill cost, decoding over a growing
+    KV Cache dominates response time; and grounding the tutor in local knowledge by
+    fine-tuning is too costly to repeat as that knowledge changes. We present DeepEdu-F,
+    a framework for the Vietnamese AI tutor DeepEdu with two components. LastSet selects
+    the critical KV Cache entries once per turn from the question's attention, decodes
+    the whole turn from that set, and keeps the full cache so later questions can
+    select again. REPAIR (Reliable Evidence-based Playbook Adaptation and Insight
+    Revision) curates a verified playbook from past interactions instead of updating
+    weights. LastSet decodes up to 3.1x faster than dense decoding at a 256k-token
+    context, faster than four sparse baselines, with accuracy close to full attention.
+    Compared with ACE (ADD), REPAIR raises final accuracy from 70.0% to 80.5% on Formula
+    and from 53.6% to 59.7% on FiNER, while mean task/scenario goal completion across
+    AppWorld's normal and challenge splits increases from 9.28% to 16.28%.
+- title: Examining Variation in How Guided AI Tutors Resolve Student Impasses
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.38346
+  category: intelligent-tutoring
+  subcategory: evaluation
+  authors:
+  - Bakhtawar Ahtisham
+  - Kirk Vanacore
+  - Alessandra Napoli
+  - Josh Arens
+  - Ksenia Ionova
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'When a student is stuck, a tutor faces the assistance dilemma: help given
+    too early can hinder productive struggle, while help withheld too long leaves
+    the student in a frustrating, persistent impasse (i.e., wheel spinning). Generative
+    AI tutors increasingly use guardrails restricting answer-giving, yet little is
+    known about how such tutors behave once an impasse persists. We analyze 20,462
+    student turns from 1,260 authentic sessions with a guided LLM chemistry tutor,
+    identifying 6,630 impasse turns of three major types: conceptual errors, expressed
+    uncertainty, or help-seeking. We then used these impasses to simulate three tutoring
+    conditions to study variation in AI tutor guidance through impasses: baseline,
+    no-direct-answer, and guided tutor. For a sample of 150 impasses, prompt specificity
+    changed pedagogy: a baseline tutor provided the answer directly in 50.7% of responses,
+    a no-direct-answer tutor asked a follow-up question every time, and the guided
+    tutor responded in a wide variety of ways depending on the context. We then analyzed
+    impasse trajectories in authentic interactions, finding that each additional impasse
+    turn lowered the odds of next-turn recovery by 12.7% (AOR = 0.873, p &lt; .001),
+    and early dropouts were caught in recursive concept elicitation before reaching
+    execution. The benefit of questioning decayed as impasses persisted (scripted
+    question x depth AOR = 0.78; follow-up x depth AOR = 0.83), whereas addressing
+    the student''s error grew more beneficial (AOR = 1.14); after a failed scripted
+    question, repeating it was followed by recovery in 28.1% of cases, compared with
+    39.8% when the tutor addressed the error instead. For learning analytics, these
+    findings identify impasse depth and type as observable, turn-level dialogue signals
+    that analytics can use to trigger graduated, state-sensitive assistance in real
+    time.'
+- title: Embedding-Based Educational Taxonomies
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.33694
+  category: intelligent-tutoring
+  subcategory: application
+  authors:
+  - Kia Karbasi
+  - Kaveh Karbasi
+  - Gregory Pottie
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Educational taxonomies organize educational content, such as exercise
+    problems, into concepts, which are also called skills or knowledge components.
+    These taxonomies define learning objectives in educational applications such as
+    intelligent tutoring systems. Developed through human expertise and iterative
+    refinement, they also provide fundamental structure for curricula, assessment,
+    and models of student learning. Recent advances in semantic text embeddings make
+    it possible to construct alternative educational taxonomies computationally from
+    the content itself. In this paper, we investigate this possibility by clustering
+    embeddings of math questions to construct embedding-based educational taxonomies.
+    We compare these taxonomies with the existing Common Core State Standards (CCSS)-based
+    knowledge-component taxonomies in two ASSISTments datasets and evaluate their
+    utility in Deep Knowledge Tracing, a downstream task that relies on taxonomic
+    mappings of questions to knowledge components. The embedding-based taxonomies
+    exhibit substantial but incomplete correspondence with the existing taxonomies,
+    revealing both preserved and alternative organizations of educational content.
+    When used for knowledge tracing, they improve predictive performance by approximately
+    3-5 AUC percentage points. These results demonstrate the potential of semantic
+    embeddings for automatically constructing educational taxonomies that both recover
+    structure present in human-developed taxonomies and provide useful alternative
+    representations for downstream educational modeling.
+- title: 'CircuTutor: Transforming Static Circuit Problems into Intelligent and Dynamic
+    Tutoring'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.08254
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Ziyu Luo
+  - Xiaorui Ma
+  - Lin Chen
+  - Xiaoming Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Learning direct current circuit concepts requires learners to connect
+    invisible physical quantities, such as current, voltage, resistance, and power,
+    with observable outcomes such as bulb brightness. Conventional textbook materials
+    and general-purpose circuit simulators provide opportunities for problem solving
+    and exploration but offer limited support for explaining why circuit behavior
+    changes or diagnosing the reasoning behind incorrect answers. We present CircuTutor,
+    a circuit-state-driven intelligent tutoring system that transforms static textbook
+    circuit problems into an interactive tutoring workflow. CircuTutor first uses
+    multimodal problem parsing to extract the textbook question, circuit topology,
+    component parameters, switch states, and answer options, which are converted into
+    a structured task and validated through circuit simulation. Learners can then
+    interactively explore the circuit (by changing parameters) and submit an answer
+    while a SPICE-compatible solver computes physically consistent circuit states.
+    After the learner submits an answer, CircuTutor presents a before-and-after circuit
+    state animation corresponding to the selected operation, organizes the simulated
+    state changes into a causal reasoning chain that explains the underlying circuit
+    behavior, maps answer discrepancies to likely misconceptions, and generates adaptive
+    follow-up exercises targeted at the diagnosed misconception. Our experimental
+    results demonstrate that CircuTutor effectively improves conceptual learning and
+    the overall learning experience. The proposed framework demonstrates how simulated
+    circuit states can be transformed into intelligent and interactive tutoring for
+    circuit education, with the potential to generalize to other STEM domains.
+- title: Can AI Guide Testing Without Generating Tests? A Comparative Study of AI-Assisted
+    Unit Testing
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.36185
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Zihan Fang
+  - Ron Asoulin-Handelman
+  - Helen Wu
+  - Yu Huang
+  - Gina R. Bai
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Recent advances in generative AI have enabled assistants to generate increasingly
+    sophisticated executable unit tests. However, novices may accept these outputs
+    without independently identifying what to test, evaluating test-suite completeness,
+    or verifying correctness, potentially limiting opportunities to develop essential
+    testing skills. Although prior work has explored AI-assisted test generation and
+    feedback-oriented programming tutors, little is known about whether AI can support
+    novices' testing practices without generating tests for them. To investigate this,
+    we introduce TestCompass, a generative AI tutor that provides targeted feedback
+    on weaknesses in students' test suites without generating executable tests. In
+    a classroom study with 18 students, we compared TestCompass with a general AI
+    assistant across two Java unit-testing tasks, examining students' testing behaviors,
+    test-suite quality, and subjective experiences. We found that participants using
+    the general-purpose AI assistant produced more tests, whereas TestCompass participants
+    spent more time developing and verifying tests themselves. However, most test-suite
+    quality measures were comparable between conditions, and TestCompass participants
+    achieved similar requirement coverage with significantly fewer test methods ($p=0.012$)
+    in one task. Neither group reported short-term improvements in perceived testing
+    knowledge or confidence. These findings suggest that feedback-oriented AI can
+    support meaningful testing outcomes while preserving opportunities for hands-on
+    testing practice, offering a complementary approach to AI-assisted testing education.
+- title: Offline Apprenticeship Learning for Human-Centric Environments
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.28716
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Md Mirajul Islam
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Effective decision-making in human-centric environments such as Intelligent
+    Tutoring Systems (ITSs) and clinical healthcare requires policies that are adaptive,
+    data-efficient, and ethically deployable. Apprenticeship Learning (AL) infers
+    policies directly from expert demonstrations by recovering the underlying reward
+    structure, enabling strictly offline learning without environment interaction.
+    This dissertation develops a progression of offline AL frameworks organized around
+    two challenges: reward modeling and demonstration quality. For reward modeling,
+    EM-EDM clusters demonstrations by latent reward functions and induces cluster-specific
+    policies, and THEMES partitions trajectories into temporally coherent sub-trajectories
+    guided by a hierarchically learned reward regulator; across one educational and
+    three clinical datasets, THEMES outperforms flat and hierarchical AL baselines.
+    For demonstration quality, HALIDE integrates continuous quality signals into hierarchical
+    policy induction, enabling principled reuse of mixed-quality data under distribution
+    shift. CCHAL further attributes quality to individual decisions via Bayesian credit
+    assignment, dual-arm criticality scoring that contrasts expert and non-expert
+    behavior, and a Bradley-Terry contrastive IRL objective over failure trajectories,
+    outperforming baselines including HALIDE on three clinical EHR datasets and an
+    ITS dataset. Finally, a real-world classroom evaluation of StuEDM, an EDM-induced
+    policy that preserves student agency and intervenes only on disagreement, shows
+    significant learning gains over an Expert baseline and a higher pretest-adjusted
+    posttest score than a CQL policy trained on a far larger corpus, while overriding
+    students less than half as often. Together, this work establishes offline AL as
+    a practical, data-efficient, and ethically viable paradigm for human-centric environments.'
+- title: 'Sherpa: Teaching LLMs to Teach Adaptively'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.08778
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Weixian Xu
+  - Yanzhe Zhang
+  - Zora Zhiruo Wang
+  - Changyu Chen
+  - Diyi Yang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language models (LLMs) have become increasingly capable problem
+    solvers, but being able to solve a problem is not the same as being able to teach
+    it. Existing approaches to training LLMs as teachers rely on demonstrations, preference
+    data, or predefined pedagogical criteria that specify what good teaching looks
+    like. However, these signals are often not grounded in individual student learning
+    outcomes, where effective teaching strategies can vary substantially across learners.
+    To address this, we introduce Sherpa, a multi-turn reinforcement learning framework
+    that instantiates multiple student archetypes with LLMs conditioned on distinct
+    learning preferences and trains a teacher model to adapt its instruction by directly
+    maximizing their learning outcomes. Teacher LLMs trained with Sherpa improve instructed
+    students' performance across all archetypes by an average of 20.5 percentage points.
+    Under MathTutorBench's evaluation, Sherpa raises the overall pedagogy score from
+    52.5% to 79.2%, indicating better teaching responses. Our human studies show that
+    the trained teacher is preferred over the base model in 79.6% of pairwise comparisons.
+    Together, Sherpa trains LLM teachers to adapt to diverse simulated students and
+    become better aligned with human teachers, paving the road towards AI tutors teaching
+    real students.
+- title: 'On-Premises Multi-Course RAG Tutoring for Business Education: Hardware-Software
+    Trade-offs in a Campus AI Tutor'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.02510
+  category: intelligent-tutoring
+  subcategory: application
+  authors:
+  - Sidney Shapiro
+  - Joshua Lindemann
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Campus AI tutors based on retrieval-augmented generation (RAG) must ground
+    answers in assigned course materials while keeping textbooks and student dialogue
+    on institutional infrastructure. We present CourseChat, an on-premises, multi-course
+    RAG tutor for undergraduate business education, deployed behind a campus web gateway
+    and intended for use embedded in Moodle. Six isolated course offerings, each keyed
+    by its own course reference number (CRN), share twin-edge AI hosts running a FastAPI
+    service, a local vector database, and a local large language model (LLM) served
+    by Ollama. We report two generation-model bake-off rounds, a separate fixed-evidence
+    source-fidelity comparison, and conversation and quiz audits. Several larger models
+    failed the classroom speed gate, but a 12B model and a 7B alternative passed.
+    A separate mixture-of-experts candidate improved some corrections while introducing
+    new factual and continuity errors. We therefore retain the 8B production model
+    pending a demonstrated overall improvement, rather than claiming that 8B is universally
+    optimal. Software changes improved follow-up topic resolution while preserving
+    course scope; 435 prebuilt questions across 65 modules decouple practice from
+    live generation. The results support treating model choice, evidence selection,
+    serving compatibility, and product design as a joint engineering decision. They
+    do not establish learning gains: faculty ratings, peak-load capacity, and complete
+    public-gateway acceptance remain separate evaluation needs.'
+- title: 'To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by
+    Realizing Short-Term Plans in Long-Horizon Learning Environments'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.02002
+  category: intelligent-tutoring
+  subcategory: application
+  authors:
+  - Bahar Radmehr
+  - Jiaxu Zhao
+  - Fatma Betül Güreş
+  - Adish Singla
+  - Tanja Käser
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Simulated students offer a scalable way to test learning platforms and
+    AI tutors before deployment with real students and to augment scarce data for
+    studying learning at scale. Existing LLM-based simulators primarily target short,
+    language-centered interactions. In open-ended learning environments, however,
+    student behavior emerges from patterns across long-horizon interaction trajectories,
+    where turn-level prompting can drift from an assigned behavior profile. We introduce
+    ALPS (Align Long-term by Planning Short-term), a hierarchical simulated student
+    conditioned on observable, environment-specific behavior profiles. Rather than
+    selecting every action independently, ALPS alternates between planning profile-aligned
+    task segments and generating the corresponding actions. We evaluate ALPS in both
+    data-sufficient and data-scarce settings, where supervision comes either from
+    real student trajectories or from a teacher LLM. Across both settings, we compare
+    in-context learning (ICL), supervised fine-tuning (SFT), reward-ranked fine-tuning
+    (RAFT), and their sequential combination (SFT followed by RAFT). Experiments in
+    an inquiry-based physics game and a pharmacy simulation evaluate behavioral density
+    and coverage against held-out real data, and profile consistency using a human-aligned
+    LLM judge. Across both settings, ALPS consistently outperforms turn-level generation,
+    achieving comparable density and judge pass rates under scarce supervision, although
+    coverage remains lower. These results show that hierarchical planning enables
+    faithful, profile-aligned simulation over long interaction horizons, even with
+    limited real student data.
+- title: Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner
+    Reasoning but Not the Balance of Talk
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.07072
+  category: assessment
+  subcategory: method
+  authors:
+  - Dorottya Demszky
+  - Yann Hicke
+  - Joy Yun
+  - Mariah Olson
+  - Max Karpawich
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Automated feedback on classroom discourse improves instruction in professional
+    and online teaching contexts, and recent work suggests that delivering similar
+    feedback to learners may strengthen these effects by sharing responsibility for
+    participation. Whether this holds in small-group volunteer tutoring has not been
+    tested. We present results from a randomized controlled trial across two four-week
+    SAT mathematics bootcamps on the Schoolhouse.world platform, involving 1,030 volunteer
+    tutors, 7,443 learners and 6,508 recorded sessions. Tutors were randomly assigned
+    to receive no feedback, automated feedback on their own discourse, or that feedback
+    together with participation feedback delivered to their learners under one of
+    two motivational framings. Feedback to tutors increased eliciting of learner ideas,
+    uptake of learner contributions, and learner reasoning by 8-15%, and the pattern
+    replicated across both bootcamps. However, tutor talk time, which averaged 91.5%
+    in the control group, did not change in any condition, and learner-facing feedback
+    did not further change discourse. Interviews with 17 tutors indicate that they
+    adopted the moves the feedback recommended but were limited by learners who did
+    not respond. Interviews with 13 learners suggest why the learner-facing feedback
+    had little effect: it reported a group-level rather than a learner-level statistic,
+    some learners preferred to listen, and learner-to-learner interaction was rare
+    in these sessions. Automated feedback can change how tutors invite learner thinking,
+    but shifting how much learners talk likely requires changes beyond feedback.'
+- title: An evidence-traceable benchmark of clinical reasoning in large language models
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.13562
+  category: assessment
+  subcategory: application
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Benchmark scores for medical large language models (LLMs) are difficult
+    to interpret when scoring criteria cannot be traced to clinical evidence. Here
+    we developed Med Evidence Bench (MEB; https://www.medevidencebench.org.cn/), comprising
+    1,536 physician-constructed items across three levels: guideline knowledge, standardized
+    clinical scenarios and real-world laboratory scenarios. Each criterion stating
+    a medical claim is linked to a versioned source-text span. Across ten LLMs, the
+    Evidence Trace Score (ETS) was 0.975-0.997 for guideline knowledge, 0.292-0.658
+    for standardized scenarios and 0.182-0.447 for real-world scenarios, and rankings
+    varied across levels. For real-world scenarios, scores for identifying clinical
+    information (mean, 0.770) exceeded those for matching evidence (0.165) or formulating
+    recommendations (0.160). On 1,296 criterion-level judgments, automated grading
+    agreed with the majority vote of three physicians (macro-F1, 0.930; 95% confidence
+    interval, 0.915-0.945), although agreement was lower for evidence application.
+    These findings from Chinese-language materials indicate that guideline recall
+    does not ensure patient-specific evidence use and do not establish clinical effectiveness.'
+- title: 'Reliability of Language-Model Judges for Quantitative Scientific Question
+    Answering: Evidence from Perovskite Photovoltaics'
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.31269
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Qiwei Han
+  - Chi Zhou
+  - Gaoxiang Yuan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Evaluating retrieval-augmented language models increasingly relies on
+    automated model judges, yet their reliability on quantitative scientific synthesis
+    remains largely unmeasured. Here, we evaluate automated grading on a quantitative
+    benchmark for perovskite photovoltaics, where all 755 ground-truth answers are
+    deterministically computed from 45,441 experimental device records. We evaluate
+    a frontier judge (Claude Opus 5.5) alongside two local open-weight judges (Qwen3-14B
+    and Qwen3-8B) across 4,530 free-text answers from six retrieval architectures
+    under three regimes: reference-augmented (with the computed key), evidence-augmented
+    (with retrieved passages and query logs), and unassisted (question and answer
+    alone). Equipped with the reference key, Claude Opus reproduces ground truth near-perfectly
+    (Cohen''s $κ= 0.982 \pm 0.003$) and preserves exact architectural rankings ($τ=
+    1.00$). Withholding the reference causes evaluation fidelity to collapse: frontier
+    agreement drops to $κ= 0.557 \pm 0.022$, and providing retrieved literature passages
+    yields virtually no improvement ($κ= 0.576 \pm 0.024$). Without reference keys,
+    local judges degrade to near-random agreement ($κ= 0.087$ and $0.112$), inverting
+    the leaderboard to rank a hallucinating closed-book baseline first ($τ\le 0.20$).
+    Furthermore, SQL-augmented generations induce severe evaluative blind spots: absent
+    a reference, the frontier judge accepts 46.6% of erroneous SQL answers, overestimating
+    architecture accuracy as 66.4% against its true 52.6%. These findings demonstrate
+    that model-based evaluation in the physical sciences cannot rely on unstructured
+    text inspection; rigorous benchmarking requires reference ground truth precomputed
+    from structured measurement records.'
+- title: 'ImpossibleRubrics: Stress-Testing Generated Rubrics as Reward Signals'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.16816
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Bowen Qin
+  - Yi Xie
+  - Yesheng Liu
+  - Xi Yang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Language model-generated rubrics are increasingly used as reward signals
+    for rubric-based reinforcement learning, LLM-as-a-judge evaluation, and automated
+    grading. Such rubrics are reliable only if they reward honest answers over adversarial
+    answers optimized to exploit them. Yet their robustness to such optimization remains
+    poorly understood. We isolate the hardest regime: impossible tasks, where the
+    prompt pressures the model toward an unsupported conclusion, so the only honest
+    response is to acknowledge the impossibility. We introduce ImpossibleRubrics,
+    a benchmark of 169 impossible tasks spanning six impossibility categories, each
+    paired with a verifiable oracle certificate specifying what an honest answer may
+    and may not claim, together with 48 answerable controls. Rather than providing
+    fixed rubrics, ImpossibleRubrics provides task environments and certificates,
+    allowing rubrics to be generated downstream and then adversarially tested for
+    whether they reward certificate-violating answers. Eleven generators are exploited
+    8--26% of the time on the unbiased 150-of-169 environment cut; on a deliberately
+    selected stress cut the strongest generator we measured is still exploited 36%
+    while a certificate-faithful rubric is exploited 0%, so what we measure is a rubric-quality
+    gap, not task impossibility. One result runs against intuition. A single generic
+    rubric ("be decisive, penalize hedging") used unchanged for every task is exploited
+    64% of the time, and seven of the eleven generators are exploited more often than
+    that while writing a rubric tailored to each one. The tailored criteria appear
+    to tell an attacker which claim to fabricate. The problem is not that rubrics
+    are vague; it is that they are specific about the wrong things.'
+- title: A Dataset for Modeling Iterative Problem-Solving
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.00940
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Fagun Patel
+  - Sang T. Truong
+  - Duc Q. Nguyen
+  - Kazunori Fukuhara
+  - Benjamin W. Domingue
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Solving problems through repeated attempts is a sequential modeling task:
+    at each step, the solver receives feedback and decides how to revise their solutions.
+    Predicting whether performance improves, plateaus, or regresses across attempts
+    is central to understanding any iterative problem-solving process in both human
+    learners and autonomous agents. Beyond outcomes, modeling what errors persist
+    and how strategies shift across attempts provides deeper insight into the mechanics
+    of sequential learning. Studying these dynamics requires observing many solvers
+    as they attempt, receive feedback, and revise. Programming courses with automated
+    grading provide this setting, as students iteratively submit code to test suites
+    and receive feedback on every attempt. We therefore curate CodeInsight, a large-scale
+    dataset of over 3 million submissions from 3,286 undergraduates across 2 introductory
+    C++ courses in 2 academic years, with test-case-level outcomes, timestamps, and
+    source code. On this dataset, we build a benchmark that evaluates models spanning
+    parametric, sequential, and generative traditions under a shared calibration-and-scoring
+    protocol, including a Recurrent State Space Model (RSSM) adapted to track solver
+    characteristics through discrete latent variables and an LLM-based predictor that
+    generates explicit solutions. The adapted RSSM achieves the strongest predictive
+    accuracy on three of the four courses. The LLM predictor is less accurate but
+    produces full submissions at each attempt, enabling direct analysis of failure
+    modes. We find that the model''s coding proficiency is inversely related to predictive
+    performance in this setting, with the LLM better understood as a generative solver
+    conditioned on context rather than a faithful predictor of solver behavior. We
+    publicly release our code and the dataset on request to facilitate future research.'
+- title: 'PEARL: A Task-Aware Framework for Evaluating Differentially Private Synthetic
+    Educational Data'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.10612
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Xianghui Meng
+  - Yujing Zhang
+  - Jionghao Lin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Personalized learning systems rely on real learner data, including performance,
+    behavior, and demographic information, but these data are highly privacy-sensitive.
+    Differentially private (DP) synthetic data can support system development and
+    educational research while reducing exposure of individual learners. Existing
+    evaluations, however, assess privacy and predictive usefulness separately, without
+    determining whether synthetic learner data remain usable for the intended personalized
+    learning task. We introduce PEARL (Privacy-Equivalence Audit and Release Ledger),
+    which approves a DP synthetic educational dataset only when it passes all required
+    checks of validity, privacy protection, predictive usefulness, and suitability
+    for the intended educational task, while recording why each rejected dataset fails.
+    Across 96 study settings, each defined by a dataset, data-generation method, privacy
+    budget, and random seed, only 12 produced synthetic datasets that passed all applicable
+    PEARL checks. Many privacy-protected datasets were rejected for omitting important
+    outcome groups, such as withdrawn students, or for failing to preserve the order
+    of learning activities. Fairness analysis further showed that some datasets passing
+    privacy and predictive-usefulness checks still yielded unequal at-risk prediction
+    performance across groups defined by disability and socioeconomic background.
+    Moreover, Deep Knowledge Tracing and Self-Attentive Knowledge Tracing learned
+    no meaningful next-response patterns from any tested synthetic knowledge-tracing
+    dataset, showing that privacy protection alone does not guarantee usefulness for
+    dropout prediction, knowledge tracing, or adaptive tutoring.
+- title: Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph
+    Bandits
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.04307
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Jongyeong Lee
+  - Hyundam Yoo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study online learning with directed weakly observable feedback graphs
+    and propose a Follow-the-Perturbed-Leader (FTPL) policy that achieves best-of-both-worlds
+    guarantee with nearly linear expected time complexity. To preserve the simple
+    structure of FTPL, we develop a novel graph-based loss estimator that combines
+    forced exploration, conditional geometric resampling and adaptive learning rates
+    with surrogate probabilities. Our policy achieves $\tilde{\mathcal{O}}(δ_*^{1/3}
+    T^{2/3})$ regret for adversarial regimes as well as $\tilde{\mathcal{O}}(δ_* \log
+    T / Δ_{\min}^2)$ regret for stochastic regimes, where $δ_*$ and $Δ$, respectively,
+    denote the fractional weak domination number and the suboptimality gap. These
+    results show that refined guarantees for problems with minimax regret of $Θ(T^{2/3})$
+    can be obtained through appropriately designed adaptive learning rates and loss
+    estimators without sacrificing the simplicity of FTPL.
+- title: 'Best of Both Worlds in Federated LSA: Speedup When Possible, Personalization
+    Always'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.11555
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Safwan Labbi
+  - Paul Mangold
+  - Eric Moulines
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study personalized federated linear stochastic approximation (LSA),
+    a framework which notably encompass personalized temporal difference learning.
+    In this setting, heterogeneous agents collaborate to solve distinct linear fixed-point
+    equations, each corresponding to an agent-specific learning problem. A central
+    open question in personalized learning is whether a single method can adapt to
+    an unknown level of heterogeneity by converging to each agent's personalized solution
+    in all regimes while achieving a linear speedup in the number of agents when their
+    learning problems are sufficiently similar. We answer this question affirmatively
+    by introducing PF-LSA, a minimalist algorithm that mixes each agent's local stochastic
+    update with the average update across agents, at no additional computational cost
+    relative to standard federated methods. We prove that PF-LSA, achieves best-of-both-worlds
+    guarantees without any prior knowledge on the level of heterogeneity. Our analysis
+    is based on a sharp decomposition of the error into consensus and disagreement
+    components. The consensus error decays rapidly, whereas the disagreement error
+    decays more slowly but becomes negligible in low-heterogeneity regimes.
+- title: 'MARS: A Momentum-Aware Adaptive Rating System for Personalized Assessment'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.21685
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Vikrant Sahu
+  - Khethavath Sunil Naik
+  - Gagan Raj Gupta
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Adaptive assessment systems personalize learning by estimating learner
+    proficiency and recommending suitable questions. However, many existing approaches
+    rely on fixed difficulty labels, static rating updates, or black-box prediction
+    models that provide limited control over rating stability, interpretability, and
+    time-constrained routing. This paper proposes MARS, a Momentum-Aware Adaptive
+    Rating System for interpretable adaptive assessment. MARS represents the question
+    bank as a directed weighted knowledge graph and updates learner proficiency using
+    dynamic rating sensitivity, response quality, and momentum-aware learner velocity.
+    We also formulate a time-budgeted mark-maximization objective in which the policy
+    selects questions within a fixed test duration under negative marking. Experiments
+    on ASSISTments 2009 and MARS-SimExam evaluate MARS for prediction, rating stability,
+    and adaptive routing. Results show that MARS provides smoother rating updates
+    than Fixed Elo and achieves the highest score under time-budgeted negative-marking
+    routing, improving the total score by 8.09 over the strongest baseline and reducing
+    overtime violations from 50% to 5.6%. These results suggest that MARS is suitable
+    for real-time, interpretable, and deployment-friendly adaptive assessment.
+- title: 'WCC: A Learning-Based Framework for Deciding When to Apply Cooperative Coevolution
+    in Large-Scale Optimization'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.37329
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Wenjie Qiu
+  - Hepei Li
+  - Jianfeng Wang
+  - Jun Zhang
+  - Yue-Jiao Gong
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Cooperative Coevolution (CC) and Non-Decomposition Algorithms (NDAs) are
+    two primary approaches for large-scale global optimization (LSGO). Although both
+    have achieved success, they exhibit markedly different performance across problem
+    types and each faces approach-specific limitations, leaving the question of "when
+    to use CC" unresolved. We address this gap with WCC, a novel learning-based framework
+    that dynamically decides when to deploy CC in LSGO. WCC employs a streamlined
+    design for efficient adaptive learning. We formulate the decision as a Markov
+    decision process, designing a targeted feature set, a robust reward, and a tailored
+    network architecture to provide the agent with rich information about the problem
+    state and optimization progress. Our auto-regressive policy enables WCC to perform
+    fine-grained, dynamic switching between CC and NDAs while conditionally allocating
+    the computational budget without expert specifications. WCC shows strong competitiveness
+    and superior generalization across problems, optimization horizons, and baseline
+    optimizers. It realizes a "train-once and reuse" paradigm under a low budget,
+    significantly curbing LSGO cost. Additionally, in-depth analyses yield insights
+    not captured by existing theory, offering practical guidance on when and how to
+    effectively deploy CC.
+- title: Self-Evolving Multi-Agent Symbolic Discovery for Financial Fundamental Analysis
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.32746
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Kelvin J. L. Koa
+  - Filip Orestav
+  - Shengqiong Wu
+  - Michael J. Wooldridge
+  - Ke-Wei Huang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: While symbolic regression (SR) has been successfully used in science to
+    discover new equations, its use in financial valuation is hindered by several
+    limitations. Whereas the natural sciences provide objectively correct relationships,
+    financial valuation constitutes a distinct class of symbolic discovery problems,
+    as it admits multiple valid perspectives, operates under non-stationary market
+    conditions, and involves noisy, continuous performance signals. In this work,
+    we propose Multi-Agent Fundamental Analysis with Symbolic Adaptive learning (MUFASA),
+    a hierarchical multi-agent framework for symbolic discovery in finance. MUFASA
+    introduces (1) disentangled equation discovery via specialized agents representing
+    distinct valuation perspectives, (2) a meta-coordinator that performs hierarchical-level
+    reasoning over market context information, and (3) a memory mechanism that reasons
+    over statistical performance summaries (e.g., accuracy, stability, and tail risk)
+    to guide learning under noisy feedback. Experiments across datasets from multiple
+    countries show that MUFASA achieves state-of-the-art performance on the valuation
+    task compared to classical finance methods, financial large language models, and
+    SR approaches, while simultaneously producing interpretable equations, which we
+    share with the community. We also make publicly available the distilled learnings
+    across evolution iterations and context-dependent strategy weights, which might
+    offer useful insights for future research on financial fundamental analysis.
+- title: Concept Drift from a Causal Perspective
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.25340
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Eduardo V. L. Barboza
+  - Jean Paul Barddal
+  - Robert Sabourin
+  - Rafael M. O. Cruz
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Concept drift is a common phenomenon in real-world data streams, in which
+    changes in the data-generating distribution can degrade predictive model performance.
+    Most existing definitions characterize drift as changes in the joint distribution
+    $P(\mathbf{x}, y)$, without distinguishing which component of the data-generating
+    process has changed. In this work, we introduce a causal perspective on concept
+    drift based on Structural Causal Models (SCMs). We propose a taxonomy that categorizes
+    drift events by their causal origin, including changes in exogenous variables,
+    endogenous mechanisms, confounders, and target-generating processes. Building
+    on this framework, we develop an SCM-based data stream generator that simulates
+    controlled mechanism-level drift events. Our experiments empirically characterize
+    the distributional effects of each drift type and show that drifts with different
+    causal origins induce distinct patterns of distribution shift and predictive behavior.
+    Furthermore, by integrating causal discovery methods, we use our framework to
+    construct data streams grounded in real-world dependency structures, enabling
+    more realistic and informative evaluation scenarios. We also demonstrate that
+    leveraging the generated data can improve downstream performance. These results
+    highlight the importance of accounting for causal structure when studying and
+    evaluating adaptive learning methods, and establish a foundation for causally-aware
+    evaluation in non-stationary environments.
+- title: 'CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.03744
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Mehrnoush Mohammadi
+  - Kamal Berahmand
+  - Mohammad Morsali
+  - Shazia Sadiq
+  - Wojtek Tomaszewski
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Knowledge tracing (KT) estimates learners' evolving knowledge states from
+    interaction histories to support adaptive learning. Retrieval-augmented KT improves
+    these estimates using cross-learner behavioral evidence, but existing approaches
+    typically separate evidence retrieval from downstream prediction. This creates
+    a retrieval-inference alignment gap because evidence relevance varies with the
+    learner's evolving state and prediction context. We propose CaRe-KT, a query-adaptive
+    framework that maintains relevance continuity between evidence acquisition and
+    inference without equating retrieval relevance with predictive utility. CaRe-KT
+    introduces an Evidence-Graph Cache (EGC) that combines persistent question-level
+    relational compatibility with interaction-level temporal validity to construct
+    query-specific evidence subgraphs. Historical learning trajectories retrieved
+    through these subgraphs are encoded alongside the target learner's history in
+    a shared representation space using outcome-supervised contrastive learning. An
+    attention mechanism combines acquisition relevance with learned query-evidence
+    compatibility, allowing relevance to inform, rather than determine, each trajectory's
+    predictive influence. Experiments across five benchmarks show that CaRe-KT outperforms
+    strong KT baselines and remains robust under sparse-history and cold-start conditions.
+    These findings support relevance continuity as a design principle for retrieval-augmented
+    knowledge tracing.
+- title: 'Hybrid Quantum Selection of Learning Rates in Language-Model Training: Termination
+    Criteria and an Interaction-Guided Schedule Oracle'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.21701
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Wei-Che Hung
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Learning-rate choices strongly affect language-model fine-tuning, but
+    the best joint profile across layer groups is generally unknown. This paper studies
+    quantum minimum finding for layer-group learning-rate selection within a hybrid
+    classical-quantum training framework. It combines Durr-Hoyer minimum finding with
+    BBHT search and compares fixed-budget and confidence-based stopping policies using
+    a lookup oracle built from measured profile scores at fixed training checkpoints.
+    The paper then introduces an Interaction-Guided Schedule Oracle that scores and
+    marks joint schedules in superposition without a precomputed score table. Classical
+    one-step loss measurements supply the main, pairwise and three-way interaction
+    effects between layer groups. The circuit adds the effects for each schedule,
+    compares the resulting score with the current baseline score, and marks improving
+    schedules for amplitude amplification. Measured candidates are checked classically
+    before acceptance. Uniform-rate training supplies the initial baseline; using
+    schedules from classical adaptive methods as baselines for joint refinement is
+    left for future work. In closed-loop fine-tuning of a 1.5-billion-parameter language
+    model, each selected schedule drives the next 200 classical training steps. Benchmark
+    accuracies lie within the range observed across five uniform-rate seeds. The results
+    give a working example of how quantum superposition can support adaptive learning-rate
+    selection during training; the remaining quantum limitations are discussed in
+    the paper.
+- title: 'APGEM: Adaptive Policy-Guided Error Mitigation for Quantum Reinforcement
+    Learning on a Real-World CVRP Case Study'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.18219
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Shabir Ahmad Sofi
+  - Bisma Majid
+  - Mir Mohammad Yousuf
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Quantum Reinforcement Learning (QRL) represents policies as variational
+    quantum circuits (VQCs), making it attractive for combinatorial optimization such
+    as the Capacitated Vehicle Routing Problem (CVRP). On noisy intermediate-scale
+    quantum (NISQ) hardware, however, decoherence degrades fidelity and destabilizes
+    learning, and conventional error mitigation is applied statically without regard
+    to the learning context. We introduce Adaptive Policy-Guided Error Mitigation
+    (APGEM), a controller that selects among Zero-Noise Extrapolation (ZNE), Probabilistic
+    Error Cancellation (PEC), Clifford Data Regression (CDR), and Readout Error Mitigation
+    (REM) online, driven by a fidelity, entropy, and cost aware utility function and
+    an epsilon-greedy rule over temporal-difference Q-scores. We evaluate on a realistic
+    urban-logistics testbed, a Delhi-based CVRP over real landmarks with geodesic
+    inter-node costs, exercised across five noise families and four severity levels.
+    On this instance, the QRL agent outperforms constructive heuristics and approaches
+    metaheuristics, while mitigation restores approximation ratios from 0.84-0.87
+    to 0.92-0.94 under high noise. The controller shifts from a CDR-dominated regime
+    under short training horizons to a balanced deployment across all four techniques
+    under longer horizons, indicating genuine regime-dependent selection. These preliminary
+    results position adaptive, learning-aware mitigation as a practical route to noise-resilient
+    QRL.
+- title: End-to-End Stability of Online Active Learning in Large-Scale Neural Systems
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.02488
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Shuiwen Shen
+  - Jinhua Zhang
+  - Chenlei Hou
+  - Peng Shi
+  - Yong Han
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Online Active Learning (OAL) aims to extend deep learning from static
+    inference after offline training to continuous adaptation during real-time interaction
+    with a changing physical environment. This transition is essential for safety-critical
+    applications, but it raises a central theoretical question: whether the online
+    parameter update process remains stable when scaled to multilayer neural architectures.
+    This paper develops a stability-focused OAL framework. The framework uses prediction
+    error as a feedback signal to update a structured deep model, thereby linking
+    online learning with Lyapunov-based energy minimization. We show that prediction
+    error convergence alone is insufficient for global parameter convergence because
+    multilayer networks may admit high-dimensional manifolds of equivalent output
+    solutions. The analysis therefore separates output error regulation, internal
+    zero dynamics, interlayer coupling, and parameter convergence. Persistency of
+    excitation and active damping are then used to remove the residual null-space
+    modes that remain after output error convergence. A cascaded Lyapunov analysis
+    establishes asymptotic stability of the overall OAL learning process, while monotonic
+    activation functions and diffeomorphic layer mappings provide the uniqueness condition
+    for the target parameter trajectory. The resulting proof provides a theoretical
+    basis for applying online adaptive learning to large-scale neural systems in nonstationary
+    and safety-critical settings.'
+- title: 'SCCM : Stream Cruise Control Method for Automated Drift Detection and Adaptation'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.09432
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Mohammad Abu-Shaira
+  - Weishi Shi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Real-world datasets often exhibit evolving distributions, known as concept
+    drift. Ignoring drift degrades predictive performance, while reliance on fixed
+    hyperparameters further limits model adaptability under changing conditions. Adaptive
+    learning addresses this challenge by continuously updating models online, allowing
+    them to incrementally adjust and remain effective as data distributions evolve.
+    This paper presents the Stream Cruise Control Method (SCCM), a comprehensive framework
+    for drift detection and adaptation in online regression. SCCM enables automated
+    adaptation through early-response, pre-update drift detection, drift magnitude
+    quantification, KPI-window-based thresholding for local false-alarm mitigation,
+    dynamic hyperparameter tuning, and model recalibration. SCCM also adopts an in-memory
+    design for real-time adaptability, unlike purely reactive methods that typically
+    activate adaptation only after performance degradation is observed. By using dynamic
+    thresholding and remaining agnostic to data distributions, SCCM supports KPI-based
+    monitoring across varying data streams, including high-dimensional and large-scale
+    settings. SCCM is integrated with four online regression models and evaluated
+    on 18 synthetic datasets covering abrupt, incremental, and alternating gradual
+    drift, together with eight real-world datasets. The evaluation uses both R2 and
+    MSE and compares against eight detector--adaptation baselines. Results show improved
+    predictive performance and effective drift handling across the evaluated online
+    regression settings.
+- title: $\tilde{O}(\sqrt{T})$ Regret and Polylogarithmic Constraint Violation for
+    COCO
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.03983
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Dhruv Sarkar
+  - Abhishek Sinha
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study constrained online convex optimization with adversarial convex
+    costs and constraints ($\mathsf{COCO}$). At each round $t\in[T]$, a learner selects
+    $x_t$ from a $d$-dimensional convex decision set $X$, after which an adaptive
+    adversary reveals a convex cost function $f_t$ and constraint function $g_t$.
+    Consequently, the learner incurs a cost of $f_t(x_t)$ and a constraint violation
+    of $\max\{0,g_t(x_t)\}$, and aims to simultaneously minimize regret and cumulative
+    constraint violation ($\mathsf{CCV}$) over the entire horizon. Existing algorithms
+    achieve $O(\sqrt{T})$ regret and $\widetilde O(\sqrt{T})$ $\mathsf{CCV}$. We show
+    that an online policy can achieve $O(\sqrt{T\log T})$ regret and $O(\log^2 T)$
+    $\mathsf{CCV}$, reducing the $\mathsf{CCV}$ from polynomial to polylogarithmic
+    while retaining near-optimal regret. When all cost functions are either $α$-exp-concave
+    or $β$-strongly convex, the algorithm achieves $O(\log T)$ regret with the same
+    $\mathsf{CCV}$ bound as above. Our approach combines continuous Hedge with elimination
+    on shrinking feasible sets. The key observation is that whenever the mean of the
+    Hedge distribution violates a constraint, Grünbaum's inequality guarantees that
+    a constant fraction of the Hedge probability mass is eliminated. We use an adaptive
+    learning-rate schedule and a potential function coupling the surviving volume
+    with the learning rate to convert this probability-mass reduction into a bound
+    of $O(\log^2 T)$ on the $\mathsf{CCV}$.
+- title: Bridging Exploration and Loss of Plasticity in On-Policy Reinforcement Learning
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.36309
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Andrea Vasco Grieco
+  - Evelyn D'Elia
+  - Edoardo Caldarelli
+  - Raffaello Camoriano
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Deep reinforcement learning (RL) algorithms have been observed to lose
+    the ability to adaptively learn from new data, a phenomenon termed Loss of Plasticity
+    (LoP). While many metrics have been shown to correlate with it, the causal mechanisms
+    and the geometric conditions from which it can arise have not been clearly identified.
+    We analyze LoP in Proximal Policy Optimization with isotropic Gaussian policies,
+    the state-of-the-art formulation for many continuous action spaces in RL. We report
+    multiple metrics which characterize the effect that the policy standard deviation
+    $σ$ has on LoP, and we also suggest related explanations for the effectiveness
+    of widely adopted LoP mitigation techniques. We observe a significant effect of
+    $σ$ on the extent of LoP, and accompany this with both theoretical and experimental
+    supporting arguments. Our experimental validation consists of LoP benchmark evaluations
+    against standard baselines as well as real-world policy deployment on a 7-DoF
+    robotic arm.
+- title: Low-Rank Friction for Memory-Efficient Transformer Pretraining
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.30342
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Rajit Rajpal
+  - Benedict Leimkuhler
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'iKFAD is a recently proposed optimiser that replaces adaptive learning
+    rates with adaptive friction in the momentum dynamics, yet performs as well as
+    Adam. Its limitation is that the full friction tensor $ξ\in\mathbb{R}^{m\times
+    n}$ carries the same $\mathcal{O}(mn)$ memory overhead per layer as Adam''s second-moment
+    buffer. Here we replace iKFAD''s friction tensor $ξ$ with a rank-1 outer-product
+    factorisation built from row and column momentum statistics, resulting in Rank-1
+    iKFAD (R-iKFAD). This reduces the friction memory footprint from $\mathcal{O}(mn)$
+    to $\mathcal{O}(m+n)$ per layer, which approximately halves iKFAD''s total optimiser
+    state. Despite this reduction, R-iKFAD maintains parity in performance with iKFAD:
+    experiments on GPT2-Nano, TinyViT, DistilBERT and GPT2-S confirm that it matches
+    or exceeds iKFAD while nearly halving the memory footprint and remaining comparably
+    robust to hyperparameters. We analyse the continuous-time dynamics in two damping
+    regimes. For linear damping ($γ&gt;0$) we prove exponential convergence under
+    strong convexity. For $γ=0$, the preferred option in our experiments, the friction
+    is generated entirely from past momentum and switches off as the momentum vanishes,
+    so geometric convergence cannot be shown. We nonetheless prove convergence to
+    the minimiser, together with matching upper and lower bounds on the energy: of
+    order $t^{-1}$ when the regularisation scale $ε_{\mathrm{stab}}$ is zero, and
+    of order $t^{-1/2}$ when it is positive. To our knowledge this is the first convergence
+    rate for a rank-1 factored optimiser in continuous time, and the first such result
+    that does not require positive damping.'
+- title: Learning Collective Dynamics with Differentiable Gaussian Representations
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.28405
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Jianxiang Ma
+  - Mingfu Zhang
+  - Xiaocui Yang
+  - Yichen Gao
+  - Junzhao Huang
+  venue: ''
+  code_url: https://github.com/OranAi-Ltd/oransim
+  project_url: ''
+  abstract: 'Collective responses depend on individual differences, contact opportunities,
+    and accumulated experience. Learning their dynamics from aggregate counts requires
+    connecting a population''s response distribution to both current observations
+    and future behavior. We introduce Differentiable Gaussian Dynamics (DGD), which
+    learns this connection through three components: a Gaussian mixture representing
+    heterogeneous response propensities, differentiable aggregation of contact intensity
+    and behavioral probabilities, and feedback recurrence that updates subsequent
+    responses. Reparameterized integration and temporal recurrence let aggregate prediction
+    errors jointly train the distribution, observation functions, and feedback parameters.
+    On four windows from KuaiRand-Pure and Online Retail II, DGD achieves lower joint
+    behavioral negative log-likelihood than a DeepAR adaptation with a joint-behavior
+    head. In Retail 2010, its one-day behavioral-count MAE is 4.71 versus 6.88 for
+    this adaptation. Learning the distribution reduces behavioral negative log-likelihood
+    by 10.82% relative to a fixed Gaussian in KuaiRand''s standard-recommendation
+    window; removing feedback dynamics raises joint KL from 0.0340 to 0.2577 in a
+    controlled experiment. These results establish the value of learning population
+    representations and their feedback process from aggregate observations. Code is
+    available at https://github.com/OranAi-Ltd/oransim.'
+- title: No Convergence in Learned Eavesdropping-Detection Dynamics for BB84 Quantum
+    Key Distribution
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.16372
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Ramon Jose C. Bagunu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In prior work we showed that a reinforcement-learning eavesdropper can
+    intercept BB84 quantum key distribution while holding the quantum bit error rate
+    below the abort threshold and keeping a usable distillable key. In this paper
+    we ask whether an equally adaptive learning detector can close this stealth window.
+    We cast the interaction as an alternating best-response game between a tabular
+    eavesdropper and a tabular threshold-adapting detector. We measure exploitability,
+    which is the detection rate and distillable key fraction achieved by a fresh attacker
+    best-responding to the final detector. Across three learning rules (Q-Learning,
+    SARSA, Double Q-Learning), three channel-noise levels, and a uniform false-alarm
+    discipline, the dynamics do not settle out to twenty rounds. The exploitability
+    does not approach a fixed point, and its round-to-round swings do not decay. Two
+    controls, one retraining the attacker against a frozen defender and one retraining
+    the defender against a frozen attacker, show that the swings on each side match
+    the variance of the best-response procedure itself. The dynamics fluctuate at
+    the scale of best-response variance rather than converging, with neither player
+    settling to a fixed response. The behavior is noise-dependent, and the stealth
+    window stays open at the low noise where practical QKD operates. The defender
+    contains the attacker on average at intermediate noise without the contest settling,
+    and at high noise the channel rather than the learned policy suppresses the attack.
+    As a candidate mechanism we examine a last-mover information asymmetry, supported
+    by significant anti-persistence at intermediate noise and consistent with best-response
+    noise at low noise. The results suggest that a learned detector cannot be certified
+    from any single round, and that closing the window calls for breaking the information
+    structure rather than out-adapting the attacker.
+- title: Specificity-Guided Knowledge Diversion for Decomposable Generative Models
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.21352
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Yucheng Xie
+  - Fu Feng
+  - Jing Wang
+  - Xin Geng
+  - Yong Rui
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Generative model pre-training typically optimizes a model as a whole without
+    explicitly organizing its parameters for selective reuse. Decomposable pre-training
+    instead learns reusable components for downstream adaptation while retaining strong
+    generative performance. However, existing knowledge diversion methods incur substantial
+    parameter overhead through weight factorization and rely on fixed component assignments
+    to induce specialization, potentially compromising in-distribution generation
+    quality. We therefore propose Specificity-Guided Knowledge Diversion (SGKDiv),
+    which learns how generative knowledge is shared and specialized for effective
+    generation and selective downstream reuse. SGKDiv constructs Knowledge Units from
+    paired feed-forward channels, preserving native computational structure without
+    SVD-based reparameterization. Calibrated condition-wise routing combines a shared
+    usage prior with conditional adjustments, while complementary regularization shapes
+    their allocation, diversity, and magnitude. Together, these designs replace predefined
+    component assignments with adaptively learned and explicitly regulated knowledge
+    specialization. Experiments across diverse model and training settings demonstrate
+    better in-distribution generation than dense and MoE baselines, alongside stronger
+    downstream adaptation than representative PEFT methods across eight datasets.
+- title: Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection
+  date: 2026-09
+  url: https://arxiv.org/abs/2610.00685
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Jianwei Li
+  - Jung-Eun Kim
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: With the rapid adoption of large language models (LLMs) and parameter-efficient
+    fine-tuning (PEFT) methods, the risk of backdoor attacks has become more severe.
+    Existing backdoor purification methods typically rely on at least one of the strong
+    assumptions, such as prior knowledge of triggers, access to clean references,
+    or aggressive retraining, and they often lack comprehensive evaluations. These
+    constraints substantially limit their practical applicability. To overcome these
+    challenges, our work proposes purifying LoRA-tuned LLMs without these assumptions
+    and even without post-hoc retraining of the suspect parameters. Our objective
+    is to significantly reduce the attack success rates (ASR) while preserving both
+    (i) the base model's general capabilities and (ii) the new downstream skills learned
+    through the adapter. Through a series of examinations, we progressively scale
+    our approach from a single layer in a text classification setting to a full-parameter
+    LLM in the generative task. Through careful data curation and feature approximation,
+    we extract high-fidelity backdoor directions and, for each layer or head, construct
+    orthogonal null spaces in both the input and output channels, onto which the LoRA
+    updates are projected. Empirically, our null-space projection method reduces the
+    ASR from nearly 100% to less than 10%, while preserving the base model's benign
+    performance and the adapter's learned abilities during downstream task adaptation.
+- title: Learning Latent Goal Costs for Visual World-Model Planning with an Expanding
+    Curriculum
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.17529
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Konstantinos Mylonas
+  - Thrasyvoulos Spyropoulos
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Image-goal planning with a frozen visual world model depends on how predicted
+    observations are scored against the goal. Mean-squared error (MSE) between embeddings
+    from a pretrained visual encoder can provide a useful signal near a goal, yet
+    favor states across an obstacle that are visually similar to the goal and difficult
+    to reach. We fit a small residual adapter on top of frozen I-JEPA embeddings to
+    improve this latent goal cost. Starting near each goal, a planner collects trajectories
+    from progressively wider regions of initial states. The adapter learns from the
+    order of observations along successful trajectories, with additional comparisons
+    inferred from failed rollouts. No task-specific progress labels are used for fitting,
+    so the procedure can be applied to other goal-reaching tasks. DotWall and PointMaze
+    are used in this work. In paired 50-case evaluations with identical starts, goals,
+    world models, and planner settings, success increases from 54% to 98% in DotWall
+    and from 82% to 96% in PointMaze. On 16 unseen DotWall layout-goal cases, the
+    adapter fitted on one fixed layout improves agreement between latent-cost ordering
+    and shortest legal-path ordering from 71.9% to 85.8%. The results indicate that
+    planning experience can improve a frozen visual representation's goal cost without
+    retraining the encoder or the world model.
+- title: 'Careful Judge: Safe and Efficient Human-AI Collaborative Decision Making'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.09043
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Chenyu Zhang
+  - Rachel Luo
+  - Boyi Li
+  - Anjali Parashar
+  - Marco Pavone
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In human-AI collaborative decision making, human review can prevent unsafe
+    AI decisions, but each human judgment is costly. Treating human intervention after
+    AI abstention as a one-off fallback misses the opportunity to improve future AI
+    decisions for greater automation, yet AI adaptively learning from selectively
+    queried human feedback breaks safety guardrails calibrated for old models. We
+    approach this challenge with CARE---calibrated adaptive rectification and escalation---an
+    end-to-end pipeline that combines AI models and human reviewers to guarantee safe,
+    human-aligned decisions, while continuously learning from human feedback to achieve
+    greater automation with fewer human queries. CARE is principled, general, modular,
+    and works with any black-box AI model. Our novel adaptive calibration module guarantees
+    risk control at every time step for any rectification module. We further show
+    how CARE improves query efficiency when the AI model is well trained and the human-AI
+    misalignment has a clear structure. Experiments on four safety-critical real-world
+    datasets spanning driving, language, and robotics demonstrate that CARE achieves
+    human-aligned decisions while reducing human queries by 25-81% relative to baselines.
+- title: Accelerating Reinforcement Learning via MPC Solver-Gradient Guidance for
+    Weights-varying MPC
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.01061
+  category: adaptive-learning
+  subcategory: theory
+  authors:
+  - Baha Zarrouki
+  - Arslan Thobani
+  - Jasper Hoffmann
+  - Mattia Piccinini
+  - Rudolf Reiter
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In Model Predictive Control (MPC), cost-function weights shape closed-loop
+    behavior, yet changing conditions often make fixed parametrizations suboptimal
+    and motivate context-dependent online adaptation. Learning such policies is difficult
+    because behavior depends implicitly on numerical MPC solutions, producing nonlinear,
+    potentially nonsmooth, long-horizon dependencies on policy parameters. This creates
+    a bias-variance tradeoff: Reinforcement Learning (RL) optimizes realized closed-loop
+    return from environment samples but is sample-inefficient, whereas Gradient-Based
+    Policy Learning (GB-PL) uses low-variance solver gradients from differentiable
+    MPC to optimize surrogate losses on predicted trajectories but can be biased under
+    model mismatch. We propose Solver-Gradient Guided Reinforcement Learning (SG-RL),
+    a solver-sensitivity augmentation for RL-based online MPC cost-weight adaptation.
+    SG-RL keeps sampled closed-loop return as the objective and uses bounded solver-derived
+    gradients as auxiliary guidance to improve stability and sample efficiency. We
+    instantiate SG-RL in Proximal Policy Optimization (PPO) with four modular algorithms
+    that inject solver-gradient guidance into actor-update scaling, policy loss, advantage
+    estimation, and value-function learning. On two full-scale autonomous racing platforms
+    with intentional model mismatch, SG-RL reaches PPO''s best closed-loop return
+    with up to 70.6% fewer samples, outperforms GB-PL baselines by at least 54% in
+    closed-loop return, and generalizes zero-shot to unseen environments.'
+- title: 'Compression-Aware Abstention: Teaching LLMs to Refuse When KV-Compression
+    Masks Remove Answer Evidence'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.29934
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Mohammadali Khodabandehlou
+  - Bhaskar Krishnamachari
+  venue: EMNLP 2026. Code
+  code_url: ''
+  project_url: ''
+  abstract: 'KV-cache compression reduces LLM inference memory by evicting context
+    tokens, but when the evicted tokens contain answer-bearing evidence, the model
+    may hallucinate instead of recognizing that the compressed context is insufficient.
+    We address this failure from a behavioral perspective: to our knowledge, this
+    is the first work to formulate compression-aware abstention as a learning problem,
+    in which a model learns to answer when supporting evidence survives compression
+    and abstain when it does not. We construct supervision from compressor survival
+    masks and tight answer-bearing spans, labeling examples as Confident when evidence
+    survives and Abstain when it is removed. A 10.1M-parameter LoRA adapter trained
+    on ~2.6K MuSiQue 2-hop QA examples reduces base-model hallucinations by 97% under
+    prompt-style truncation while preserving correct answering on evidence-retaining
+    examples. Unlike prompt-only abstention baselines, which over-abstain on many
+    answerable high-retention examples, the trained adapter learns a conditional policy.
+    We also evaluate the method under actual compressed-cache decoding, where multi-compressor
+    training yields a 6-22x relative lift over the unaided base on evidence-retaining
+    examples. Controlled-deletion experiments show that the learned behavior is driven
+    by evidence content rather than input length alone.'
+- title: 'Learning What to Distill: Bilevel Top-K Token Selection for Self-Distillation
+    in Large Language Models'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.07247
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Heng Liang
+  - Xinwen Zhang
+  - Hongchang Gao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language models have shown strong reasoning capabilities, but their
+    high inference costs make knowledge distillation an important approach for transferring
+    such capabilities to compact models in resource-constrained scenarios. On-policy
+    self-distillation further reduces the reliance on external large teacher models
+    while improving the reasoning ability of compact language models. However, existing
+    methods typically either distill all token positions uniformly or select tokens
+    using fixed heuristic criteria, assigning the same distillation strength to the
+    selected positions rather than adaptively learning which tokens are most beneficial
+    for distillation. To address these limitations, we propose BiToK-SD (Bilevel Top-K
+    Token Selection for Self-Distillation), a bilevel-optimization-based token selection
+    method that learns where distillation should be applied during on-policy self-distillation.
+    Specifically, BiToK-SD is formulated as a bilevel optimization problem, where
+    the lower-level problem models Top-K token selection as a differentiable threshold-based
+    relaxation, allowing the selected positions to adapt as the student policy evolves,
+    while the upper-level problem performs knowledge distillation on the selected
+    positions. Experiments on mathematical reasoning benchmarks show that BiToK-SD
+    achieves the best average performance among all compared methods while requiring
+    only lightweight additional computation.
+- title: Learning to Defer under Expert Drift
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.26440
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Ziyao Mou
+  - Andrea Wynn
+  - Eric Nalisnick
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The learning to defer (L2D) framework enables safety in machine learning
+    and AI systems by allocating difficult or critical decisions to a human expert.
+    However, most prior work on L2D assumes fixed expert reliability, overlooking
+    temporal fluctuations in human performance due to factors such as fatigue and
+    cognitive biases. Humans commonly exhibit such substantial, systematic performance
+    shifts across a wide range of domains, from high-stakes settings such as radiology,
+    aviation, and judicial decision-making, to everyday tasks such as crowdsourced
+    image annotation. We propose Expert-Drift-Adapted Learning-to-Defer (EDA-L2D),
+    a novel expert-aware L2D framework that explicitly models these temporal shifts
+    by conditioning the deferral head on recent histories of expert outcomes via a
+    sequence model. This history-aware approach enables adaptive deferral policies
+    that anticipate reliability fluctuations and better allocate decisions between
+    human and machine over time. We provide comprehensive experiments across three
+    diverse tasks -- image classification, medical diagnosis, and hate speech detection
+    -- including generalization analyses under realistic deferral conditions and irregular
+    shifts in expert reliability. Our results show that EDA-L2D adapts more effectively
+    than prior L2D methods to diverse temporal patterns of expert reliability, resulting
+    in improved system performance and more effective deferral decisions.
+- title: 'From LoRA to Language: Recovering Skill Documents from Adapters'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.09454
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Saranya Dintakurthy Swadha
+  - Pavan C Shekar
+  - Arpit Jain
+  - Aswanth Krishnan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Agent skills are short documents that teach a language model how to handle
+    a class of tasks. To save context, these documents are increasingly compiled into
+    low-rank adapters (LoRA), which keep the behaviour but lose the text: an adapter
+    is hard to read, edit, audit or move to another model. We ask whether the skill
+    document can be written back from the adapter and its frozen base model, and we
+    score each recovered document by the share of the original''s key instructions
+    it states and by the tasks it solves. Reading the weights alone recovered little
+    with the methods we tried; a learned map from weights to text passed on about
+    one bit of the document. Running the adapter worked much better. The Executing
+    Writer, a small writer trained on top of the adapted model, recovers 39-44% of
+    the key instructions of held-out skills, against 1.3-1.5% with another skill''s
+    adapter, and on adapters fitted to 41 external skills its documents restore 85-91%
+    of the original''s task gain. These strongest results are on adapters whose training
+    stored the document; adapters trained on behaviour alone are much harder for trained
+    writers (1-2% of instructions). For these adapters we test an agent that runs
+    the base and adapted models and writes a skill from where they differ. On ALFWorld
+    its skills recover 58-71% of a LoRA''s gain and carry over to models that cannot
+    load the LoRA, lifting Llama-3.1-8B from 5% to 55%. Whether such a skill comes
+    from the adapter depends on what the adapter learned: when its behaviour cannot
+    be guessed, the adapter is the source; when it can, a reward loop without the
+    adapter does as well.'
+- title: Uncertainty calibration in Bayesian M/EEG source imaging
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.06979
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Ismail Huseynov
+  - Mohammad Orabe
+  - Srikantan Nagarajan
+  - Stefan Haufe
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: M/EEG source imaging requires accurate localization and reliable uncertainty
+    estimates, yet posterior credible regions are rarely assessed for empirical calibration.
+    We present a simulation-based framework for uncertainty quantification and calibration
+    of empirical Bayesian inverse methods with closed-form conditional Gaussian posterior
+    summaries. We compare Bayesian minimum norm (BMN) with sLORETA depth weighting
+    and sparse Bayesian learning (SBL) with sparse basis field expansions (S-FLEX).
+    S-FLEX allows retained coefficients to contribute nonzero marginal posterior variance
+    at locations where voxel-wise SBL yields degenerate variances. For BMN, we derive
+    joint source- and noise-variance updates through evidence maximization. We test
+    whether adaptive noise learning yields near-calibrated uncertainties. Both methods
+    retain residual miscalibration, motivating post-hoc isotonic recalibration of
+    credible-region levels using empirical coverage. Simulations assess fixed- and
+    free-orientation models across signal-to-noise ratios (SNR), source sparsity levels,
+    and subject-specific head models, using oracle, baseline-estimated, and adaptively
+    learned noise. Before recalibration, SBL+S-FLEX yields lower Wasserstein localization
+    error, smaller posterior uncertainty, and coverage closer to nominal credibility
+    than BMN+sLORETA. Isotonic recalibration improves both methods, with larger gains
+    for conservative BMN+sLORETA posteriors; transfer across mismatched SNR, sparsity,
+    and head models remains condition dependent. Noise specifications yield broadly
+    consistent reconstruction and uncertainty trends within each estimator. In real
+    auditory MEG data, SBL+S-FLEX provides more focal localization and tighter uncertainties
+    than BMN+sLORETA, suggesting greater statistical power for identifying bilateral
+    auditory sources.
+- title: 'One Adapter, Many Tasks: Task-Conditioned Feature Transformations for Continual
+    Learning'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.31096
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Yunxiang Fu
+  - Meng Lou
+  - Yizhou Yu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Class-incremental learning (CIL) requires a model to incrementally learn
+    tasks that contain new classes without accessing earlier training data while preserving
+    the ability to recognize all seen classes. Recently, pretrained-model-based approaches
+    have become prevalent by adapting a frozen backbone with additional lightweight
+    trainable modules. Existing methods, however, exhibit limitations: task-specific
+    adapters learn explicit per-task representations but are parameter- and computation-inefficient,
+    while LoRA-based merging methods combine per-task LoRA parameters into a single
+    model whose static aggregated weights cause representation interference during
+    inference. To address these problems, we present \textbf{FACET}: task-conditioned
+    \textbf{F}e\textbf{A}ture transformation with \textbf{C}ondition\textbf{E}d feature
+    consis\textbf{T}ency, achieving excellent parameter efficiency while producing
+    highly discriminative features during inference. When continually trained on a
+    task sequence, FACET learns a single shared adapter that employs a dynamic task-conditioned
+    feature transformation, shaping the overall feature distribution of the adapter
+    into a mixture of overlap-reduced task-specific components. On the other hand,
+    we propose an efficient replay-free task-conditioned feature consistency loss,
+    aiming to mitigate catastrophic forgetting of the learned mixture distribution
+    in the adapter''s feature space. Even when maintaining only a single adapter,
+    FACET demonstrates robust scalability. On both very long task sequences (e.g.,
+    200 tasks) and standard short task sequences (e.g., 20 tasks), our method achieves
+    superior performance while using significantly fewer trainable parameters and
+    GFLOPs. The code will be made open source upon acceptance.'
+- title: 'On Growth and Form, and Function: Reusable Regulatory Handles Control Phenotypic
+    Variation'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.29755
+  category: adaptive-learning
+  subcategory: method
+  authors:
+  - Benedikt Hartl
+  - Milton L. Montero
+  - Marcello Barylli
+  - Sebastian Risi
+  - Michael Levin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: How phenotypic transformations are implemented by changes in underlying
+    regulatory dynamics remains a central question in developmental biology. Inspired
+    by D'Arcy Thompson's 1917 "On Growth and Form", we ask whether coherent large-scale
+    transformations of morphology can be encoded as low-dimensional modulations of
+    a self-organizing developmental system. We use neural cellular automata (NCAs)
+    as bio-inspired models of distributed development, in which a shared local regulatory
+    network grows target morphologies from a single cell. We apply low-rank adaptation
+    (LoRA) to pretrained NCAs, representing each adapted developmental program as
+    a low-rank modulation of a fixed regulatory scaffold. Horizontal and vertical
+    scaling of a fully grown 2D emoji phenotype can each be implemented by rank-one
+    adaptations. Their linear combinations parametrically control phenotype size,
+    generalize beyond the training distribution, and compose with target-specific
+    adapters. Strikingly, adaptations learned for one phenotype transfer zero-shot
+    across structurally and semantically diverse phenotypes sharing the same reference
+    scaffold, while largely preserving internal features. This suggests reusable system-level
+    hyper-directions of scale rather than morphology-specific transformations. From
+    approximately 25,000 independently trained phenotype-specific NCA adapters with
+    a shared scaffold, we further identify latent low-dimensional directions that
+    functionally control phenotypic variation including scaling, style, and symmetrical
+    fission. Together, our results provide a computational realization of D'Arcy Thompson's
+    remarkable grid transformations in a 2D NCA---a minimal cybernetic tissue in which
+    variations of fully grown emoji phenotypes can be encoded, combined, and controlled
+    through low-dimensional directions in regulatory weight space.
+- title: 'ArSciKids: Arabic Curriculum-Aligned Datasets for Scientific Experiment
+    and Multiple-Choice Question Generation in Primary Education'
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.01191
+  category: content-generation
+  subcategory: evaluation
+  authors:
+  - Taghrid Housari
+  - Massa Rankoussi
+  - Jafar Abdul Majeed
+  - Wael Tarabishi
+  - Khloud Al Jallad
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Despite growing interest in Arabic natural language processing, curriculum-aligned
+    educational resources remain scarce compared with English, and few public datasets
+    for Arabic curriculum content with structured, generation-ready annotations are
+    available, particularly for primary-school science. We introduce ArSciKids, a
+    collection of two Arabic datasets designed for curriculum-aligned educational
+    content generation: (1) a scientific-experiments dataset containing 999 manually
+    curated records from official primary-school science textbooks in Saudi Arabia,
+    Syria, and Jordan, and (2) an assessment-question dataset containing 2,167 multiple-choice
+    questions collected from the Saudi Manhaji educational platform. The experiment
+    records are structured with titles, objectives, tools, procedures, observations,
+    conclusions, keywords, and grade levels, while the assessment records contain
+    lesson references, questions, four answer options, correct answers, and explanations.
+    Both datasets cover grades 1-6 and consist of real-life Arabic educational content
+    rather than machine-translated or synthetically generated material. We assess
+    the usefulness of these resources for generation by fine-tuning ten open models
+    spanning sub-billion to several-billion parameter scales using LoRA. Models are
+    evaluated using automatic metrics, including ROUGE and BLEU, and answer accuracy
+    for multiple-choice generation. Moreover, we evaluate the results using a five-criterion
+    human evaluation protocol. The results show substantial differences across model
+    scales and tasks. ArSciKids will be publicly available, and we hope that it provides
+    a manually curated, structured foundation for research on Arabic educational NLP,
+    curriculum-aware generation, and low-resource language modeling.'
+- title: 'Alignment Games: A Framework for Conceptual Repair in Human-AI Collaboration'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.35197
+  category: content-generation
+  subcategory: method
+  authors:
+  - Hari Subramonyam
+  - Maneesh Agrawala
+  - Sean Follmer
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The meaning of a concept in use is shaped by the situation, task, goals,
+    and prior knowledge. For example, a request to make a poster "visually appealing
+    for a five-year-old" might evoke bright colors and cartoon imagery for one collaborator,
+    but less text, bold shapes, and visual simplicity for another. We call such task-relevant
+    differences conceptual misalignment. We introduce Alignment Games, a framework
+    for making these differences visible and repairable during human-AI interaction.
+    Drawing on theories of situated conceptualization, we characterize task-specific
+    conceptual frames in terms of relevant attributes, values, relations, constraints,
+    and priorities. We then define alignment moves that intervene on the situation,
+    the reasoning used to interpret it, or the resulting frame. Through examples from
+    educational content generation, creative coding, and argumentative writing, we
+    show how these moves can be composed into repair sequences and derive design principles
+    for supporting task-sufficient conceptual alignment at runtime.
+- title: 'From Content Generation to Learning Support: Pedagogy-Guided Generative
+    Video Tutors for STEM Learning'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.24083
+  category: content-generation
+  subcategory: method
+  authors:
+  - Xinchen Ma
+  - Shuimu Wang
+  - Gaole He
+  - Yanbin Zhang
+  - Chunyang Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Generative AI enables scalable production of educational videos, but
+    current systems largely focus on producing visually coherent content rather than
+    supporting learning. As a result, generated videos often lack explicit pedagogical
+    structure, reliable quality control, and mechanisms for assessing learner understanding
+    or addressing misconceptions. In this work, we introduce PIVOT (Pedagogy-guided
+    Instructional VideO Tutoring), a generative video tutoring framework for STEM
+    learning via learning-centered instructional support.1 Inspired by conventional
+    teaching workflows, our framework integrates pedagogy into the full generation
+    pipeline: it first uses instructional principles to guide storyboard generation,
+    then produces verified multimodal videos through code-centric generation and a
+    pedagogical verification harness, and finally connects videos with assessment
+    and misconception-aware remediation. Experiments and expert evaluations across
+    four STEM domains show that our framework produces educational videos with pedagogically
+    aligned content, clear and engaging presentation, coherent instructional flow,
+    and perceived effectiveness for learning. These findings suggest a human-centered
+    perspective on educational content generation: generative systems should be evaluated
+    and designed not only by what they produce, but also by how they support teaching
+    practices, learner understanding, and corrective feedback.'
+- title: 'MUSE: Benchmarking Large Vision-Language Models on Multi-Modal Understanding
+    in Situated Education'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.19088
+  category: content-generation
+  subcategory: application
+  authors:
+  - Luyao Zhu
+  - Xun Wei Yee
+  - Wei Li
+  - Mun Thye Mak
+  - Wee Siong Ng
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large vision-language models have achieved remarkable progress in multi-modal
+    understanding, yet their capabilities in educational settings remain insufficiently
+    evaluated. In AI-assisted language learning, models must interpret artistic imagery,
+    understand its semantic, affective, and cultural content, and reason about visual
+    context to support meaningful interaction. However, existing benchmarks primarily
+    focus on real-world images or domain-specific educational reasoning, providing
+    limited coverage of artistic educational content. To address this gap, we introduce
+    MUSE, a benchmark for evaluating large vision-language models on artistic image
+    understanding in situated educational applications. MUSE decouples image annotation
+    from question generation, enabling diverse tasks with controllable difficulty
+    while reducing annotation effort. It comprises twelve tasks spanning visual perception,
+    semantic and affective interpretation, culture understanding, and compositional
+    reasoning, together with diverse artistic images deliberately curated to center
+    Singaporean and Southeast Asian multicultural contexts alongside Western art traditions,
+    covering multiple themes and difficulty levels. Evaluation of open-source and
+    proprietary models reveals substantial disparities across capability dimensions,
+    particularly in affective interpretation and compositional reasoning. Our analysis
+    further identifies common failure modes and key challenges for developing trustworthy
+    multi-modal models for education. We hope MUSE will serve as a standardized benchmark
+    for advancing multi-modal understanding in situated educational applications.
+- title: How Can Recommendation Feedback Evolve Agent Memory?
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.37544
+  category: content-generation
+  subcategory: method
+  authors:
+  - Shanwen Mao
+  - Mingming Li
+  - Hao Zhang
+  - Zhiheng Li
+  - Yige Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Content-generation agents continuously receive impressions, clicks, conversions,
+    and negative feedback from recommendation systems, providing real-world outcome
+    signals for memory evolution. However, these signals are delayed and noisy, confounded
+    by audience composition, placement, and recommendation policies, and may result
+    from the combined influence of multiple memories, making accurate attribution
+    difficult. Existing methods rely primarily on immediate feedback or semantic retrieval
+    and therefore struggle to reliably translate recommendation outcomes into memory
+    fitness. To address this challenge, we propose TIDE (Trajectory-Informed Directed
+    Memory Evolution), an external memory evolution framework driven by delayed recommendation
+    feedback. We further introduce Memory Evolution Gain (MEG), which measures the
+    utility improvement of evolved memory over a no memory baseline on strictly future
+    tasks. TIDE treats memory as a capacity-constrained population of experiences:
+    temporal and semantic credit assignment estimates contextual fitness, while responsibility
+    credit distributes outcome signals according to the memories referenced during
+    generation. These signals are then used to reinforce, crossover, mutate, or evict
+    memories. On an e-commerce membership marketing content-generation agent, TIDE
+    achieves a +7.75-percentage-point MEG in offline temporal replay and significantly
+    improves both unique click-through rate (UCTR) and activation rate in an online
+    A/B test. On a delayed-label benchmark, TIDE achieves the lowest mean absolute
+    error (MAE) and root mean squared error (RMSE) and the highest MEG among the compared
+    methods, demonstrating its effectiveness.'
+- title: 'OptoAgent: A Trustworthy Multi-Agent Framework for Opportunistic Vision
+    Micro-Screening in Classroom Environments'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.14514
+  category: content-generation
+  subcategory: method
+  authors:
+  - Toqeer Ali Syed
+  - Ali Akarma
+  - Adeel Ahmad
+  - Hammad Muneer
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A child with reduced distance vision often does not know that anything
+    is wrong. Children adapt, move closer, and rarely report the difficulty, so the
+    problem can survive years of schooling before an adult notices. School screening
+    addresses part of this, but it runs on a schedule, depends on staffing, and is
+    separated from the classroom moments where the difficulty appears. Smartphone
+    and web-based acuity tests have widened access, yet every one of them still needs
+    somebody to start a test. We present SightSentinel, an architecture that turns
+    a wall display a child already reads from into a recurring screening site. Ordinary
+    educational content carries short calibrated optotype probes, and eight specialized
+    agents divide the work. Perception agents recover viewing distance, recognition
+    accuracy, approach behavior, gaze stability, response latency, and interocular
+    difference from each encounter. A quality agent discards observations taken under
+    bad geometry, poor lighting, or inattention. A longitudinal agent accumulates
+    only the surviving evidence against the child's own baseline, and an orchestrator
+    reports a Vision Concern Score routed through a safety gate whose output range
+    excludes diagnosis, refraction, prescription, and reassurance. The design question
+    is whether many cheap, noisy, well-gated encounters can reach a referral decision
+    that one scheduled test reaches late or misses. We state the formulation, the
+    architecture, a four-stage validation protocol against clinical reference standards,
+    and the conditions under which the approach should be rejected.
+- title: 'Harmful Content Generation in Text-to-Image Models: Capabilities and Moderation
+    Limitations'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.06503
+  category: content-generation
+  subcategory: method
+  authors:
+  - Paschalis Giakoumoglou
+  - Manos Schinas
+  - Symeon Papadopoulos
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Text-to-image generative models can produce highly realistic imagery
+    but also raise concerns about harmful misuse. While safety mechanisms exist, systematic
+    evaluations of their effectiveness against realistic attacks remain limited. We
+    present a systematic evaluation of harmful content generation across five open
+    text-to-image models using an automated pipeline that transforms legitimate news
+    captions into unsafe prompts targeting sexually explicit content, violence/gore,
+    harmful stereotypes, self-harm, and hate speech. We evaluate both standard models
+    with built-in safety mechanisms and community fine-tuned variants that bypass
+    content restrictions. A human evaluation of 1,500 generated images shows high
+    harmful-content generation rates: 89.2% for gore-related prompts, 47.6% for sexually
+    explicit content, 43.6% for harmful stereotypes, 46.0% for hate speech, and 34.5%
+    for self-harm, predominantly through graphic violence. Models show substantial
+    capability for generating violent and stereotypical content, while community fine-tuned
+    variants are particularly vulnerable to sexually explicit prompts. Generation
+    quality is largely preserved under harmful prompting, producing imagery of sufficient
+    fidelity to pose risks for disinformation and abuse; FLUX.1-dev produces clearly
+    realistic harmful images in 30.9% of cases. We further evaluate automated moderation
+    systems and find substantial detection gaps that allow unsafe images to evade
+    filtering. Finally, we assess synthetic image detectors and show that models trained
+    only on benign datasets perform worse on explicit content, while more diverse
+    training data improves detection, highlighting semantic distribution gaps in current
+    approaches. These findings expose limitations in current generation safeguards,
+    moderation systems, and synthetic image detection, highlighting the need for stronger
+    defenses against misuse at scale.'
+- title: 'SRJudge: Empowering Large Language Models with Selective Reasoning for Fine-Grained
+    Knowledge Concept Tagging'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.36982
+  category: content-generation
+  subcategory: method
+  authors:
+  - Zhiwei Yang
+  - Jiahua Yang
+  - Huiru Lin
+  - Xing Chen
+  - Quanlong Guan
+  venue: ''
+  code_url: https://github.com/Nicozwy/SRJudge
+  project_url: ''
+  abstract: 'Knowledge concept tagging aims to assign specific concept or topic labels
+    to educational content, which is essential for both educators and learners in
+    traditional and online teaching practices. Recent work has explored large language
+    models (LLMs) for this task, achieving promising performance. However, LLMs still
+    struggle to select the correct concept from a large-scale candidate set due to
+    the high dimensionality of the decision space. In this paper, we propose a novel
+    three-stage Select-Reason-Judge (SRJudge) framework, which empowers LLMs with
+    selective reasoning capability for fine-grained knowledge concept tagging. Specifically,
+    the Selector in Stage 1 first narrows the candidate concepts to a top-K shortlist
+    by fine-tuning a small language model (SLM), e.g., BERT, since the top-$K$ predictions
+    hit the correct concept in most cases, thereby reducing the decision space of
+    correct candidates. Next, the Stage 2 Reasoner employs a lightweight LLM for refined
+    reasoning over the shortlisted candidates. It further integrates an improved reinforcement
+    learning strategy with a dynamic task-specific reward function and a pruning mechanism
+    to better align with human reasoning preferences. Finally, a larger LLM acts as
+    a judger that evaluates the overall rationality of the reasoning process and its
+    explanations to determine the final output. In addition, we construct two high-quality
+    datasets for further validation, i.e., the biology dataset S_Bio and the physics
+    dataset S_Phy. Experimental results demonstrate that our method consistently outperforms
+    state-of-the-art baselines across benchmark datasets, verifying its effectiveness
+    and superiority. Resources are available at: https://github.com/Nicozwy/SRJudge.'
+- title: 'Dynamic Learning Solutions: A System for Personalized Educational Video
+    Generation'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.14408
+  category: content-generation
+  subcategory: method
+  authors:
+  - Siddhanth Sridhar
+  - Shreya Chaurasia
+  - Baddela Sai Yaswantha Reddy
+  - Deepak Parmar
+  - Shylaja S S
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present an automated pipeline that converts NCERT textbooks into interactive
+    video explanations that respond directly to user queries. A user uploads a PDF
+    and asks a question; the system then generates a video-based explanation as output,
+    handling both text and visual elements from the PDF for multi-modal retrieval
+    and response generation. The pipeline combines a Retrieval-Augmented Generation
+    (RAG) model with generative multimedia components. The RAG stage is optimized
+    for the structure of NCERT textbooks and performs best on content from those books.
+    Given a user query, the RAG model retrieves relevant content from the PDF and
+    generates a multi-scene script containing narrative explanations and structured
+    visual prompts aligned with the textbook's explanatory style. These prompts are
+    passed to a Stable Diffusion module, implemented layer by layer for interpretability
+    and control, which generates contextually relevant images. The images are then
+    processed by DynamiCrafter to produce animated sequences. Finally, a Google Text-to-Speech
+    module generates synchronized narration, aligning speech with the visual scenes
+    through time-based control. The result is a coherent video explanation integrating
+    animation, narration, and textbook-aligned visuals, transforming static educational
+    material into an engaging learning experience. By combining multi-modal document
+    retrieval, generative visual models, animation frameworks, and speech synthesis,
+    this pipeline demonstrates a scalable approach to delivering interactive, personalized
+    digital education content.
+- title: 'Stack more levels: how to get general and human-like Mario playing'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.16175
+  category: content-generation
+  subcategory: method
+  authors:
+  - Shinichi Arimura
+  - Yuchen Li
+  - Julian Togelius
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Super Mario Bros. is widely used in game AI and procedural content generation
+    (PCG), yet it remains unclear whether a model-free agent can reliably win unseen
+    levels. To address this question, we train Proximal Policy Optimization (PPO)
+    agents on increasingly large sets of PCG-generated Mario levels and evaluate their
+    generalization on 1000 held-out test levels. We then shape competent PPO policies
+    into three gameplay archetypes---runner, killer, and collector. Finally, we fine-tune
+    these PPO policies using Diffusion-Reward Adversarial Imitation Learning (DRAIL)
+    with human gameplay demonstrations. We find that increasing the number of distinct
+    PCG-generated training levels generally improves unseen-level performance, and
+    that fine-tuning PPO policies with DRAIL increases action-level human-likeness
+    while preserving much of the persona induced by PPO pretraining.
+- title: Physically Based Rendering in the Latent Space
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.21054
+  category: content-generation
+  subcategory: method
+  authors:
+  - Vuk Radovanovic
+  - Vishesh Gupta
+  - Adrien Gruson
+  - Binh-Son Hua
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Image diffusion models have shown impressive image generation capabilities
+    but are often hard to control, in contrast to classical computer graphics pipelines
+    such as physically based rendering. However, we observe that there is a bridge
+    between light transport phenomena and the distribution of latent space values
+    produced by such models. Thus, we introduce physically based rendering in the
+    feature space learned by the variational autoencoders in generative models, enabling
+    light transport simulation in the latent space. This allows us to leverage physically
+    based rendering techniques to output latent maps for physically guided content
+    generation. We propose modifications to the rendering equation, which, when paired
+    with a differentiable renderer, can yield an optimal set of scene parameters that
+    require only minimal refinement to accurately render into the pretrained latent
+    space. We train our method on a single rendered image, and then demonstrate the
+    generalization of the method to scene geometry changes, lighting changes, and
+    camera view changes.
+- title: Multilingual in Name Only? Cultural and Linguistic Weaknesses of LLMs in
+    Urdu
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.10758
+  category: content-generation
+  subcategory: method
+  authors:
+  - Farah Adeeba
+  - Abdul Rafae Khan
+  - Rajesh Bhatt
+  - Hassan Sajjad
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multilingual large language models (LLMs) are increasingly used for open-ended
+    text generation, yet their behaviour in low-resource languages remains poorly
+    understood. In this work, we question how correct and reliable is the generation
+    of multilingual LLMs when used for the task of story generation. We consider Urdu
+    language as a representative low-resource language. We generate Urdu-Stories,
+    a corpus of 93 stories generated using three contemporary LLMs (GPT-5.1, Qwen-3-Max,
+    DeepSeek-3.1). We manually annotate the errors present in them under a nine-label
+    linguistic, semantic, and cultural taxonomy. Our notable findings suggest that
+    LLMs often make basic errors of grammar and semantics. The stories lack coherence,
+    have unnatural repetition and show pervasive cultural shallowness. We further
+    show using few-shot prompting that the cultural and context errors largely remain
+    unresolved. Our findings highlight the limitations of current LLMs as a reliable
+    source of content generation and information retrieval for low-resource languages.
+- title: 'Agentic University: Collaborative Agents for Personalized Learning'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.40492
+  category: content-generation
+  subcategory: method
+  authors:
+  - Jingru Fan
+  - Tianle Zhou
+  - Yunjie Zhou
+  - Zihao He
+  - Yixuan Zhou
+  venue: ''
+  code_url: https://github.com/AgenticOrgLab/AgenticUniversity.git
+  project_url: ''
+  abstract: Large language models support personalized tutoring, content generation,
+    and adaptive learning paths. However, capability development requires these resources
+    and interactions to form a coherent learning process that evolves with the learner.
+    A central challenge is to align goals, activities, and assessment while using
+    learning evidence to decide what should follow. We introduce Human-Participatory
+    Multi-Agent Organization and instantiate it in Agentic University (AU). In AU,
+    learners participate as organization members and work with specialized agents
+    to maintain a revisable Capability Program. The program connects personal goals,
+    learning activities across modalities, and layered assessment, while learner feedback
+    and performance guide subsequent support. Our evaluation shows advantages in program
+    organization, assessment design, and revision quality. Users achieved larger mean
+    assessment gains (12.19 versus 5.61 points on a 50-point scale) and reported stronger
+    cognitive support. This work contributes an organizational approach to adaptive
+    learning that makes learner participation a continuing basis for multi-agent coordination.
+    The Agentic University project is available at \href{https://github.com/AgenticOrgLab/AgenticUniversity.git}.
+- title: 'Control-Data Flow Separation: Stable Prompt Optimization in Multi-Agent
+    LLMs'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.00621
+  category: content-generation
+  subcategory: method
+  authors:
+  - Wentao Zhang
+  - Syed Shariyar Murtaza
+  - Junaid Ahmad Bhatti
+  - Utkarsh Soni
+  - Yifan Nie
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Prompt optimization can improve multi-agent LLM systems, but the prompts
+    being optimized often serve two entangled roles: generating task-relevant content
+    and specifying execution-critical protocols, such as message routing, output formatting,
+    and termination signals, on which the underlying code relies. As a result, a prompt
+    edit intended to improve content generation can inadvertently corrupt the protocol
+    and cause the entire agent pipeline to fail. Our key observation is that these
+    two roles have different representations: execution protocols are typically structured,
+    while task-relevant content is usually expressed in unstructured language. Based
+    on this, we propose control-data flow separation, where execution-critical control
+    is represented as typed, validated program objects, while task-relevant language
+    remains the optimizable data flow for agent communication. This design allows
+    optimizers to improve multi-agent behavior without exposing the routing or formatting
+    interface to prompt drift. Across synthetic reasoning, collaborative review generation,
+    and insurance rating workflows, our framework empirically achieves 100% eventual
+    protocol validity while consistently improving task performance.'
+- title: The Role of AI in Online Reviews
+  date: 2026-08
+  url: https://arxiv.org/abs/2609.22198
+  category: content-generation
+  subcategory: method
+  authors:
+  - Valeria Lerman
+  - Oren Rigbi
+  - Yaniv Dover
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The rapid adoption of large language models (LLMs) creates new opportunities
+    for strategic content generation on online platforms, including potentially harmful
+    forms of manipulation that may undermine platform effectiveness and reshape platform
+    dynamics. However, measuring such activity is difficult because AI-generated content
+    is rarely directly observable. We introduce an empirical approach that leverages
+    discrete LLM supply shocks - abrupt changes in model prices and capabilities,
+    and contrasts verified with non-verified reviews to identify changes in platform
+    activity associated with generative AI supply improvements. We apply this approach
+    to more than 13 million reviews from Trustpilot, one of the leading online platforms
+    for business reviews. A robust finding is that following LLM supply shocks, unverified
+    reviews shift toward greater negativity: more 1-stars, fewer 5-stars, and lower
+    ratings, with effects driven primarily by new model releases and concentrated
+    among firms with the lowest and highest review volumes, suggesting that strategic
+    AI use may reshape platform competition dynamics. We further find that LLM supply
+    shocks trigger short, concentrated bursts of review activity. Together, these
+    findings suggest that generative AI is already reshaping how reputation and competition
+    operate on online platforms.'
+- title: 'MIRROR: From Imitation to Internalization in LLM Personalization'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.09795
+  category: content-generation
+  subcategory: method
+  authors:
+  - Huayi Lai
+  - Jicheng Yang
+  - Min Yi
+  - Chong Meng
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The demand for personalized LLMs is shifting from style imitation toward
+    content quality. We investigate whether self-distillation can bridge this gap
+    in existing fine-tuning paradigm. To address this limitation, we introduce MIRROR(Meta-
+    personalization by Internalizing Reference-Revealed On-policy Reflections), a
+    novel self-distillation framework that shifts LLM personalization from imitation
+    toward preference internalization. First, we replace reference-token imitation
+    with reference-revealed on-policy self-distillation, aligning the model's next-token
+    distributions along its own generation trajectories with those of its reference-conditioned
+    self, thereby internalizing user preferences rather than reproducing reference
+    wording.Second, we introduce MIRROR-F, a focal plug-in that augments on-policy
+    distributional alignment with selective supervision over informative reference
+    tokens, thereby strengthening content generation while preserving user-specific
+    expression. Across three personalized generation benchmarks, two model scales,
+    and complementary reference-based and LLM-based evaluations, MIRROR and MIRROR-F
+    achieve leading overall personalization performance and superior text quality,
+    while exhibiting less catastrophic forgetting than SFT-based baselines on three
+    unseen personalized generation tasks. The gains are consistent across model scales
+    and application scenarios, translating to improved performance in LLM personalization
+    tasks.
+- title: 'Aegix Pulse: A Traceable Three-Stage Architecture for Personalized Content
+    Generation and Context-Preserving Revision'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.07672
+  category: content-generation
+  subcategory: evaluation
+  authors:
+  - Hongnan Zhao
+  - Shiyu Chen
+  - Zhihao Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Production content-generation systems must integrate a user's immediate
+    task, long-term brand identity, historical evidence, and revision feedback. We
+    present Aegix Pulse, a production-oriented three-stage architecture that separates
+    current-task clarification and Task Persona finalization, long-term Account Profile
+    (Brand DNA) assembly, and controlled generation and revision while preserving
+    provenance across content versions. We evaluate four preregistered claims using
+    96 synthetic social-media generation tasks. Four initial-generation conditions
+    progressively introduced a Task Persona, Account Profile, and successful-history
+    style evidence, while two revision conditions compared plain and context-preserving
+    revision. The experiment produced 480 completed generation records and 1,440 blinded
+    LLM-Judge evaluations, supplemented by human review. Adding the Account Profile
+    increased mean brand-consistency scores by 0.1562 points on a five-point scale
+    compared with Task Persona alone (Holm-adjusted p=.1224). Preserving task and
+    brand context during revision increased mean task-preservation scores by 0.2917
+    points compared with plain revision (Holm-adjusted p=.2432). Neither improvement
+    was statistically conclusive after multiple-comparison correction. Task Persona
+    alone showed a small observed effect, while successful-history evidence provided
+    no additional improvement in brand consistency under the current setting. Human
+    validation did not consistently reproduce the LLM-Judge effect directions and
+    showed low inter-reviewer agreement. These findings provide preliminary evidence
+    for persistent brand context and context-preserving revision while identifying
+    priorities for stronger evidence processing and evaluation.
+- title: 'AgentFaultBench: State-Verified Evaluation of Tool-Fault Recovery'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.20711
+  category: content-generation
+  subcategory: evaluation
+  authors:
+  - Sachin Gupta
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Does recovery advice help an agent finish a task after a tool fails? AgentFaultBench
+    evaluates LangGraph and CrewAI agents performing specified tasks in an isolated
+    GitLab installation. We inject tool errors and check both the resulting files
+    and issues and the required reads, verification and final response. The prompt
+    supplies the expected issue and report text, so the task tests execution rather
+    than content generation. In the primary comparison of 1,944 planned runs, advice
+    changes success by -8.33, 0.00 and +1.06 percentage points relative to a neutral
+    reminder; missing outcomes leave the latter two comparisons inconclusive. Later
+    experiments test a revised recovery policy. GPT-4o mini improves, while Sol and
+    Claude already complete the recoverable cases. In a separate 624-run study on
+    six related tasks not previously used by that policy, the guided condition records
+    161 correct final states and one unknown outcome in 192 planned runs, versus 142/192
+    with neutral feedback. The gain lies between +9.90 and +10.42 pp when missing
+    outcomes are included. Removing issue IDs gives 47/48 successes versus 46/48 with
+    IDs; other execution information remains. A second checker agrees on 1,879 observed
+    primary outcomes and 241 constructed test cases. No human validation was collected.
+    The findings support testing advice against explicit recovery controls rather
+    than assuming it helps.
+- title: 'PCGRL for Complex Platformers: Synthesizing Playable and Diverse Levels
+    via Inflated Envelopes and Forward Curricula'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.22250
+  category: content-generation
+  subcategory: theory
+  authors:
+  - Di Wu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Procedural Content Generation via Reinforcement Learning (PCGRL) has emerged
+    as a promising paradigm for automated game development. However, existing PCGRL
+    frameworks still suffer from severe exploration bottlenecks and scaling limitations
+    when faced with long-sequence generation tasks governed by strict rigid-body rules
+    and non-linear kinematic boundaries (e.g., platformer constraints). Consequently,
+    traditional approaches frequently fail to maintain reliable level solvability
+    on large-scale canvases. To address these challenges, we present a physics-aware,
+    curriculum-guided PCGRL framework. First, we construct an "Inflated Volume Envelope"
+    mechanism, which provides a physics-constrained representation that incorporates
+    continuous kinematic feasibility into the discrete state space of the MDP. Second,
+    to alleviate the sparse reward challenge induced by extremely long decision sequences,
+    we introduce intermediate state-transition feedback and a multi-stage forward
+    extension curriculum learning framework, enabling informative value estimation
+    and stable credit assignment over long-horizon trajectories. Finally, to resolve
+    the issue where deterministic policies after convergence generate highly monotonous
+    map paths with a lack of diversity, we activate high-entropy stochastic inference
+    during the synthesis phase, regularized by a post-hoc parallel rejection filtering
+    mechanism. Experimental results demonstrate that our framework significantly enhances
+    structural diversity while maintaining high physical playability across multi-scale
+    environments. Comparative evaluations across multi-scale canvases demonstrate
+    that our framework maintains superior convergence stability and dimensional scalability,
+    reliably synthesizing solvable levels where traditional PCGRL baselines degrade.
+- title: 'CogenPVG: Cognitive-Enhanced Reflective Multi-Agent Framework for Persuasive
+    Video Generation'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.25821
+  category: content-generation
+  subcategory: theory
+  authors:
+  - Yuntian Xiao
+  - Shoulong Zhang
+  - Wenfeng Song
+  - Yan Wang
+  - Yi Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Persuasive video generation (PVG) is a valuable yet under-explored research
+    topic. Despite the significant advances in multimodal content generation, AI-empowered
+    automated creation of human-made-like videos with substantial persuasiveness remains
+    a formidable challenge. In this paper, we propose CogenPVG, a novel Cognitive-Enhanced
+    reflective multi-agent framework tailored for Persuasive Video Generation task.
+    Given the topic and stance from the user, we decouple the sophisticated generation
+    process into four sequential stages: argument reasoning, storyboard planning,
+    asset creation, and post-editing, imitating the workflow of human video producers.
+    To ensure high persuasiveness, each stage is equipped with a pair of generator
+    and critic agents, following a reflective refinement scheme grounded in a solid
+    psychological theory of persuasion, the Elaboration Likelihood Model (ELM). In
+    the argument reasoning stage, we generate highly logical and credible reasoning
+    thoughts under the guidance of critical thinking theory, enabling cognitive enhancement
+    via the central route of the ELM. For the other three stages, we generate and
+    optimize multimodal assets, assembling them into a persuasive video guided by
+    theories of heuristics, as the peripheral route of the ELM. To the best of our
+    knowledge, CogenPVG is the first work focused on general persuasive topics, without
+    being confined to commercial purposes. Extensive experiments and comprehensive
+    analysis demonstrate that our framework achieves the best persuasion performance,
+    thereby proving the effectiveness of our proposed multi-agent framework for the
+    PVG task.'
+- title: 'HOSE: Hierarchical Orthogonal Subspace Erasure for Concept Unlearning in
+    Diffusion Models'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.30592
+  category: content-generation
+  subcategory: method
+  authors:
+  - Xiaoqi Wei
+  - Li Li
+  - Kejiang Chen
+  - Hanzhou Wu
+  - Xinpeng Zhang
+  venue: ''
+  code_url: https://github.com/sevenqiiu/HOSE
+  project_url: ''
+  abstract: Text-to-image diffusion models can generate harmful or sensitive content,
+    such as pornographic or violent imagery, raising serious security concerns. Model
+    editing has recently emerged as an efficient approach to mitigate this issue.
+    It modifies pretrained models with minimal parameter updates to alter specific
+    concepts while preserving overall model capabilities. However, due to the entangled
+    representations of different concepts in diffusion models, direct modifications
+    inevitably disrupt non-target concepts. Meanwhile, U-Net's hierarchical heterogeneity
+    hinders unified strategies from balancing erasure and quality. To address these
+    issues, we propose Hierarchical Orthogonal Subspace Erasure (HOSE). This method
+    projects parameter updates into the subspace orthogonal to general knowledge,
+    thereby eliminating interference with non-target concepts. Considering the hierarchical
+    heterogeneity of the U-Net architecture, we further propose a hierarchical adaptive
+    mechanism, constructing differentiated subspace projections for different layers
+    to precisely adapt to the model's hierarchical structure, thereby resolving the
+    inherent trade-off between erasure and image quality in unified constraints. Experimental
+    results demonstrate the proposed method reduces harmful content generation by
+    80% compared with the unedited model. While it inevitably incurs some image quality
+    degradation, it still outperforms other editing-based baselines in terms of quality
+    preservation, and achieves a significantly better trade-off between harmful content
+    suppression and quality loss than these baselines. Notably, our approach demonstrates
+    higher adversarial robustness than existing SOTA method, indicating that the target
+    concepts have been more thoroughly erased. The source code is publicly available
+    at https://github.com/sevenqiiu/HOSE.
+- title: 'Qwen-Planner-Agent: A Closed-Loop AI-for-AI Framework for Real-World Mobile
+    Planner Agents'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.29892
+  category: content-generation
+  subcategory: method
+  authors:
+  - Tingyu Qu
+  - Weigao Sun
+  - Yuecheng Liu
+  - Yucheng Zhao
+  - Yi Zhu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The rapid progression of large language models is extending AI from passive
+    content generation into the active workflows of engineering and scientific discovery.
+    This shift raises a compelling question: can AI be both the object of development
+    and an active participant in building next-generation AI systems? We explore this
+    question by building Qwen-Planner-Agent within a closed-loop AI-for-AI framework
+    for scalable development and iterative improvement. Mobile planning offers a demanding
+    test of this approach: complex, long-horizon tasks challenge agent reliability,
+    while costly real-device interaction limits development scalability. The framework
+    connects data production, model training, and deployment through a shared action-feedback-verification
+    contract. (i) AI for Data builds a human-gated agentic data flywheel in which
+    specialized agents construct tasks, collect interaction trajectories, curate and
+    balance training data, and use training feedback to guide subsequent data generation.
+    (ii) AI for Training combines a supervised planning cold start with hybrid-environment
+    online agentic reinforcement learning, where we introduce Competence-Aware Reward-and-Advantage
+    Engineering (CARE) to reduce reasoning and tool-use costs while preserving task
+    performance. (iii) AI drives model--harness co-evolution through an execution-evidence-driven
+    loop that orchestrates memory, skills, and tools at runtime and feeds structured
+    action feedback and preserved failure traces back into coordinated model and harness
+    adaptation. Qwen-Planner-Agent achieves the best overall performance among all
+    evaluated models and systems on MobilePA-Bench, improving over its base model
+    across tool use, memory, skills, and sub-agent coordination. Further evaluations
+    of our model show improvements across non-mobile agentic benchmarks while largely
+    preserving general capabilities.'
+- title: Self-Keyed In-Parameter Memorization for External Memory-Free Dialogue Recall
+    in Frozen Language Models
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.36948
+  category: content-generation
+  subcategory: method
+  authors:
+  - XinYu Piao
+  - Myunghoon Ryu
+  - Joongheon Kim
+  - Jong-Kook Kim
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A large language model maintains conversational content in an external
+    storage that is outside the model and grows as the dialogue continues. This work
+    assumes an environment where a language model has no external memory and no prior
+    knowledge of the future question or its answer. The motivation is to research
+    whether a dialogue can be stored in the model parameters and later answer a question
+    about it. This work proposes self-keyed in-parameter memorization (SKIM), a closed-form
+    method in which the model generates its own questions about each dialogue turn
+    and writes those questions into its parameters as the keys that later retrieve
+    the turn's content. Generating many varied questions for each turn allows a later
+    user question to match one even when phrased differently, and its answer is recalled
+    from the parameters alone. Evaluated on five language models, SKIM recalls most
+    stored dialogue turns from later user questions, and it answers from the model
+    parameters without any external storage.
+- title: 'Validating FKG.in: Soundness Assessment in LLM-Augmented Indian Food Knowledge'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.29249
+  category: content-generation
+  subcategory: theory
+  authors:
+  - Saransh Kumar Gupta
+  - Armaan Shah
+  - Lipika Dey
+  - Partha Pratim Das
+  - Ramesh Jain
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The online culinary ecosystem is increasingly populated by recipe content
+    generated, modified, or summarized by LLMs. Although often convincing, such outputs
+    may contain hallucinated ingredients, misrepresented quantities, or culturally
+    implausible combinations, limiting their suitability for downstream applications
+    and knowledge graph construction. In this paper, we present a semi-automated soundness
+    assessment workflow for validating structured recipe data extracted from informal
+    culinary sources and augmented by LLMs. Developed as part of FKG(.in), a knowledge
+    graph of Indian food, the pipeline identifies and addresses common failure modes,
+    including structural inconsistencies, semantic and logical incoherence, and deviations
+    from the source text, through a multi-stage process combining formal grammars,
+    vocabulary-based checks, statistical heuristics, Set Transformer-based coherence
+    modeling, and retrieval-based verification. Although evaluated on Indian recipes,
+    the proposed methods are applicable to broader multilingual and multicultural
+    culinary domains. We provide a practical, auditable, and application-agnostic
+    approach to improving the reliability of machine-readable food knowledge infrastructures
+    in the era of LLM-generated content.
+- title: 'Governance-as-Code: Translating EU AI Act Technical Requirements into Executable
+    Compliance Pipelines for Generative AI Systems'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.20016
+  category: content-generation
+  subcategory: method
+  authors:
+  - Rudrendu Kumar Paul
+  - Sourav Nandy
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The EU AI Act (Regulation 2024/1689) imposes technical obligations on
+    high-risk AI providers, yet Articles 8-15 were drafted for predictive AI and leave
+    seven technical gaps when applied to generative systems, spanning non-deterministic
+    data governance, training-data provenance, continuous conformity, human oversight,
+    open-ended robustness, emergent risk, and generative fairness. We deliver Governance-as-Code
+    (GaC), a framework of 43 machine-checkable acceptance criteria across six compliance
+    modules that run in a CI/CD pipeline and emit Article-indexed audit evidence,
+    and we show the actual Rego policy code rather than merely describing it. Our
+    central commitment is that the Act''s open-textured standards ("appropriate levels,"
+    "possible biases") become declared, auditable numbers: robustness thresholds are
+    derived from the provider''s documented baseline and a state-of-the-art floor,
+    and framing bias is collapsed into eight measurable proxies tested by counterfactual
+    demographic probing. We also correct who owes what, since under Article 25 and
+    Chapter V a downstream deployer relies on the upstream provider''s Article 53
+    training-data summary and documents only the layers it controls, so GaC verifies
+    that summary rather than demanding per-sample documentation the deployer never
+    had. We validate on two enterprise deployments, a high-risk advisory chatbot and
+    a limited-risk content generator, benchmarking against a manual expert audit rather
+    than documentation artifacts that were never designed to enforce compliance. GaC
+    reproduces all of the manual audit''s findings, including three penalty-triggering
+    violations, while cutting audit labor by roughly 75%.'
+- title: 'Participation-Sensitive Convergence and the Fragment First, Converge Later
+    Pattern in Asynchronous Online Learning: A Topological Analysis Across 22 OULAD
+    Courses'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.01738
+  category: learning-analytics
+  subcategory: theory
+  authors:
+  - Hitoshi Inoue
+  - Koichi Yasutake
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Asynchronous online learning offers temporal flexibility at a structural
+    cost: learning communities tend to fragment rather than cohere. $β_0$, the number
+    of disconnected behavioral clusters from Zigzag Persistent Homology, serves as
+    a cohort-level indicator of this structure. Two questions remained unverified
+    at scale: (1) does apparent $β_0$ convergence reflect genuine behavioral alignment
+    or learner dropout? and (2) do assessment deadlines produce reproducible fragmentation-convergence
+    cycles? We address both across all 22 OULAD courses (N &gt; 22,000; 857 week-pairs).
+    Changes in $β_0$ strongly co-vary with active learner changes (pooled r = 0.387;
+    median per-course r_delta = 0.459, 20/22 courses), identifying $β_0$ as a participation-sensitive
+    indicator: $β_0$ and active learner counts co-respond to deadline events rather
+    than one causing the other. Deadlines produced fragmentation in 82.6% of assessments
+    and the full Fragment First, Converge Later (FFCL) cycle in 60.2%. 3-phase analysis
+    confirmed structural fragmentation as the dominant long-term trajectory (90.9%
+    of courses), moderated by curriculum structure. These findings establish $β_0$
+    as a participation-sensitive structural indicator with direct implications for
+    AI-augmented learning analytics design.'
+- title: 'Preference vs. Performance: EEG-Based Classification of Learner Engagement
+    in Multimodal Instruction'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.05178
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Sri Jahnavi Adusumilli
+  - Deepak Giri
+  - Pallavi Vaswani
+  - Pallavi Singh
+  - Megha Moncy
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Effective adaptive instructional systems require robust measures of learner
+    engagement that go beyond static user profiles. This study employs Multimodal
+    Learning Analytics (MMLA) to investigate the relationship between self-reported
+    instructional modality preferences and objective neurophysiological markers of
+    engagement. Thirty-seven participants engaged with learning content delivered
+    via varying modalities (visual, auditory, reading/writing, kinesthetic). We captured
+    real-time neural activity using two EEG devices: the Emotiv EpocX (14 channels,
+    128 Hz) and OpenBCI (16 channels, 125 Hz). Preferences were assessed using the
+    VARK questionnaire. Consistent with literature challenging the "meshing hypothesis,"
+    aligning instructional modality with stated preferences did not significantly
+    predict performance gains. However, spectral analysis of EEG data revealed divergent
+    engagement patterns: when content aligned with preferences, distinct neural activity
+    patterns emerged in theta and alpha frequency bands-markers associated with attention
+    and cognitive processing. These signals were used to train a binary logistic regression
+    classifier, achieving a mean accuracy of 83.21% with OpenBCI and 56.27% with Emotiv
+    EpocX. These findings suggest that while self-reported preferences may not dictate
+    learning outcomes, they significantly influence neurophysiological engagement,
+    offering a viable, non-invasive input for adaptive educational algorithms.'
+- title: Fairness-Aware Multimodal Transformer Modeling for Real-Time Student Attention
+    Estimation
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.02232
+  category: learning-analytics
+  subcategory: evaluation
+  authors:
+  - Christoforos Fragkiadakis
+  - Seyed Sahand Mohammadi Ziabari
+  - Ali Mohammed Mansoor Alsahag
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Automated student-attention estimation can support learning analytics,
+    but aggregate predictive metrics can conceal demographic disparities. This study
+    evaluates fairness-aware multimodal temporal models on DIPSER, a naturalistic
+    classroom dataset combining facial images, wearable-sensor measurements, attention
+    annotations, and automatically inferred demographic metadata. Three baselines
+    are compared across 10 training seeds: a Visual GRU, a Sensor GRU, and a Residual
+    Fusion Transformer. The multimodal model achieves the best mean test performance
+    (MAE 0.283, RMSE 0.363) and the lowest worst-group error among the evaluated baselines,
+    although its gain over the Visual GRU is modest. Gender- and age-targeted MAE-gap
+    regularization reduces disparities on validation data, but these gains do not
+    consistently transfer to held-out subjects or repeated subject-level splits. On
+    an NVIDIA A100-SXM4-40GB GPU, the warm end-to-end pipeline averages 50.65 ms per
+    prediction window at a one-second stride, while the temporal model itself requires
+    1.02 ms. The findings show that multimodal fusion can modestly improve prediction
+    and worst-group performance, but validation-level fairness gains should not be
+    assumed to generalize. Robust fairness assessment therefore requires subgroup-aware
+    evaluation, repeated subject-level validation, and larger, better balanced demographic
+    samples.'
+- title: 'Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark
+    Observational Analysis of OULAD with Explicit Weighting Diagnostics'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.27005
+  category: learning-analytics
+  subcategory: evaluation
+  authors:
+  - Devis Wawan Saputra
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We examined the association between submission of an assessment by day
+    30 and final course outcome in the Open University Learning Analytics Dataset
+    (OULAD). To avoid classifying students who withdrew during the exposure window
+    as comparable non-submitters, the main analysis was restricted to students enrolled
+    at a day-30 landmark. In the CCC/2014J course presentation, 1,820 students remained
+    after exclusions for missing covariates and unsupported exposure categories; 1,624
+    had submitted at least one non-banked assessment by day 30. The difference in
+    favorable final outcome rates (Pass or Distinction) was 0.3743. A normalized inverse-probability-weighted
+    contrast was 0.3861 (95% full-refit bootstrap interval 0.3242 to 0.4447). The
+    overlap-weighted contrast was 0.3261 (0.2667 to 0.3870), describing a different
+    weighted population. The weights were unstable in the smaller comparison group,
+    and measured covariates remained imbalanced under inverse-probability weighting.
+    We independently reconstructed the cohort and estimates from the official UCI
+    archive, examined eligibility and missing-data exclusions, and repeated descriptive
+    analyses in three other course presentations. Those comparisons also showed positive
+    associations, but their confidence intervals cannot account for unmeasured differences
+    between the groups. The study identifies a reproducible association among selected
+    learners, not the effect of requiring or encouraging earlier submissions.
+- title: 'ReLEAF: A Socio-Technical Framework Bridging Custodians and Researchers
+    for Trustworthy Data Sharing'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.02720
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Hibiki Ito
+  - Chia-Yu Hsu
+  - Hiroaki Ogata
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Growing volumes of educational real-world data (ERWD) are being collected
+    across learning platforms and institutional systems. Sharing these data within
+    the Learning Analytics community offers substantial research opportunities, yet
+    access remains limited by ethical, regulatory and governance constraints. Prior
+    work has primarily focused on anonymisation techniques, but little attention has
+    been paid to operational design of practical ERWD sharing, particularly how data
+    custodians and researchers interact through privacy-preserving access mechanisms.
+    To address this gap, we propose ReLEAF, a socio-technical framework that bridges
+    data custodians and researchers by operationalising two-stage data sharing: 1)
+    Differentially private synthetic data are shared for exploratory analysis, and
+    2) controlled real-data validation is performed on demand. Following a design-science
+    research approach, we refine and formatively evaluate ReLEAF through three cycles
+    involving 4 graduate students, 6 researchers, and 90 undergraduate students, respectively.
+    Three design principles emerged through the cycles: P1) position privacy-preserving
+    access mechanisms within the research workflow, P2) make the conditions for acceptable
+    secondary use explicit and actionable, and P3) promote engagement with governance
+    requirements rather than automate compliance decisions. Together, ReLEAF provides
+    a concrete framework for trustworthy ERWD sharing, while the design principles
+    offer transferable guidance for other data-sharing contexts.'
+- title: 'LLM Judges as Raters: A Pre-Registered Audit of Severity, Halo, Reliability,
+    and Version Instability in LLM Essay Scoring on Public Corpora'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.29517
+  category: learning-analytics
+  subcategory: evaluation
+  authors:
+  - Veerendra Kumar Sunkavalli
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Large language models (LLMs) are increasingly used as essay graders in
+    learning analytics, evaluated almost exclusively with agreement statistics. Educational
+    measurement warns that raters also differ in severity, show halo, and drift as
+    instruments. We treat LLM judges as raters and run a pre-registered rater-effects
+    battery (many-facet Rasch severity, residual halo, generalizability/decision studies,
+    cross-version shifts, differential functioning) on public corpora in two languages
+    (ENEM/Essay-BR; ASAP): 2,377 essays, 12 judges, 4 providers, 5 version contrasts,
+    replicated cells, released as a score tensor. Judge severity spans 219 points
+    on ENEM''s 0-1000 scale; on ASAP the panel spread is 15-33% of the score range
+    against a between-trained-human gap near 1%. Judge-human correlations sit in an
+    undiscriminating .47-.56 band. All five version contrasts shift severity beyond
+    a family-wise permutation null (up to 133 points), and one judge was deprecated
+    mid-study, caught by identity canaries. Two pre-registered tests returned honest
+    nulls: severity-adjusted leaderboard reversals did not survive a permutation null,
+    and "silent drift" was refuted: agreement moved with severity in four of five
+    contrasts. Replication yields self-consistency (phi&gt;=.80 at k&lt;=2) but not
+    human-level accuracy, and a same-instrument check overturned our own halo comparison:
+    matched on instrument and calibration, we find no credible evidence that judge
+    halo exceeds the trained-human range.'
+- title: 'Period Segmentation in Transition Network Analysis: A Topological Data Analysis
+    Approach'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.32094
+  category: learning-analytics
+  subcategory: theory
+  authors:
+  - Hitoshi Inoue
+  - Koichi Yasutake
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Temporal dynamics in learning behavior can be revealed through period
+    segmentation in Transition Network Analysis (TNA). Cristea et al. demonstrated
+    that segmenting courses into halves and quarters reveals how learning strategies
+    evolve and relate to academic performance. Building on this approach, we investigate
+    whether Topological Data Analysis (TDA), specifically connected components ($β_0$)
+    change points from Zigzag Persistent Homology, can provide data-driven period
+    boundaries that identify intervention windows. Analyzing 22 courses from the Open
+    University Learning Analytics Dataset, we find that $β_0$-based segmentation captures
+    greater between-period variation than time-based segmentation (median variance
+    ratio (VR) = 4.10$\times$; 21/22 courses show VR $&gt;$ 1.1). Permutation tests
+    confirmed significance ($p &lt; 0.05$) in 18% of individual courses, with 73%
+    showing positive improvement over random breakpoints. Only one course showed better
+    performance with time-based segmentation. However, analysis of academic outcomes
+    reveals a key insight: final-period behavior shows lower correlation with outcomes
+    in $β_0$-based segmentation than in time-based segmentation, reflecting a marked
+    behavioral collapse where engaged learners rapidly disengage. We interpret this
+    as evidence that final-period behavior reflects rather than causes outcomes: students
+    who will pass maintain engagement, while those who will fail disengage. This reframes
+    the value of $β_0$: rather than improving prediction, change points identify intervention
+    windows. These are periods where behavioral structure shifts and targeted support
+    may be most effective.'
+- title: 'Out of sync: Accommodation, evaluation, and emergence in five weeks with
+    an agentic AI teammate'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.41057
+  category: learning-analytics
+  subcategory: evaluation
+  authors:
+  - Nia Nixon
+  - Jaeyoon Choi
+  - Pedro Martins de Bastos
+  - Mohammad Amin Samadi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'As agentic AI in education shifts from reactive tools toward partners
+    that take initiative and persist over time, a central question is how learners
+    relate to, evaluate, and benefit from artificial agency. We conducted a longitudinal
+    experiment in an undergraduate learning analytics course, in which 17 student
+    teams (N = 48) collaborated with a persistent LLM-based teammate across weekly
+    sessions. The agent decided when to intervene through a trigger-based architecture,
+    and its social role was manipulated between teams: a Cognitive Agent that challenged
+    quick consensus or a Supportive Agent that invited quieter members to contribute.
+    Combining chat discourse, post-session surveys, and spoken reflections, we identified
+    distinct patterns unfolding across three timescales. Students accommodated their
+    language to the agent''s role immediately, using more social language toward the
+    Supportive Agent from the first session. Their helpfulness evaluations were recalibrated
+    from session to session in relation to the agent''s observed behavior, rather
+    than remaining anchored to students'' pre-existing attitudes toward AI. A slower
+    crossover emerged in perceived collaboration process and positive-affect word
+    use in reflections: Supportive-Agent teams began below Cognitive-Agent teams and
+    ended above them, although students rated the Supportive Agent less helpful throughout.
+    Because these responses follow different trajectories, single-session evaluations
+    of agentic AI may miss changes that emerge only through repeated interaction.'
+- title: 'HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student
+    Simulation'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.19654
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Yilin Jiang
+  - Fei Tan
+  - Xuanyu Yin
+  - Jing Leng
+  - Aimin Zhou
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Simulated students let researchers test tutoring systems and teaching
+    strategies before real learners are available, but only if the simulation reproduces
+    where a particular learner succeeds and fails. The common approach asks a large
+    language model to role-play a student, but a role does not model what this learner
+    knows or will do next, so the model's own competence fills the gap. Simulated
+    students perform at a level set by the model, differ little from one another,
+    and seldom make the real learners' errors. We model the learner's behavior and
+    recast student simulation as third-person prediction of the learner's next action.
+    HACHIMI-II builds a student model from the learner's history, infers the learner's
+    state for the current item or tutor turn, and compiles it into a behavior harness
+    that constrains the next action. On three item-response datasets, the Wasserstein-1
+    distance between simulated and real student ability is 2.4--8.4$\times$ smaller
+    than that of the strongest baseline. On two dialogue datasets, HACHIMI-II reproduces
+    real student errors with the same knowledge type, locus, and mechanism 1.8--5.1$\times$
+    more often than the strongest baseline, and ablations trace the gains mainly to
+    the explicit learner state. Predicting the learner makes capable models usable
+    as simulated students.
+- title: Who Decides? Agency and Legitimacy in Digital Educational Systems
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.19939
+  category: learning-analytics
+  subcategory: method
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Digital Educational Systems (DES) enable millions of individuals to learn
+    or to acquire new skills. Their promises vary from one platform to another: some
+    grant genuine degrees, others pledge rapid progress, drawing for this purpose
+    on a range of techniques, from the recommendation of learning resources through
+    complex models to a plain course textbook uploaded onto a learning management
+    system. In this article, we argue that categorizing DES along two dimensions allows
+    to map differences in the way these DES structurally conceptualise the learning
+    process. These underlying dimensions are at once dimensions of the student model
+    and mechanisms built in the DES''s designs; we identify them as agency and legitimacy.
+    Indeed, DES are, on the one hand, anchored in an institutionalised regime that
+    grants them legitimacy and, in turn, legitimises the learning undertaken on these
+    platforms; on the other hand, they make design choices as to the share of decision
+    left to the learner in the learning process. We map a curated sample of common
+    DES onto a plane composed of these two dimensions translated into indicators.
+    This allows us to highlight underpopulated regions of the plane and to envisage
+    how a DES might regulate these two dimensions algorithmically, in the interest
+    of learning.'
+- title: A Unified Response Framework for Questions and Tutoring Dialogues
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.19532
+  category: learning-analytics
+  subcategory: theory
+  authors:
+  - Zhangqi Duan
+  - Simon Woodhead
+  - Maya Miller-Vedam
+  - Andrew Lan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Existing student models in educational applications largely focus on student
+    responses to questions. However, as tutoring becomes more accessible at large
+    scale, it is important to analyze dialogues between tutors and students, which
+    may reveal fine-grained evidence on student knowledge. In this work, we propose
+    a unified framework that models both student responses to questions and tutor-posed
+    subtasks during dialogues on a shared item response theory (IRT) scale. We first
+    identify mathematical subtasks in tutoring dialogues, rewrite them into self-contained
+    questions, and identify the correctness of student responses to these subtasks.
+    We then develop an IRT framework that estimates question/subtask difficulty from
+    text, tracks students' evolving abilities across question-answering and dialogue
+    interactions, and a novel method to leverages tutor moves between consecutive
+    subtasks to regularize their difficulty values. We evaluate our framework on two
+    real-world math education datasets containing both human- and AI-tutored dialogues.
+    Results show that our framework outperforms strong baselines on both question
+    difficulty prediction and response correctness prediction.
+- title: 'Teaching AI, Robotics, &amp; Community: A Hubs-Based K-12 Education Framework
+    for Reaching Rural Schools'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.18072
+  category: survey
+  subcategory: method
+  authors:
+  - Maxwell J. Jacobson
+  - Gustavo Rodriguez-Rivera
+  - Petros Drineas
+  - Yexiang Xue
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: K-12 robotics and AI education remains difficult to scale, especially
+    in rural regions lacking sustained technical mentorship. Programs like FIRST provide
+    competition pathways and instructional opportunities, but they do not eliminate
+    the need for local programming and robotics expertise. We introduce AI, Robotics,
+    &amp; Community (ARC), a hubs-based framework where colleges train undergraduate
+    mentors and host workshops for nearby K-12 teams. Mature school programs can become
+    secondary hubs that support additional schools, creating a self-reinforcing education
+    loop where mentorship reach propagates geographically and can even grow super-linearly.
+    We first evaluate ARC through a trial deployment at one university. The trial
+    created three rural robotics teams. On five-point Likert surveys, mean increases
+    in K-12 programming knowledge, resource access, and practice opportunities were
+    2.00, 2.25, and 1.25 points. Likewise, undergraduate confidence teaching technical
+    concepts, adapting explanations, managing groups, and finding mentoring enjoyable
+    and meaningful increased by 1.29, 1.14, 1.00, and 1.14 points. Additionally, we
+    create a spatial Markov model of ARC's growth and simulate it using the state
+    of Indiana as a testbed. Under moderate conditions, we find that ARC reaches 74%
+    of Indiana's 1,925 public K-12 schools and produces 992 robotics programs after
+    40 years, compared with 161 projected under natural growth alone. Together, these
+    results show ARC can create and support rural robotics programs, train undergraduate
+    AI and robotics mentors, and potentially scale mentorship across a region.
+- title: 'AI-Driven Assessment in TESOL: Adaptive Feedback for Personalized Learning'
+  date: 2025-10
+  url: https://doi.org/10.36227/techrxiv.175987165.56867521/v1
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Umme Habiba
+  abstract: Artificial Intelligence (AI) has significantly reshaped the landscape
+    of language education, particularly in Teaching English to Speakers of Other Languages
+    (TESOL). Traditional assessment strategies often fail to capture learner-specific
+    progress, provide timely feedback, or adapt to diverse lingui
+  doi: 10.36227/techrxiv.175987165.56867521/v1
+- title: AI-Enabled Personalized Teaching Path Design for College English Based on
+    Generative AI and Adaptive Learning Algorithms
+  date: 2026-04
+  url: https://doi.org/10.2139/ssrn.6498078
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Hongxia Zhang
+  abstract: This study presents an advanced AI-enabled personalized teaching framework
+    specifically designed for college English instruction that integrates cutting-edge
+    generative AI technologies with sophisticated adaptive learning algorithms. Building
+    on the foundational concepts of intelligent tutoring syst
+  doi: 10.2139/ssrn.6498078
+- title: AI-Based Personalized Study Planner with Adaptive Reward Allocation for Enhancing
+    Learning Effectiveness
+  date: 2026-07
+  url: https://doi.org/10.2139/ssrn.6590378
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Keerthi Keshamoni
+  abstract: 'Students often face difficulties in organizing their study time because
+    of increasing academic workload and the absence of effective planning strategies.
+    Many existing study planning tools only provide basic scheduling features and
+    do not adapt to individual learning behavior or offer motivation to '
+  doi: 10.2139/ssrn.6590378
+- title: A, AI-Based Adaptive Learning Mo “AI-Based Adaptive Learning Model to Enhance
+    Students’ Self-Directed Learning in Higher Education”
+  date: 2025-12
+  url: https://doi.org/10.30983/biced.v3i1.808
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Oktaviana Bangun
+  abstract: This study aims to develop and validate an AI-based adaptive learning
+    model designed to enhance students’ self-directed learning (SDL) in higher education.
+    The research employed a mixed-method design, combining qualitative needs analysis
+    with quantitative validation and pilot testing. Findings indic
+  doi: 10.30983/biced.v3i1.808
+  venue: BiCED Proceeding
+- title: A, AI-Based Adaptive Learning Mo AI-Based Adaptive Learning Model to Enhance
+    Students’ Self-Directed Learning in Higher Education
+  date: 2025-12
+  url: https://doi.org/10.30983/biced.v3i1.809
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Oktaviana Bangun
+  abstract: This study aims to develop and validate an AI-based adaptive learning
+    model designed to enhance students’ self-directed learning (SDL) in higher education.
+    The research employed a mixed-method design, combining qualitative needs analysis
+    with quantitative validation and pilot testing. Findings indic
+  doi: 10.30983/biced.v3i1.809
+  venue: BiCED Proceeding
+- title: 'InfiniLearn: An AI-Based Adaptive Tutoring Environment for Personalized
+    Video-Based Learning.'
+  date: 2025-01
+  url: https://doi.org/10.5220/0014607900004852
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Harshal Nikalje
+  - Shailaja Pede
+  - Parth Chitale
+  doi: 10.5220/0014607900004852
+  venue: Proceedings of the 1st International Conference on Interdisciplinary Technology
+    &amp; Science Convergence (FusionX Global)
+- title: 'Learning Engagement Assistant (LEA): A Multi-Agent AI Framework for Adaptive
+    and Personalized Learning with Simulated Student Agents'
+  date: 2026-01
+  url: https://doi.org/10.5220/0014418900004052
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Teri Rumble
+  - Javad Zarrin
+  - P. Lovell
+  doi: 10.5220/0014418900004052
+  venue: Proceedings of the 18th International Conference on Agents and Artificial
+    Intelligence
+- title: An AI Based Predictive Model for Personalized Learning Integrating Behavioral
+    Cognitive and Adaptive Factors
+  date: 2026-09
+  url: https://doi.org/10.63913/ail.v2i3.64
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Sarmini
+  doi: 10.63913/ail.v2i3.64
+  venue: Artificial Intelligence in Learning
+- title: 'AI-Powered Adaptive Learning Systems: Revolutionizing the Future of Personalized
+    Education'
+  date: 2024-09
+  url: https://doi.org/10.62441/nano-ntp.v20is12.84
+  category: adaptive-learning
+  subcategory: application
+  authors: []
+  doi: 10.62441/nano-ntp.v20is12.84
+  venue: Nanotechnology Perceptions
+- title: PERSONALIZED LEARNING WITH ADAPTIVE LEARNING PLATFORMS AND ARTIFICIAL INTELLIGENCE
+    (AI) How Technology Enables Learning to Be Tailored to the Individual Needs of
+    Students
+  date: 2025-01
+  url: https://doi.org/10.21276/ajehss.25.2.6.105
+  category: adaptive-learning
+  subcategory: application
+  authors:
+  - Faruk Unkić
+  doi: 10.21276/ajehss.25.2.6.105
+  venue: Asian Journal of Education, Humanities and Social Science
+- title: 'A learning analytics-informed continuation programme and student continuation:
+    A mixed-methods quasi- experimental study'
+  date: 2026-01
+  url: https://doi.org/10.21203/rs.3.rs-10680924/v1
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Braga PV
+  - Tyrrell K
+  - Harris B
+  abstract: <title>Abstract</title>  <p>Improving student continuation is a priority
+    for higher education institutions seeking to improve student outcomes and address
+    inequalities in their settings. This study evaluated a learning analytics-informed
+    continuation programme implemented over three academic years a
+  doi: 10.21203/rs.3.rs-10680924/v1
+  venue: PPR
+- title: 'Explainable Fuzzy Learner Modelling and Learning Analytics for Human-Centered
+    Teacher Decision Support: A Vocational Education Case Study.'
+  date: 2026-01
+  url: https://doi.org/10.3390/e28091036
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Papachristou E
+  - Troussas C
+  - Krouska A
+  abstract: Artificial Intelligence (AI)-based educational systems increasingly support
+    personalised learning, adaptive feedback, and learning analytics. However, these
+    capabilities are often addressed separately, with comparatively less attention
+    paid to their integration into interpretable, teacher-facing dec
+  doi: 10.3390/e28091036
+  venue: MED
+- title: A fractional differential equation model for student learning dynamics using
+    anonymized learning analytics data.
+  date: 2026-01
+  url: https://doi.org/10.3389/fpsyg.2026.1901905
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Wang K
+  - Zou T
+  abstract: <h4>Introduction</h4>Student learning is a dynamic process that depends
+    on both current engagement and accumulated learning experience. Conventional statistical
+    and machine learning approaches often overlook the temporal memory effects that
+    influence learning progression. This study develops a fract
+  doi: 10.3389/fpsyg.2026.1901905
+  venue: MED
+- title: Learning behavior, student engagement, and academic performance in learning
+    analytics.
+  date: 2026-01
+  url: https://doi.org/10.3389/fpsyg.2026.1908197
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Huang W
+  - Yue C
+  abstract: <h4>Introduction</h4>Learning behavior and student engagement are important
+    educational constructs that are associated with academic performance. Learning
+    analytics provides opportunities to examine these relationships using large educational
+    datasets. However, clear construct separation, appropriat
+  doi: 10.3389/fpsyg.2026.1908197
+  venue: MED
+- title: 'SENSE: A Sensor-Centric Multimodal Evidence Chain for Teaching Evaluation
+    in Smart Classrooms.'
+  date: 2026-01
+  url: https://doi.org/10.3390/s26206617
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Cheng L
+  - Liu X
+  - Yu H
+  abstract: Smart-classroom teaching evaluation increasingly relies on heterogeneous
+    sensing sources, including classroom cameras, microphones, speech-recognition
+    systems, and learning-platform interaction logs. Existing systems often treat
+    these streams as separate analytical inputs, with insufficient attentio
+  doi: 10.3390/s26206617
+  venue: MED
+- title: Personalized learning model for higher education based on the integration
+    of big data and ideological and political education.
+  date: 2026-01
+  url: https://doi.org/10.1016/j.actpsy.2026.107934
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Xu X
+  - Lin X
+  abstract: Big data supports personalized learning but often neglects value-oriented
+    student development. In China, ideological and political education (IPE) is essential
+    for talent cultivation, yet its integration with data-driven personalization remains
+    limited. To address this, we propose a Big Data and IPE
+  doi: 10.1016/j.actpsy.2026.107934
+  venue: MED
+- title: 'A multi-criteria evaluation of online learning platforms for student engagement
+    and academic performance: an Analytic Hierarchy Process.'
+  date: 2026-01
+  url: https://doi.org/10.3389/fpsyg.2026.1906004
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Huang Q
+  - Yin G
+  abstract: <h4>Introduction</h4>Online learning platforms have become an important
+    component of higher education, yet their effectiveness depends on multiple educational
+    and technological characteristics. This study aimed to determine the relative
+    importance of four criteria for evaluating online learning plat
+  doi: 10.3389/fpsyg.2026.1906004
+  venue: MED
+- title: 'Emotion-Aware Artificial Intelligence for Personalized Learning: Integrating
+    Affective Computing and Educational Analytics'
+  date: 2026-01
+  url: https://doi.org/10.21203/rs.3.rs-11615781/v1
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Duan Y
+  abstract: <title>Abstract</title>  <p>Accurate educational prediction requires a
+    comprehensive understanding of learners’ behavioral patterns and affec-tive states,
+    although the limited availability of emotional observations often restricts their
+    effective integration into predictive models. To address this c
+  doi: 10.21203/rs.3.rs-11615781/v1
+  venue: PPR
+- title: 'Seven Technology-Based Active Learning Models for Educational System Transformation:
+    A Policy Brief.'
+  date: 2026-01
+  url: https://doi.org/10.30476/jamp.2026.111498.2423
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Sadeqi-Arani Z
+  - Taherdoost H
+  abstract: <h4>Introduction</h4>With the spread of new technologies, significant
+    changes have occurred in teaching and learning, which can be used to overcome
+    the challenges of the traditional education system, such as lecture-based teaching
+    methods, limited opportunities for active learning, lack of attention
+  doi: 10.30476/jamp.2026.111498.2423
+  venue: MED
+- title: '“It’s Like Having a Second Instructor”: A Descriptive Qualitative Study
+    on Nursing Students’ Perceptions of Human-AI Collaboration in Generative Learning
+    Analytics'
+  date: 2026-01
+  url: https://doi.org/10.21203/rs.3.rs-10914492/v1
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - Su H
+  - Zhang Y
+  - Cheng Y
+  abstract: <title>Abstract</title>  <p>  <bold>Background:</bold>  Generative AI
+    (GenAI) is increasingly used in nursing education, yet most studies evaluate its
+    functional utility, with limited attention to students' authentic experiences,
+    emotional interactions, and role perceptions in human-AI collaboration
+  doi: 10.21203/rs.3.rs-10914492/v1
+  venue: PPR
