@@ -1,6 +1,12 @@
 # Changelog
 
 ## [Unreleased]
+- **Corpus source scrape:** added the fully extracted course content of the
+  Thuringian "genKI-Führerschein für die Lehre" (Virtueller Campus Thüringen,
+  Moodle kurs id 212) under `scrapes/` — all module texts plus embedded
+  H5P interactives (course presentations, interactive videos, image hotspots,
+  dialog cards, drag+drop, fill-in-the-blanks, quiz) and the complete
+  LearningSnacks chat content via its public API. CC BY 4.0.
 - **Quality gates:** added a pytest unit suite under `tests/` (config loading,
   validation, URL/LaTeX normalisation, bibtex escaping, repo relevance /
   classification, metadata ID extraction, saturate helpers, and the shared
