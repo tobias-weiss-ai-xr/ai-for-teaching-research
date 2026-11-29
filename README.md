@@ -166,9 +166,32 @@ Beyond the core pipeline, several scripts remain available for manual / schedule
 | `scripts/fetch/fetch_github_repos.py` / `fetch_gitlab_repos.py` / `fetch_codeberg_repos.py` | discover topic-relevant code repos → `repos.yaml` |
 | `scripts/fetch/search_arxiv_html.py` / `search_arxiv_offline.py` | alternate/ad-hoc arXiv search helpers |
 | `scripts/export_bibtex.py` | write `paper/references.bib` from `papers.yaml` |
+| `scripts/fetch_fulltexts.py` | download arXiv PDFs → `paper/fulltexts/<id>.txt` (pypdf); `--limit`, `--delay`, resume-safe |
 | `scripts/visualize_statistics.py` | visualise `statistics.json` |
 
 The repo-discovery fetchers share rate-limit/backoff + relevance logic in `scripts/fetch/repos_common.py`.
+
+
+## 🕸️ Concept graph from full texts
+
+The concept graph normally matches curated/taxonomy concepts against
+**title + abstract** only. To enrich it with the actual paper content:
+
+```bash
+python3 -m pip install --user pypdf          # once
+python3 scripts/fetch_fulltexts.py           # 126 arXiv PDFs -> paper/fulltexts/<id>.txt
+python3 tools/extract_concepts.py --papers papers.yaml \
+    --fulltexts paper/fulltexts > concepts.json
+python3 tools/relate_concepts.py --papers papers.yaml \
+    --fulltexts paper/fulltexts --concepts concepts.json --write-doc > concept_graph.json
+python3 tools/analyze_concept_graph.py --graph concept_graph.json --write-doc
+```
+
+`--fulltexts` is optional and backwards-compatible: without it, both tools
+behave exactly as before. Fulltexts are matched to papers by arXiv ID from
+the `url` field; other files in the directory (e.g. the genKI scrape) become
+additional documents. `paper/fulltexts/` is generated data — safe to delete
+and rebuild.
 
 ## 🤖 Agentic workflow (AGENTS.md)
 

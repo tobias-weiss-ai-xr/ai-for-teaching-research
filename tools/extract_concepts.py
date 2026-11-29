@@ -9,14 +9,18 @@ list as JSON. Composes with relate_concepts.py:
     python3 tools/relate_concepts.py --papers papers.yaml \
         --concepts concepts.json --write-doc
 
+With --fulltexts DIR, plain-text full texts in DIR (named <arxiv-id>.txt)
+are appended to title+abstract before matching. Non-arXiv files in DIR are
+treated as additional documents (e.g. the genKI fulltext scrape).
+
 Concept sources:
   1. taxonomy categories — from config/taxonomy.yaml, associated
      STRUCTURALLY (every paper in the category counts); these are the
      high-level backbone concepts.
   2. curated terms      — optional config/concepts.yaml (repo-specific
      important concepts/ideas), associated by text.
-  3. emergent bigrams  — frequent noun bigrams mined from title+abstract,
-     associated by text.
+  3. emergent bigrams  — frequent noun bigrams mined from title+abstract
+     (+ fulltext when supplied), associated by text.
 
 Each concept carries a `match` descriptor so relate_concepts.py knows how to
 find its papers. Only stdlib + PyYAML. Works on ANY repo with papers.yaml;
@@ -33,6 +37,7 @@ import yaml
 
 REPO = Path(__file__).resolve().parent.parent
 TOKEN = re.compile(r"[a-z][a-z\-]+")
+ARXIV_RE = re.compile(r"arxiv\.org/(?:abs|pdf)/([0-9]{4}\.[0-9]{4,5})")
 
 STOP = set("""
 a an the and or but if then else for to of in on at by with from as is are was were be been being
@@ -52,6 +57,53 @@ development application method theory survey experiment review mechanism analysi
 def load_papers(path):
     with open(path, encoding="utf-8") as f:
         return yaml.safe_load(f).get("papers", [])
+
+
+def attach_fulltexts(papers, dirname):
+    """Attach fulltexts from DIR. Returns the (possibly extended) paper list.
+
+    Files named <arxiv-id>.txt are matched to papers via their arXiv URL.
+    All other .txt/.md files become additional documents with an empty
+    category/subcategory (e.g. the genKI fulltext scrape).
+    """
+    if not dirname:
+        return papers
+    d = Path(dirname)
+    if not d.is_dir():
+        print(f"warning: fulltext dir not found: {d}", file=sys.stderr)
+        return papers
+    by_id = {}
+    extras = []
+    for p in sorted(d.iterdir()):
+        if p.suffix.lower() not in (".txt", ".md"):
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        stem = p.stem
+        m = re.fullmatch(r"(\d{4}\.\d{4,5})(v\d+)?", stem)
+        if m:
+            by_id[m.group(1)] = text
+        else:
+            extras.append({"title": stem.replace("-", " ").replace("_", " "),
+                           "abstract": "", "category": "", "subcategory": "",
+                           "_fulltext": text})
+
+    matched = set()
+    for e in papers:
+        m = ARXIV_RE.search(e.get("url", "") or "")
+        if m and m.group(1) in by_id:
+            e["_fulltext"] = by_id[m.group(1)]
+            matched.add(m.group(1))
+    for aid, text in by_id.items():
+        if aid not in matched:
+            extras.append({"title": f"arXiv {aid}", "abstract": "",
+                           "category": "", "subcategory": "", "_fulltext": text})
+    print(f"fulltexts: {len(matched)} arXiv papers matched, "
+          f"{len(extras)} extra document(s)", file=sys.stderr)
+    return list(papers) + extras
+
+
+def doc_text(e):
+    return f" {e.get('title','')} {e.get('abstract','')} {e.get('_fulltext','')} ".lower()
 
 
 def load_taxonomy_categories():
@@ -113,7 +165,7 @@ def load_extraction_config():
 def mine_bigrams(papers, min_df):
     bi = Counter()
     for e in papers:
-        toks = [t for t in TOKEN.findall(f"{e.get('title','')} {e.get('abstract','')}".lower())
+        toks = [t for t in TOKEN.findall(doc_text(e))
                 if t not in STOP and len(t) > 2]
         seen = set()
         for a, b in zip(toks, toks[1:]):
@@ -126,6 +178,8 @@ def mine_bigrams(papers, min_df):
 def main():
     ap = argparse.ArgumentParser(description="Extract concepts from a research corpus.")
     ap.add_argument("--papers", default="papers.yaml")
+    ap.add_argument("--fulltexts", default=None,
+                    help="directory with <arxiv-id>.txt fulltexts (optional)")
     ap.add_argument("--min-df", type=int, default=8)
     ap.add_argument("--max", type=int, default=120)
     ap.add_argument("--mode", choices=["broad", "selective"],
@@ -138,7 +192,7 @@ def main():
     if mode not in ("broad", "selective"):
         mode = "broad"
 
-    papers = load_papers(args.papers)
+    papers = attach_fulltexts(load_papers(args.papers), args.fulltexts)
     concepts = {}
 
     # 1) taxonomy categories — structural
@@ -174,7 +228,7 @@ def main():
             c["_pats"].append(re.compile(rf"\b{re.escape(frm)}\b"))
         c["cells"] = Counter()
     for e in papers:
-        text = f" {e.get('title','')} {e.get('abstract','')} ".lower()
+        text = doc_text(e)
         toks = set(TOKEN.findall(text))
         cell = f"{e.get('category','')}/{e.get('subcategory','')}"
         for c in text_cs:
