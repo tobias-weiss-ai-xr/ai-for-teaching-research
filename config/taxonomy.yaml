@@ -231,3 +231,15 @@ openalex_queries:
 # ``category`` field (its parent category id).  Then classify_subcategory()
 # narrows keyword rules to the paper's own category and never tags a paper
 # with a subcategory belonging to a different category.
+
+# ── Active subclassification rules (AI-for-teaching corpus) ────────────
+# First matching rule wins.  Keys MUST match taxonomy.subcategories ids.
+subcategory_keywords:
+  - id: evaluation
+    keywords: ["benchmark", "evaluation", "empirical study", "user study", "comparison", "we evaluate", "results show", "experiment", "accuracy", "effectiveness"]
+  - id: method
+    keywords: ["we propose", "we present", "framework", "algorithm", "approach", "model", "system", "pipeline", "architecture", "tool", "method"]
+  - id: theory
+    keywords: ["theory", "theoretical", "conceptual", "taxonomy", "position paper", "review", "survey", "analysis"]
+  - id: application
+    keywords: ["application", "case study", "classroom", "in practice", "deployed", "lesson", "teacher", "student"]

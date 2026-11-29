@@ -197,75 +197,81 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**102 papers** across **6 categories**.  
-Sources: **arXiv** 82 (80%).  
+**1743 papers** across **8 categories**.  
+Sources: **arXiv** 126 (7%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| adaptive-learning | **39** | 35 | ████████████ |
-| content-generation | **25** | 25 | ████████░░░░ |
-| learning-analytics | **21** | 21 | ██████░░░░░░ |
-| intelligent-tutoring | **11** | 11 | ███░░░░░░░░░ |
-| assessment | **5** | 5 | ██░░░░░░░░░░ |
-| survey | **1** | 1 | █░░░░░░░░░░░ |
+| assessment | **295** | 175 | ████████████ |
+| ethics | **256** | 164 | ██████████░░ |
+| adaptive-learning | **219** | 135 | █████████░░░ |
+| learning-analytics | **207** | 97 | ████████░░░░ |
+| intelligent-tutoring | **203** | 122 | ████████░░░░ |
+| teacher-support | **190** | 152 | ████████░░░░ |
+| survey | **189** | 99 | ████████░░░░ |
+| content-generation | **184** | 122 | ███████░░░░░ |
 
 ### By year
 
 | Year | Papers | |
 |------|--------|-|
-| 2024 | 1 | █░░░░░░░░░░░ |
-| 2025 | 5 | █░░░░░░░░░░░ |
-| 2026 | 96 | ████████████ |
+| 2023 | 12 | █░░░░░░░░░░░ |
+| 2024 | 242 | ███░░░░░░░░░ |
+| 2025 | 553 | ███████░░░░░ |
+| 2026 | 936 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Adaptive Learning | 39 | 2.9/mo | 90% | 1156 |
-| Assessment | 5 | 0.4/mo | 100% | 100 |
-| Content Generation | 25 | 2.1/mo | 100% | 100 |
-| Intelligent Tutoring | 11 | 0.9/mo | 100% | 100 |
-| Learning Analytics | 21 | 1.8/mo | 100% | 100 |
-| Survey | 1 | 0.1/mo | 100% | 100 |
+| Teacher Support | 190 | 12.7/mo | 80% | 504 |
+| Content Generation | 184 | 10.2/mo | 66% | 226 |
+| Intelligent Tutoring | 203 | 10.2/mo | 60% | 195 |
+| Ethics | 256 | 13.7/mo | 64% | 177 |
+| Adaptive Learning | 219 | 11.2/mo | 62% | 163 |
+| Assessment | 295 | 14.6/mo | 59% | 140 |
+| Survey | 189 | 8.2/mo | 52% | 139 |
+| Learning Analytics | 207 | 8.1/mo | 47% | 126 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| model | 59 | 1.04 |
-| framework | 32 | 1.04 |
-| evaluation | 26 | 1.04 |
-| method | 26 | 1.04 |
-| human | 24 | 1.04 |
-| dataset | 17 | 1.04 |
-| benchmark | 14 | 1.04 |
-| analysis | 14 | 1.04 |
+| benchmark | 30 | 1.23 |
+| evaluation | 291 | 1.2 |
+| framework | 441 | 1.15 |
+| human | 323 | 1.09 |
+| scalable | 96 | 1.08 |
+| analysis | 333 | 1.04 |
+| system | 654 | 1.02 |
+| dataset | 85 | 1.02 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| MED | 7 |
-| PPR | 3 |
-| BiCED Proceeding | 2 |
-| EMNLP 2026. Code | 1 |
-| Proceedings of the 1st International Conference on Interdisciplinary Technology &amp; Science Convergence (FusionX Global) | 1 |
-| Proceedings of the 18th International Conference on Agents and Artificial Intelligence | 1 |
-| Artificial Intelligence in Learning | 1 |
-| Nanotechnology Perceptions | 1 |
-| Asian Journal of Education, Humanities and Social Science | 1 |
+| Zenodo (CERN European Organization for Nuclear Research) | 112 |
+| Advances in computational intelligence and robotics book series | 58 |
+| SSRN Electronic Journal | 26 |
+| Lecture notes in networks and systems | 22 |
+| Lecture notes in computer science | 19 |
+| Communications in computer and information science | 19 |
+| Springer eBooks | 17 |
+| arXiv | 17 |
+| EDULEARN proceedings | 15 |
+| INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | 14 |
 
 ### Research gaps (thinnest cells)
 
 | Cell | Papers |
 |------|--------|
-| `assessment/method` | 1 |
-| `assessment/application` | 1 |
-| `content-generation/application` | 1 |
-| `survey/method` | 1 |
-| `intelligent-tutoring/evaluation` | 2 |
+| `content-generation/application` | 2 |
+| `assessment/theory` | 2 |
+| `intelligent-tutoring/application` | 3 |
+| `learning-analytics/theory` | 3 |
+| `survey/application` | 3 |
 
 *Generated 2026-11 by `scripts/standard_stats.py`.*
 
