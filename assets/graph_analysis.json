@@ -47,44 +47,44 @@
   {
    "id": "content-generation",
    "name": "Content Generation & Lesson Planning",
-   "count": 184,
+   "count": 182,
    "trajectory": {
     "2023": 1,
-    "2024": 15,
+    "2024": 13,
     "2025": 54,
     "2026": 114
    },
    "momentum": {
     "id": "content-generation",
     "name": "Content Generation",
-    "total": 184,
+    "total": 182,
     "recent": 122,
     "prior": 47,
     "growth_pct": 159.6,
-    "recent_share": 0.663,
+    "recent_share": 0.67,
     "papers_per_month": 10.2,
-    "score": 225.9
+    "score": 226.6
    }
   },
   {
    "id": "ethics",
    "name": "Ethics, Fairness & Privacy",
-   "count": 256,
+   "count": 250,
    "trajectory": {
-    "2024": 19,
-    "2025": 100,
-    "2026": 137
+    "2024": 18,
+    "2025": 99,
+    "2026": 133
    },
    "momentum": {
     "id": "ethics",
     "name": "Ethics",
-    "total": 256,
-    "recent": 164,
-    "prior": 77,
-    "growth_pct": 113.0,
-    "recent_share": 0.641,
-    "papers_per_month": 13.7,
-    "score": 177.1
+    "total": 250,
+    "recent": 160,
+    "prior": 75,
+    "growth_pct": 113.3,
+    "recent_share": 0.64,
+    "papers_per_month": 13.3,
+    "score": 177.3
    }
   },
   {
@@ -133,23 +133,23 @@
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 189,
+   "count": 185,
    "trajectory": {
     "2023": 1,
-    "2024": 44,
+    "2024": 43,
     "2025": 56,
-    "2026": 88
+    "2026": 85
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 189,
-    "recent": 99,
+    "total": 185,
+    "recent": 96,
     "prior": 53,
-    "growth_pct": 86.8,
-    "recent_share": 0.524,
-    "papers_per_month": 8.2,
-    "score": 139.2
+    "growth_pct": 81.1,
+    "recent_share": 0.519,
+    "papers_per_month": 8.0,
+    "score": 133.0
    }
   },
   {
@@ -184,12 +184,12 @@
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 853
+   "count": 849
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 794
+   "count": 786
   },
   {
    "id": "theory",
@@ -276,11 +276,6 @@
   [
    "2024-01",
    "content-generation",
-   "evaluation"
-  ],
-  [
-   "2024-01",
-   "content-generation",
    "method"
   ],
   [
@@ -425,11 +420,6 @@
   ],
   [
    "2024-03",
-   "content-generation",
-   "evaluation"
-  ],
-  [
-   "2024-03",
    "intelligent-tutoring",
    "evaluation"
   ],
@@ -497,11 +487,6 @@
    "2024-03",
    "survey",
    "evaluation"
-  ],
-  [
-   "2024-03",
-   "survey",
-   "method"
   ],
   [
    "2024-03",
@@ -1402,11 +1387,6 @@
    "2024-12",
    "assessment",
    "theory"
-  ],
-  [
-   "2024-12",
-   "ethics",
-   "evaluation"
   ],
   [
    "2024-12",
@@ -2400,11 +2380,6 @@
   ],
   [
    "2025-05",
-   "ethics",
-   "method"
-  ],
-  [
-   "2025-05",
    "intelligent-tutoring",
    "evaluation"
   ],
@@ -4576,21 +4551,6 @@
   [
    "2026-01",
    "ethics",
-   "method"
-  ],
-  [
-   "2026-01",
-   "ethics",
-   "method"
-  ],
-  [
-   "2026-01",
-   "ethics",
-   "method"
-  ],
-  [
-   "2026-01",
-   "ethics",
    "theory"
   ],
   [
@@ -5477,16 +5437,6 @@
    "2026-03",
    "survey",
    "evaluation"
-  ],
-  [
-   "2026-03",
-   "survey",
-   "evaluation"
-  ],
-  [
-   "2026-03",
-   "survey",
-   "method"
   ],
   [
    "2026-03",
@@ -6720,11 +6670,6 @@
   ],
   [
    "2026-06",
-   "survey",
-   "method"
-  ],
-  [
-   "2026-06",
    "teacher-support",
    "application"
   ],
@@ -7407,11 +7352,6 @@
    "2026-08",
    "ethics",
    "evaluation"
-  ],
-  [
-   "2026-08",
-   "ethics",
-   "method"
   ],
   [
    "2026-08",
@@ -8917,7 +8857,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 112
+   "papers": 110
   },
   {
    "name": "Advances in computational intelligence and robotics book series",
@@ -8925,7 +8865,7 @@
   },
   {
    "name": "SSRN Electronic Journal",
-   "papers": 26
+   "papers": 25
   },
   {
    "name": "Lecture notes in networks and systems",
@@ -8982,105 +8922,105 @@
    "recent": 30,
    "total": 40,
    "burst_score": 1.23,
-   "recent_share": 0.0281
+   "recent_share": 0.0283
   },
   {
    "keyword": "evaluation",
-   "recent": 291,
-   "total": 397,
+   "recent": 290,
+   "total": 396,
    "burst_score": 1.2,
-   "recent_share": 0.273
+   "recent_share": 0.2738
   },
   {
    "keyword": "framework",
-   "recent": 441,
-   "total": 626,
+   "recent": 436,
+   "total": 619,
    "burst_score": 1.15,
-   "recent_share": 0.4137
+   "recent_share": 0.4117
   },
   {
    "keyword": "human",
-   "recent": 323,
-   "total": 483,
-   "burst_score": 1.09,
-   "recent_share": 0.303
+   "recent": 319,
+   "total": 476,
+   "burst_score": 1.1,
+   "recent_share": 0.3012
   },
   {
    "keyword": "scalable",
    "recent": 96,
    "total": 145,
    "burst_score": 1.08,
-   "recent_share": 0.0901
+   "recent_share": 0.0907
   },
   {
    "keyword": "analysis",
-   "recent": 333,
-   "total": 523,
+   "recent": 332,
+   "total": 521,
    "burst_score": 1.04,
-   "recent_share": 0.3124
-  },
-  {
-   "keyword": "system",
-   "recent": 654,
-   "total": 1052,
-   "burst_score": 1.02,
-   "recent_share": 0.6135
+   "recent_share": 0.3135
   },
   {
    "keyword": "dataset",
    "recent": 85,
-   "total": 136,
+   "total": 135,
+   "burst_score": 1.03,
+   "recent_share": 0.0803
+  },
+  {
+   "keyword": "system",
+   "recent": 649,
+   "total": 1044,
    "burst_score": 1.02,
-   "recent_share": 0.0797
+   "recent_share": 0.6128
   },
   {
    "keyword": "model",
-   "recent": 502,
-   "total": 823,
+   "recent": 499,
+   "total": 816,
    "burst_score": 1.0,
-   "recent_share": 0.4709
+   "recent_share": 0.4712
   },
   {
    "keyword": "autonomous",
-   "recent": 24,
-   "total": 40,
-   "burst_score": 0.98,
-   "recent_share": 0.0225
+   "recent": 23,
+   "total": 38,
+   "burst_score": 0.99,
+   "recent_share": 0.0217
   },
   {
    "keyword": "learning",
-   "recent": 770,
-   "total": 1295,
+   "recent": 768,
+   "total": 1291,
    "burst_score": 0.97,
-   "recent_share": 0.7223
+   "recent_share": 0.7252
   },
   {
    "keyword": "review",
-   "recent": 275,
-   "total": 462,
+   "recent": 270,
+   "total": 455,
    "burst_score": 0.97,
-   "recent_share": 0.258
+   "recent_share": 0.255
   },
   {
    "keyword": "method",
-   "recent": 337,
-   "total": 574,
+   "recent": 334,
+   "total": 570,
    "burst_score": 0.96,
-   "recent_share": 0.3161
+   "recent_share": 0.3154
   },
   {
    "keyword": "tool",
-   "recent": 335,
-   "total": 578,
+   "recent": 333,
+   "total": 575,
    "burst_score": 0.95,
-   "recent_share": 0.3143
+   "recent_share": 0.3144
   },
   {
    "keyword": "survey",
-   "recent": 169,
-   "total": 295,
-   "burst_score": 0.94,
-   "recent_share": 0.1585
+   "recent": 166,
+   "total": 291,
+   "burst_score": 0.93,
+   "recent_share": 0.1568
   }
  ]
 }

@@ -197,7 +197,7 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**1743 papers** across **8 categories**.  
+**1731 papers** across **8 categories**.  
 Sources: **arXiv** 126 (7%).  
 
 ### Top categories
@@ -205,34 +205,34 @@ Sources: **arXiv** 126 (7%).
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | assessment | **295** | 175 | ████████████ |
-| ethics | **256** | 164 | ██████████░░ |
+| ethics | **250** | 160 | ██████████░░ |
 | adaptive-learning | **219** | 135 | █████████░░░ |
 | learning-analytics | **207** | 97 | ████████░░░░ |
 | intelligent-tutoring | **203** | 122 | ████████░░░░ |
 | teacher-support | **190** | 152 | ████████░░░░ |
-| survey | **189** | 99 | ████████░░░░ |
-| content-generation | **184** | 122 | ███████░░░░░ |
+| survey | **185** | 96 | ████████░░░░ |
+| content-generation | **182** | 122 | ███████░░░░░ |
 
 ### By year
 
 | Year | Papers | |
 |------|--------|-|
 | 2023 | 12 | █░░░░░░░░░░░ |
-| 2024 | 242 | ███░░░░░░░░░ |
-| 2025 | 553 | ███████░░░░░ |
-| 2026 | 936 | ████████████ |
+| 2024 | 238 | ███░░░░░░░░░ |
+| 2025 | 552 | ███████░░░░░ |
+| 2026 | 929 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Teacher Support | 190 | 12.7/mo | 80% | 504 |
-| Content Generation | 184 | 10.2/mo | 66% | 226 |
+| Content Generation | 182 | 10.2/mo | 67% | 227 |
 | Intelligent Tutoring | 203 | 10.2/mo | 60% | 195 |
-| Ethics | 256 | 13.7/mo | 64% | 177 |
+| Ethics | 250 | 13.3/mo | 64% | 177 |
 | Adaptive Learning | 219 | 11.2/mo | 62% | 163 |
 | Assessment | 295 | 14.6/mo | 59% | 140 |
-| Survey | 189 | 8.2/mo | 52% | 139 |
+| Survey | 185 | 8.0/mo | 52% | 133 |
 | Learning Analytics | 207 | 8.1/mo | 47% | 126 |
 
 ### Trending keywords
@@ -240,21 +240,21 @@ Sources: **arXiv** 126 (7%).
 | Keyword | Papers | Burst |
 |---------|--------|-------|
 | benchmark | 30 | 1.23 |
-| evaluation | 291 | 1.2 |
-| framework | 441 | 1.15 |
-| human | 323 | 1.09 |
+| evaluation | 290 | 1.2 |
+| framework | 436 | 1.15 |
+| human | 319 | 1.1 |
 | scalable | 96 | 1.08 |
-| analysis | 333 | 1.04 |
-| system | 654 | 1.02 |
-| dataset | 85 | 1.02 |
+| analysis | 332 | 1.04 |
+| dataset | 85 | 1.03 |
+| system | 649 | 1.02 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 112 |
+| Zenodo (CERN European Organization for Nuclear Research) | 110 |
 | Advances in computational intelligence and robotics book series | 58 |
-| SSRN Electronic Journal | 26 |
+| SSRN Electronic Journal | 25 |
 | Lecture notes in networks and systems | 22 |
 | Lecture notes in computer science | 19 |
 | Communications in computer and information science | 19 |

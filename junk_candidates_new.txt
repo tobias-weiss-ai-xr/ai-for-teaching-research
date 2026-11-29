@@ -1,0 +1,291 @@
+https://arxiv.org/abs/2410.10650 | intelligent-tutoring | evaluation | Generative AI and Its Impact on Personalized Intelligent Tutoring Systems
+https://doi.org/10.1109/educon62633.2025.11016362 | intelligent-tutoring | evaluation | An Adaptive Intelligent Tutoring System Powered by Generative AI
+https://doi.org/10.1186/s41239-025-00571-9 | intelligent-tutoring | evaluation | Promoting student engagement with GPTutor: An intelligent tutoring system powered by generative AI
+https://doi.org/10.3390/fi17040154 | intelligent-tutoring | evaluation | Generative AI-Enhanced Intelligent Tutoring System for Graduate Cybersecurity Programs
+https://doi.org/10.34190/ecel.24.1.3792 | intelligent-tutoring | evaluation | AI Intelligent Tutoring System Tailored to the Students’ Personality and Neurodiversity
+https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ICPEC.2026.2 | intelligent-tutoring | method | Exploiting Generative AI to Scale up Intelligent Tutoring Systems
+https://doi.org/10.4018/979-8-3373-6063-8.ch005 | intelligent-tutoring | evaluation | Assessment and Feedback Through Generative AI Intelligent Tutoring Systems
+https://doi.org/10.1007/978-3-031-99261-2_3 | intelligent-tutoring | evaluation | Pedagogy-Driven Evaluation of Generative AI-Powered Intelligent Tutoring Systems
+https://doi.org/10.1109/icici68773.2026.11580657 | intelligent-tutoring | evaluation | Intelligent Tutoring System using Generative AI for Personalized Learning
+https://doi.org/10.1109/gseact68539.2026.11620316 | intelligent-tutoring | evaluation | Neurotutor: an Emotion-Adaptive Ai-Based Intelligent Tutoring System
+https://doi.org/10.5281/zenodo.20110241 | intelligent-tutoring | method | AI-Tutor: An Intelligent System That Adapts Teaching to Neurodiverse Learners
+https://doi.org/10.1080/2331186x.2024.2310976 | intelligent-tutoring | method | Exploring pre-service biology teachers’ intention to teach genetics using an AI intelligent tutoring - based system
+https://doi.org/10.1108/k-02-2026-0296 | intelligent-tutoring | method | AI-generated content in personalized learning and intelligent tutoring systems: a bibliometric analysis
+https://doi.org/10.1109/iciscn64258.2025.10934457 | intelligent-tutoring | method | Intelligent Tutoring Systems Powered by Generative AI: Advancing Personalized Education and Overcoming Challenges
+https://doi.org/10.7759/cureus.69710 | intelligent-tutoring | method | Intelligent Tutoring Systems, Generative Artificial Intelligence (AI), and Healthcare Agents: A Proof of Concept and Dual-Layer Approach
+https://doi.org/10.1109/aeeca62331.2024.00124 | intelligent-tutoring | evaluation | GPTutor: A Generative AI-powered Intelligent Tutoring System to Support Interactive Learning with Knowledge-Grounded Question Answering
+https://doi.org/10.1109/iciet69664.2026.11561634 | intelligent-tutoring | method | LATEE: An Intelligent Tutoring System with AI Assistant and Virtual Patients for Clinical Diagnostic Reasoning Training
+https://arxiv.org/abs/2402.01746 | intelligent-tutoring | evaluation | 3DG: A Framework for Using Generative AI for Handling Sparse Learner Performance Data From Intelligent Tutoring Systems
+https://doi.org/10.1186/s41239-026-00581-1 | intelligent-tutoring | method | Correction: Promoting student engagement with gptutor: an intelligent tutoring system powered by generative AI
+https://doi.org/10.1117/12.3076194 | intelligent-tutoring | evaluation | Multimodal dialogue generation and pronunciation feedback system based on AI for intelligent English tutoring
+https://doi.org/10.3390/app16115453 | intelligent-tutoring | evaluation | An Exploratory Study of a Generative AI-Based Intelligent Tutoring System Using a Multi-Agent Architecture in Higher Education
+https://doi.org/10.3390/app16031323 | intelligent-tutoring | evaluation | An Adaptive Multi-Agent Architecture with Reinforcement Learning and Generative AI for Intelligent Tutoring Systems: A Moodle-Based Case Study
+https://arxiv.org/abs/2601.17000 | intelligent-tutoring | evaluation | Investigating Self-regulated Learning Sequences within a Generative AI-based Intelligent Tutoring System
+https://doi.org/10.1016/j.nepr.2026.104847 | intelligent-tutoring | method | Generative AI and intelligent tutoring systems in nursing education: A systematic review of impacts on higher-order thinking skills and clinical competency
+https://doi.org/10.1007/978-981-95-7580-0_18 | intelligent-tutoring | method | Designing a Generative AI-Powered Intelligent Tutoring System for Introductory Programming: A Teacher-Centered Requirement Analysis
+https://doi.org/10.56726/irjmets94732 | intelligent-tutoring | evaluation | A Critical Study on Next-Generation Intelligent Tutoring Systems for Personalized Learning Using Generative AI Techniques
+https://doi.org/10.18623/rvd.v23.8895 | intelligent-tutoring | method | GENERATIVE AI–POWERED INTELLIGENT TUTORING SYSTEMS IN SCHOOL EDUCATION: OPPORTUNITIES FROM A SYSTEMATIC REVIEW
+https://doi.org/10.59256/indjcst.20260501c008 | intelligent-tutoring | evaluation | AI-Driven Intelligent Tutoring System Using Multi-LLM Orchestration, Retrieval-Augmented Generation, and Knowledge Graphs
+https://doi.org/10.5281/zenodo.23723649 | intelligent-tutoring | evaluation | Generative AI in Intelligent Tutoring Systems: A Systematic Literature Review of Pedagogical Feedback, Conversational Interaction, and Learning Safety
+https://doi.org/10.48161/qaj.v6n2a2550 | intelligent-tutoring | method | Strategic Stakeholder Integration in the AI Era: A Bibliometric Mapping of the Shift from Intelligent Tutoring to Generative Educational Systems
+https://doi.org/10.70376/jerp.v4i2.458 | intelligent-tutoring | evaluation | From Intelligent Tutoring Systems to Generative AI: Changing Educational Priorities in Research Involving Asian-Affiliated Scholars
+https://arxiv.org/abs/2405.13024 | intelligent-tutoring | evaluation | Intelligent Tutor: Leveraging ChatGPT and Microsoft Copilot Studio to Deliver a Generative AI Student Support and Feedback System within Teams
+https://doi.org/10.5281/zenodo.18723107 | intelligent-tutoring | evaluation | L-RISK: A reproducible annotation and evaluation method for learning-risk in generative AI for intelligent tutoring systems
+https://doi.org/10.5753/eniac.2026.30638 | intelligent-tutoring | evaluation | Arandu: A Multiagent Intelligent Tutoring System Architecture with Generative AI for Gamified Teaching of Heuristic Evaluation in HCI
+https://doi.org/10.5753/sbie.2026.27143 | intelligent-tutoring | method | Cognitive Scaffolding: An AI-Generated Intelligent Tutoring System Advancing Bloom's Taxonomy in Distance Higher Education
+https://doi.org/10.21227/41a5-hb12 | intelligent-tutoring | evaluation | "L-RISK: A reproducible annotation and evaluation method for learning-risk in generative AI for intelligent tutoring systems"
+https://doi.org/10.1109/ichora69329.2026.11537145 | intelligent-tutoring | evaluation | An Agentic AI-Driven Adaptive Intelligent Tutoring System using Reinforcement Learning, Emotionaware Vision, and RAG-Based Content Generation
+https://doi.org/10.1109/ic4e69618.2026.11631571 | intelligent-tutoring | evaluation | Enhancing Grade 11 Stem Students' Conceptual Understanding and Mastery of Scientific Terminology Through AI-Powered Intelligent Tutoring Systems in General Biology
+https://doi.org/10.33965/celda2025_202509c051 | intelligent-tutoring | method | INTELLIGENT TUTORING SYSTEMS MEET GENERATIVE-AI CHATBOTS TO CRAFT PERSONALIZED LEARNING PATHS: A PHENOMENOLOGICAL STUDY REVEALS 7 KEY DESIGN ISSUES
+https://doi.org/10.63969/0gw1h207 | intelligent-tutoring | evaluation | IA y neuroaprendizaje en acción: el impacto de los tutores inteligentes en la comprensión conceptual y la resolución de problemas en contextos educativos
+https://arxiv.org/abs/2405.14713 | intelligent-tutoring | evaluation | Towards Educator-Driven Tutor Authoring: Generative AI Approaches for Creating Intelligent Tutor Interfaces
+https://doi.org/10.1007/s44217-026-01175-9 | intelligent-tutoring | method | Building emotionally intelligent generative AI tutors for education
+https://doi.org/10.63734/jnfde.02.01.006 | intelligent-tutoring | evaluation | From Intelligent Tutoring to Generative AI: Rethinking Teaching and Learning in the Age of AI
+https://doi.org/10.15439/2024f1649 | intelligent-tutoring | evaluation | Automated feedback generation in an intelligent tutoring system for counselor education
+https://doi.org/10.21428/8c225f6e.33570bb1 | intelligent-tutoring | method | The effects of Generative Artificial Intelligence on Intelligent Tutoring Systems in higher education: A systematic review
+https://doi.org/10.1109/infotech67177.2025.11175943 | intelligent-tutoring | method | An Intelligent Tutoring System for Quote Generation Training in the Industry
+https://doi.org/10.56726/irjmets87356 | intelligent-tutoring | evaluation | AI-Powered Virtual Tutor with Generative AI
+https://arxiv.org/abs/2510.03884 | intelligent-tutoring | method | Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education
+https://doi.org/10.3390/electronics13183762 | adaptive-learning | evaluation | Leveraging AI in E-Learning: Personalized Learning and Adaptive Assessment through Cognitive Neuropsychology—A Systematic Analysis
+https://healthinformaticsjournal.com/index.php/IJMI/article/view/1915 | adaptive-learning | evaluation | Adaptive Personalized Learning System with Generative AI
+https://doi.org/10.1201/9781032716350-6 | adaptive-learning | evaluation | Impact of Generative AI Models on Personalized Learning and Adaptive Systems
+https://doi.org/10.4018/979-8-3693-2418-9.ch008 | adaptive-learning | method | Generative AI in Curriculum Development: A Framework for Adaptive, Customized, and Personalized Learning
+https://doi.org/10.30916/kera.64.2.257 | adaptive-learning | method | Reconceptualizing Personalized Learning in the Era of Generative AI: From Adaptive Systems to Agentic Personalization
+https://doi.org/10.1007/978-3-031-99261-2_22 | adaptive-learning | evaluation | Advancing MOOCs Personalization: The Role of Generative AI in Adaptive Learning Environments
+https://doi.org/10.5281/zenodo.19464269 | adaptive-learning | method | EvolvEd: A Generative AI-Powered Personalized Study Companion for Adaptive Learning
+https://doi.org/10.5281/zenodo.19594540 | adaptive-learning | method | An AI-Based Personalized Learning Path Generator for Adaptive Education Systems
+https://doi.org/10.5220/0014936600005024 | adaptive-learning | evaluation | Adaptive Federated Learning Enhanced by Generative AI for Cross-Domain Personalization
+https://doi.org/10.1145/3764206.3764356 | adaptive-learning | evaluation | Integrating Generative AI into Translation Pedagogy: Personalized Feedback and Adaptive Learning
+https://doi.org/10.5120/ijca9bc102a2c9e3 | adaptive-learning | method | SAARTHIAI: AN GENERATIVE AI-DRIVEN ADAPTIVE LEARNING SYSTEM FOR PERSONALIZED PROFESSIONAL LEARNING PLANS
+https://doi.org/10.1109/ccic68129.2026.11486019 | adaptive-learning | evaluation | Adaptive Personalized Learning Path Generation With Generative Ai and Rag
+https://doi.org/10.56975/ijcrt.v14i11.402136 | adaptive-learning | evaluation | AN ADAPTIVE AI-POWERED INTERVIEW PREPARATION SYSTEM WITH PERSONALIZED LEARNING ROADMAP
+https://doi.org/10.55524/ijircst.2026.14.3.2 | adaptive-learning | evaluation | Edugenie: AI-Powered Adaptive Quiz Generation and Personalized Learning Platform
+https://doi.org/10.1145/3768633.3770138 | adaptive-learning | evaluation | Enhancing Adaptive Personalized Learning Interfaces with Generative AI for Individuals with ADHD
+https://doi.org/10.58532/nbennurftis2b1p4c2 | adaptive-learning | method | AN ADAPTIVE AND ETHICAL GENERATIVE AI FRAMEWORK FOR CONTEXT-AWARE PERSONALIZED LEARNING SYSTEMS
+https://doi.org/10.5281/zenodo.17617668 | adaptive-learning | method | Exploring the Synergy of Generative and Adaptive AI: A Survey on Personalized Learning Innovations in Education
+https://doi.org/10.1007/978-3-032-06725-8_36 | adaptive-learning | method | Generative AI for Personalized E-Learning: A Conversational and Adaptive Framework for Language Acquisition
+https://doi.org/10.2139/ssrn.5276474 | adaptive-learning | method | Adaptive Educational Avatars: A Systematic Review of Generative Ai and Metaverse Integration for Personalized Learning
+https://archives.publishing.org.in/index.php/archives/article/view/3935 | adaptive-learning | evaluation | GENERATIVE AI AND CHATGPT IN INTELLIGENT LEARNING SYSTEMS: TRANSFORMING PERSONALIZED EDUCATION AND ADAPTIVE LEARNING
+https://doi.org/10.69626/cai.2024.0016 | adaptive-learning | evaluation | Adaptive AI Frameworks for Healthcare Optimization: Leveraging Learning-Driven Ecosystems for Personalized Care
+https://doi.org/10.1109/aeeca65693.2025.00120 | adaptive-learning | evaluation | AI-Driven Personalized Training Recommender for Adolescent Sports: A Multimodal Adaptive Learning Framework
+https://doi.org/10.2139/ssrn.5221494 | adaptive-learning | application | Personalized Learning Content Generator: A Multimodal Application with Ai-Driven Content Creation and Adaptive Learning
+https://doi.org/10.1109/icodse68111.2025.11351607 | adaptive-learning | evaluation | Generative AI for Software Project Management: Towards Adaptive, Personalized, and Project-Centered Learning
+https://doi.org/10.1007/978-3-032-01638-6_6 | adaptive-learning | evaluation | Adaptive Learning and Personalized Assessments with Generative AI: Insights from Higher Education and Professional Training
+https://doi.org/10.1109/iceca66444.2025.11382869 | adaptive-learning | evaluation | Personalized AI based Learning Path Generator using Adaptive Skill Assessment
+https://doi.org/10.1007/s42452-026-08335-4 | adaptive-learning | evaluation | Unified interpretable AI for autism diagnosis and scalable severity-aware personalized adaptive e-learning
+https://doi.org/10.57255/intellect.v5i2.1924 | adaptive-learning | evaluation | Generative AI Personalization and Learner Autonomy: A Conceptual Framework for Agency-Preserving Adaptive Learning
+https://doi.org/10.24059/olj.v28i3.4593 | assessment | method | Harnessing Generative AI (GenAI) for Automated Feedback in Higher Education: A Systematic Review
+https://doi.org/10.61508/refl.v31i3.277514 | assessment | evaluation | Generative AI and Essay Writing: Impacts of Automated Feedback on Revision Performance and Engagement
+https://doi.org/10.21125/edulearn.2026.1639 | assessment | evaluation | AUTOMATED FEEDBACK GENERATION IN HIGHER EDUCATION: LEVERAGING LLMS FOR CONTINUOUS ASSESSMENT AT THE UNIVERSITAT POLITÈCNICA DE VALÈNCIA
+https://doi.org/10.1109/iccubea65967.2025.11284234 | assessment | evaluation | AI-Based Real-Time Feedback System for Automated Assignment Evaluation and Personalized Quiz Generation in Computer Engineering Education
+https://doi.org/10.22214/ijraset.2024.65279 | assessment | method | Generative AI and Education: A Symbiotic Relationship
+https://doi.org/10.4018/979-8-3373-9675-0.ch008 | assessment | method | An Automated, Fairness-Aware Student Feedback System Using SHAP and Generative AI
+https://doi.org/10.46661/ijeri.11038 | assessment | evaluation | Enhancing Assessment and Feedback in Game Design Programs: Leveraging Generative AI for Efficient and Meaningful Evaluation
+https://doi.org/10.25397/7ee7-d202 | assessment | method | The role of AI-Generated Feedback Loops in Transforming Student Engagement
+https://doi.org/10.21125/edulearn.2025.1927 | assessment | evaluation | THE PARADOX OF GENERATIVE AI IN PROGRAMMING EDUCATION
+https://doi.org/10.1007/s13042-025-02529-9 | assessment | evaluation | AI-driven mock interview assessment: leveraging generative language models for automated evaluation
+https://doi.org/10.1186/s12903-026-07665-4 | assessment | evaluation | Calibration of AI large language models with human subject matter experts for grading of clinical short-answer responses in dental education
+https://doi.org/10.1109/iccsc71566.2026.11650261 | assessment | evaluation | Beyond the Score: A Neuro-Symbolic Framework for Explainable Automated Grading in Higher Education
+https://doi.org/10.1016/j.dib.2026.112962 | assessment | evaluation | Diagrammatic dataset on AI-generated formative feedback for XML-based UML models
+https://doi.org/10.67050/ijee/v14i3/ijee253015 | assessment | evaluation | Human-AI Collaborative Teaching Frameworks for Next Generation English Education
+https://doi.org/10.64388/irev10i1-1720057 | assessment | evaluation | Effect of AI-Generated Immediate Feedback on Student Hybrid Learning, Engagement, and Knowledge Retention
+https://doi.org/10.1007/s44217-025-00726-w | assessment | evaluation | Network visualisation analysis of the transformative potential of generative AI tools in the education landscape
+https://doi.org/10.1016/j.nepr.2025.104672 | assessment | evaluation | Development and quasi-experimental evaluation of a large language model-based automated feedback system for nursing innovation pitches
+https://doi.org/10.2196/93710 | assessment | evaluation | AI-Assisted Formative Assessment in Clinical Education: From Algorithms to Agency
+https://doi.org/10.1016/j.nedt.2026.107428 | assessment | evaluation | Can AI grade like a nurse educator? Benchmarking large language models for automated scoring of open-ended assessments in nursing education: A descriptive cross-sectional study
+https://doi.org/10.31274/td-20251215-288 | assessment | evaluation | Generative AI in academic assessment: Evaluating ChatGPT’s performance in grading open-ended student responses
+https://doi.org/10.1109/democon70840.2026.11708525 | assessment | evaluation | Architecting a Kubernetes-Native Platform for On-Demand Coding Environments and Automated Assessment in Higher Education
+https://doi.org/10.21125/iceri.2024.0899 | assessment | evaluation | REFLECTION ON USING GENERATIVE AI IN TERTIARY EDUCATION: THE CASE OF A PROJECT MANAGEMENT COURSE
+https://doi.org/10.1007/978-3-032-01638-6_11 | assessment | evaluation | Ethical Dilemmas and Practical Strategies for Leveraging Generative AI in STEM Assessment in Higher Education
+https://doi.org/10.3390/app152413050 | assessment | evaluation | Fine-Tuning Generative AI with Domain Question Banks: Evaluating Multi-Type Question Generation and Grading
+https://doi.org/10.1007/978-3-032-17190-0_12 | assessment | method | Applications of Large Language Models in Automatic Item and Feedback Generation for Early Elementary Education
+https://doi.org/10.21125/iceri.2025.0796 | content-generation | evaluation | GENERATIVE AI IN BIOLOGY EDUCATION: EXPLORING PRE-SERVICE TEACHERS' VIEWS ON AI-PRODUCED LESSON PLANS AND THE USE OF AI IN THEIR FUTURE PROFESSION
+https://doi.org/10.18178/ijiet.2025.15.9.2401 | content-generation | evaluation | Empowering Education with AI: Automating Content Generation through Large Language Models
+https://doi.org/10.1109/access.2025.3586593 | content-generation | evaluation | Integration of MATH41 and Generative AI in Pre-Service Mathematics Teacher Education: An Empirical Study on Lesson Design Competency
+https://osf.io/8yrfm | content-generation | method | Disentangling Generative AI Architectures in Language Education: An Ablation Study on Lesson Plan Co-Creation
+https://doi.org/10.2196/preprints.115928 | content-generation | evaluation | A Pilot Study on Human-AI Collaborative Clinical Lesson Plan Generation: Optimizing Efficiency and Quality via Structured Prompting Framework (SPF) (Preprint)
+https://doi.org/10.4018/979-8-3373-2150-9.ch003 | content-generation | method | Generative AI in Business Education Transforming Teaching and Learning
+https://doi.org/10.1109/ciacon65473.2025.11189627 | content-generation | method | AdaptLearn AI: A Generative AI Framework for Bidirectional Personalization in Education
+https://doi.org/10.18209/iakle.2026.37.3.641 | content-generation | evaluation | A Study on Building an Automated Custom Korean Lesson Plan Generation System Using NotebookLM and Its Educational Effects.
+https://doi.org/10.5334/uproc.160 | content-generation | evaluation | AI-Powered Curricula: Unpacking the Potential and Progress of Generative Technologies in Education
+https://doi.org/10.25082/amler.2025.02.007 | content-generation | evaluation | Generative AI in Pre-Service Science Teacher Education: A Systematic Review
+https://doi.org/10.4018/979-8-3693-5623-4.ch006 | content-generation | method | Generative AI: Recent Advances and Their Impact on Education
+https://doi.org/10.3389/fmed.2025.1617537 | content-generation | evaluation | The application of artificial intelligence-generated content in ophthalmology education
+https://cuj.ubv.ro/ssh/article/view/62 | content-generation | evaluation | AI TOOLS IN TEACHING PHYSICAL EDUCATION AND SPORTS
+https://dx.doi.org/10.21125/inted.2024.1148 | content-generation | evaluation | MEANINGFUL USE OF GENERATIVE AI IN VISUAL ARTS EDUCATION
+https://doi.org/10.5281/zenodo.21318721 | content-generation | evaluation | A Study on the Impact of Generative AI on Teaching and Learning in Teacher Education Institutions
+https://doi.org/10.5120/ijca2024924337 | content-generation | method | Leveraging Generative AI for Personalized Learning Experiences: A Study on Adaptive Content Generation and Student Engagement
+https://doi.org/10.46661/ijeri.12960 | content-generation | method | The use of ai-powered applications for english language content generation: attitudes and practices of pre-service teachers
+https://ojs.literasisains.id/index.php/ijisit/article/view/65 | content-generation | evaluation | NLP-Powered Curriculum Material Generation for Multilingual Maritime Technical Education
+https://doi.org/10.1007/978-3-032-26214-1_20 | content-generation | method | Explainable AI in K–12 Curriculum Generation: A Systematic Review of Teacher Trust, Transparency, and Adoption Factors
+https://doi.org/10.35199/epde.2025.26 | content-generation | evaluation | GENERATIVE AI-ENHANCED STEM EDUCATION: EXPLORING CHALLENGES, OPPORTUNITIES, AND TEACHER PERSPECTIVES IN TAIWAN’S SECONDARY SCHOOLS
+https://doi.org/10.4108/eai.28-4-2025.2357780 | content-generation | method | AI Course Generator Application
+https://doi.org/10.17148/ijireeice.2026.14371 | content-generation | evaluation | EduCrate: AI-Powered Personalized Learning Kit Generator
+https://doi.org/10.46328/ijonse.1930 | content-generation | evaluation | Pre-Service Teachers’ Perspectives on Generative AI: Insights, Applications, and Challenges in the Classroom
+https://doi.org/10.33394/jollt.v13i2.13670 | content-generation | evaluation | Leveraging Generative AI in ELT: Teachers’ Integration Strategies and Pedagogical Adaptations
+https://www.inclusiveteaching.it/index.php/inclusiveteaching/article/view/875 | content-generation | evaluation | Supporting Instructional Design in Higher Education with Reliable AI-Generated Courseware
+https://www.nusl.cz/ntk/nusl-785137 | content-generation | evaluation | Možnosti využití generativní AI ve výuce matematiky na střední škole
+https://doi.org/10.5281/zenodo.18157429 | content-generation | evaluation | Generative AI in Education: A Comparative Study of Claude Sonnet 4.5, GPT 5.2, Gemini 3, and Sora 2 Across Text, Assessment, Image, and Video Generation
+https://doi.org/10.5281/zenodo.22862617 | content-generation | evaluation | DEVELOPING CRITICAL EVALUATION COMPETENCE OF PROSPECTIVE ENGLISH LANGUAGE TEACHERS THROUGH GENERATIVE AI
+https://avesis.ogu.edu.tr/publication/details/380b1e81-79d4-44d5-9e1f-1ea0baa6be7c/oai | content-generation | method | Generative AI Applications in English Learning: Adult Learners
+https://doi.org/10.4018/979-8-3373-8460-3.ch003 | content-generation | evaluation | AI-Generated Prompts and Classroom Activities in EFL Education: A Framework-Based Comparison of ChatGPT and DeepSeek
+https://doi.org/10.63878/jalt1314 | content-generation | method | INVESTIGATING THE ROLE OF GENERATIVE AI IN TRANSFORMING TEACHING, LEARNING,AND ASSESSMENT PRACTICES
+https://doi.org/10.12677/oetpr.2026.83012 | content-generation | method | Empowering ESL Instruction with Generative AI: An Application Framework, a Practical Approach, and Potential Risks—Research and User Manual for ESL Teachers
+https://doi.org/10.1007/s10209-026-01333-8 | content-generation | evaluation | From CEFR classification to generative AI materials: designing and validating the LATILL platform
+https://doi.org/10.2991/978-2-38476-472-3_14 | content-generation | evaluation | Generative AI for English Teaching Material Generation: A Teacher-Centric Perspective on Potentials, Challenges, and Student Outcomes
+https://www.jci-ilorin.org.ng/index.php/jci/article/view/247 | content-generation | method | INTEGRATING GENERATIVE ARTIFICIAL INTELLIGENCE INTO TEACHER EDUCATION: IMPLICATIONS FOR QUALITY TEACHER PRODUCTION IN FEDERAL COLLEGE OF EDUCATION (TECHNICAL), POTISKUM, YOBE STATE
+https://doi.org/10.9734/ajess/2026/v52i113508 | content-generation | evaluation | Impact of Generative AI Tools on the Creativity and Problem-solving Skills of Prospective Teachers
+https://doi.org/10.34142/2709-7986.2026.31.2.16 | content-generation | method | Responsible use of generative artificial intelligence in teacher education: Implications for academic integrity in Zimbabwe
+https://cbsciences.us/index.php/cbs/article/view/35 | content-generation | evaluation | The Revolutionary Intersection of AI and Healthcare: Embracing ChatGPT with Caution
+https://ojs-al-jami.my.id/index.php/Al-Mukhlashin/article/view/40 | content-generation | method | Generative Artificial Intelligence in Islamic Religious Education: Opportunities, Ethical Challenges, and Pedagogical Transformation
+https://doi.org/10.3389/feduc.2026.1935733 | content-generation | method | Teachers’ use of generative artificial intelligence in K–12 education: a systematic review
+https://doi.org/10.21125/inted.2026.0593 | content-generation | evaluation | A FOUNDATIONAL STUDY FOR TEACHER TRAINING PROGRAMS TO ADDRESS THE SPREAD OF GENERATIVE AI
+https://arxiv.org/abs/2608.24902 | content-generation | method | Beyond the Chatbot: Co-Learning and Co-Teaching through a Dual-Persona Generative-AI Assistant
+https://doi.org/10.21125/edulearn.2026.2337 | content-generation | method | GAI FOR THE CLASSROOM: UNDERSTANDING TEACHER AND TEEN PERSPECTIVES ON GENERATIVE AI INTEGRATION THROUGH FOCUS GROUP INSIGHTS
+https://doi.org/10.15580/gjss.2026.1.063026106 | content-generation | method | Institutional Readiness for Integrating Generative Artificial Intelligence into Teacher Education: A Qualitative Study of Marymount Teachers College, Zimbabwe
+https://doi.org/10.5281/zenodo.20732549 | content-generation | evaluation | Redistributing Epistemic Labour: The Impact of Generative AI on Teachers' Instructional Decision-Making in Vietnamese High Schools
+https://doi.org/10.4274/dir.2023.232496 | content-generation | evaluation | Educating the next generation of radiologists: a comparative report of ChatGPT and e-learning resources
+https://doi.org/10.3102/ip.26.2282712 | content-generation | method | Generative AI as Pedagogical Partner: Adoption, Challenges, and Transformation in U.S. Language Classrooms (Poster 34)
+https://doi.org/10.69742/cer.2026.12.1.33 | content-generation | method | An Analysis of Instructional Design Types Using Generative Artificial Intelligence Among Preservice Mathematics Teachers
+https://doi.org/10.23919/indiacom66777.2025.11115738 | content-generation | method | Analyzing the Emotional State of Students Using Generative Artificial Intelligence
+https://doi.org/10.4103/indianjpsychiatry.indianjpsychiatry_16_24 | content-generation | evaluation | Indian Psychiatric Society: Vision for future
+https://dx.doi.org/10.1227/neu.0000000000002868 | content-generation | evaluation | Presidential Address to the 2023 Annual Meeting of the Congress of Neurological Surgeons
+https://doi.org/10.13140/rg.2.2.22850.34246 | teacher-support | application | Supporting Teacher Noticing in Classroom Discourse with Generative AI Analytics
+https://doi.org/10.54963/jqre.vi48.101325 | teacher-support | evaluation | From AI-Generated Student Analytics to Teacher Trust: Evidence from a Longitudinal Classroom Case Study
+https://doi.org/10.1201/9781003637400-13 | teacher-support | evaluation | AI Tutors and Quantum-Classroom Assistants
+https://doi.org/10.3390/educsci16030391 | teacher-support | method | Generative AI in Norwegian English Classrooms: Exploring Teacher Adoption Through UTAUT
+https://doi.org/10.69906/gepem.2176-2988.2025.1595 | teacher-support | evaluation | Generative AI for Inclusive Mathematics Education: Empowering Additional-Language Learners and Their Teachers in 21st-Century Classrooms
+https://doi.org/10.1145/3806980.3807175 | teacher-support | evaluation | An AI-Supported “333” Teaching Framework Based on Generative Models and Learning Analytics for Vocational Medical Technology Education
+https://doi.org/10.65138/ijresm.v9i8.3507 | teacher-support | evaluation | Teaching Critical Thinking Through AI Generated Content in English Classrooms: A Framework for Balanced Integration
+https://maktabgacha-va-maktab-talimi-jurnal.uz/index.php/jurnal/article/view/9220 | teacher-support | evaluation | HUMAN–AI COLLABORATIVE LANGUAGE LEARNING: DEVELOPING A FRAMEWORK FOR EFFECTIVE INTERACTION BETWEEN LANGUAGE LEARNERS, TEACHERS, AND GENERATIVE AI
+https://doi.org/10.63311/jksmed.2026.29.3.247 | teacher-support | theory | Health narratives and a Generative AI tutor in gamified algebra learning for preservice teachers
+https://doi.org/10.66261/60n4w842 | teacher-support | evaluation | AI-Based Smart Classroom System for Real-Time Student Behaviour Analysis and Automated Lecture Notes Generation
+https://doi.org/10.21013/jems.v22.n2.p4 | teacher-support | method | Generative AI for Teaching-Learning-Assessment Integration in Primary and Secondary School Music Classrooms: Internal Logic, Risks, and Strategies
+https://doi.org/10.1007/s44217-026-02403-y | teacher-support | evaluation | Auditable assessment redesign for teaching readiness in preservice teacher education under generative AI
+https://doi.org/10.68299/geqb5183 | teacher-support | evaluation | Generative AI in Arabic Language Education: Ethical Literacy, Teacher Mediation, and Learner Agency
+https://doi.org/10.55214/2576-8484.v10i3.12399 | teacher-support | evaluation | Effects of generative AI-supported feedback on academic writing quality in senior secondary education
+https://doi.org/10.1016/j.ssaho.2025.102351 | teacher-support | method | Teacher readiness for generative AI: A Theory of Planned Behaviour approach
+https://doi.org/10.21203/rs.3.rs-9662086/v1 | teacher-support | evaluation | Monitoring Minds: Real-Time EEG Neurofeedback and AI for Classroom Learning Optimization
+https://doi.org/10.1201/9781003637400-10 | learning-analytics | method | Quantum-Inspired Learning Analytics and Student Behavior Modeling
+https://doi.org/10.3390/app14219633 | learning-analytics | evaluation | A Novel Predictive Modeling for Student Attrition Utilizing Machine Learning and Sustainable Big Data Analytics
+https://doi.org/10.18608/jla.2024.7979 | learning-analytics | evaluation | Reproducing Predictive Learning Analytics in CS1: Toward Generalizable and Explainable Models for Enhancing Student Retention
+https://doi.org/10.2139/ssrn.5193102 | learning-analytics | method | Developing Predictive Models for Student Success using Generative AI-Driven Learning Analytics
+https://doi.org/10.3390/bs15101360 | learning-analytics | method | Leveraging Learning Analytics to Model Student Engagement in Graduate Statistics: A Problem-Based Learning Approach in Agricultural Education
+https://doi.org/10.32604/csse.2024.053358 | learning-analytics | evaluation | Efficient Intelligent E-Learning Behavior-Based Analytics of Student’s Performance Using Deep Forest Model
+https://avesis.anadolu.edu.tr/advisingTheses/details/a1d2c9e4-11a3-4765-9ef9-ff11a3f60657/oai | learning-analytics | method | Modelling and Reducing Students’ Overreliance on Generative AI: A Learning Analytics–Informed Design-Based Research Approach
+https://ecommons.aku.edu/context/etd_pk_sonam_mscn/article/1263/viewcontent/Abiha_Jawahar.pdf | learning-analytics | method | Assessing undergraduate nursing students' perceptions, intentions, and engagement to use artificial intelligence (AI) in learning: A cross-sectional analytical study using the technology acceptance model (TAM) in Lahore, Pakistan
+https://doi.org/10.24952/fahmina.v3i1.17599 | ethics | evaluation | Ethical and Privacy Analysis in the Use of Generative AI in the World of Education
+https://doi.org/10.1007/s44217-025-01051-y | ethics | evaluation | Ethics and governance of generative AI in education: a systematic review on responsible adoption
+https://arxiv.org/abs/2312.06037 | ethics | theory | Multimodality of AI for Education: Toward Artificial General Intelligence
+https://doi.org/10.21203/rs.3.rs-9075638/v1 | ethics | method | Ethical Challenges and Responsibilities: The Impact of Generative AI on Teacher Ethics in Digital Education
+https://hdl.handle.net/11591/573418 | ethics | method | Beyond the Hype: Toward a Concrete Adoption of the Fair and Responsible Use of AI
+https://doi.org/10.2139/ssrn.7299821 | ethics | theory | Generative AI Governance in iSchools: A Cross-Institutional Analysis of UNESCO's AI Ethics Principles
+https://doi.org/10.4018/979-8-2600-2811-7.ch006 | ethics | method | Trustworthy AI and Nursing Education
+https://doi.org/10.4018/979-8-3373-7011-8.ch009 | ethics | theory | Ai in Critical Sectors: AI in Healthcare, Education, Finance, and Security - Ethical Challenges in Generative AI
+https://doi.org/10.1016/b978-0-443-27761-0.00005-6 | ethics | evaluation | Responsible AI in healthcare: Navigating ethics and governance challenges
+https://doi.org/10.1108/ijilt-06-2024-0113 | ethics | evaluation | Guiding the future: developing an ethical framework for generative AI use in education
+https://doi.org/10.4018/979-8-3373-7011-8.ch007 | ethics | method | AI in Critical Sectors: Healthcare, Education, Finance, and Security - Ethical Challenges in Generative AI
+https://doi.org/10.1504/ijict.2025.146701 | ethics | method | A review of generative AI in digital education: transforming learning, teaching, and assessment
+https://doi.org/10.4018/979-8-3373-7011-8.ch006 | ethics | method | Ethical Challenges and Governance of AI in Healthcare, Education, Finance, and Security Sectors
+https://doi.org/10.33279/jkcd.v14i4.843 | ethics | evaluation | HARNESSING ELECTRONIC PATIENT RECORDS FOR AI INNOVATION: BALANCING DATA PRIVACY AND DIAGNOSTIC ADVANCEMENT
+https://doi.org/10.21125/inted.2026.1732 | ethics | method | OPERATIONALIZING STUDENT AI COMPETENCIES THROUGH GENERATIVE AI WORKSHOPS IN K–12 EDUCATION
+https://doi.org/10.1007/978-981-95-0493-0_21 | ethics | method | Generative AI for Higher Education: A Practical Framework for Ethical Integration
+https://doi.org/10.64898/2026.02.05.26345694 | ethics | method | Readiness, Equity, and Ethical Concerns in Artificial Intelligence (AI) Adoption in Ghana: Implications for AI Integration in Healthcare and Education
+https://doi.org/10.1016/j.caeo.2026.100336 | ethics | evaluation | Generative AI in higher education: Ethical and behavioral factors influencing students’ intentions to use ChatGPT
+https://osf.io/n8cve | ethics | method | Trustworthy Artificial Intelligence in Psychiatric and Mental Health Nursing: A Scoping Review of Ethics, Governance, Explainability, Fairness, and Clinical Accountability
+https://doi.org/10.5281/zenodo.18150854 | ethics | method | Lecture-Ready Slides & Exercises: Generative AI, Cybersecurity, and Ethics - Ray Islam, PhD | Wiley, 2025
+https://doi.org/10.1007/978-981-95-4871-2_20 | ethics | evaluation | Ethical Considerations in Implementing of Generative AI in Education: A Bibliometric Mapping of Past Literature
+https://doi.org/10.1080/10508422.2026.2685014 | ethics | method | Human-centered generative AI in education: ethical challenges and equity-driven solutions
+https://thejournalshouse.com/index.php/Journal-Humanities-SocialScience/article/download/2254/2072 | ethics | evaluation | An Analysis of the Social Impacts of AI-Based Decision-Making in Education, Healthcare and Administration
+https://doi.org/10.3389/frai.2025.1571527 | ethics | evaluation | Critical thinking in the age of generative AI: implications for health sciences education
+https://doi.org/10.2139/ssrn.7740420 | ethics | method | Life-Gene: An AI-assisted Blood and Body Donation Management System with Human-governed Matching, Consent Management and Privacy Controls
+https://doi.org/10.1201/9781003485698-26 | ethics | method | Ethical Considerations in the Deployment of Generative AI Technologies
+https://doi.org/10.1109/access.2024.3521945 | ethics | evaluation | Navigating the Ethical Terrain of AI-Generated Text Tools: A Review
+https://doi.org/10.70764/gdpu-bit.2025.1(2)-05 | ethics | method | Pedagogical and Ethical Dimensions of AI-Driven Learning Management Systems in the Generative AI Era: A Conceptual Review
+https://doi.org/10.14525/jjd.v3i2.02 | ethics | method | Algorithms Need Ethics Too: A Hippocratic Approach to Artificial Intelligence Use in Healthcare
+https://doi.org/10.3389/frvir.2025.1576244 | ethics | method | Editorial: Ethics in the Metaverse
+https://doi.org/10.3389/frma.2026.1931866 | ethics | evaluation | Editorial: Research ethics and integrity in the artificial intelligence era
+https://arxiv.org/abs/2407.19088 | ethics | evaluation | Shaping integrity: why generative artificial intelligence does not have to undermine education
+https://doi.org/10.1007/978-3-032-29828-7_9 | ethics | evaluation | Artificial Intelligence in Virtual Nursing Education: Academic Support and Integrity
+https://doi.org/10.52058/2786-4952-2025-12(58)-192-203 | ethics | evaluation | PEDAGOGICAL ADAPTATION OF AI-GENERATED CONTENT IN ENGLISH LANGUAGE TEACHING
+https://doi.org/10.1111/inr.70100 | ethics | method | Nursing Academic Reviewers’ Perspectives on AI‐Assisted Peer Review: Ethical Challenges and Acceptance
+https://doi.org/10.52783/cana.v31.6529 | assessment | evaluation | Automated Essay Grading with Explainable AI for Personalized Writing Feedback Generation
+https://doi.org/10.5220/0014503600005061 | assessment | evaluation | An Automated Educational Assessment System for Personalized Learning Using an AI-Driven Feedback and Micro-Quiz Generation
+https://doi.org/10.1109/sist61674.2026.11596080 | assessment | evaluation | Generative AI for Automating Homework Checking and Feedback in Smart School
+https://doi.org/10.1007/s10639-025-13741-z | assessment | evaluation | When AI explains in natural language: Unveiling the impact of generative AI explanations on educators’ grading and feedback practices
+https://doi.org/10.4018/979-8-3373-2721-1.ch006 | assessment | method | AI and Assessment: Generating and Grading Foreign Language Assignments Automatically
+https://doi.org/10.1109/aic70896.2026.11717060 | assessment | evaluation | AIVI: A Modular AI-Driven Framework for Automated Interview Assessment
+https://doi.org/10.2139/ssrn.7220418 | assessment | theory | Patterns of AI-generated Formative Feedback: A Structural and Linguistic Analysis in an Assessment Automation Context
+https://doi.org/10.54380/ijrdet1125_69 | assessment | evaluation | Generative AI Applications for Creating Authentic Assessments
+https://doi.org/10.1007/978-3-032-05306-0_13 | assessment | evaluation | Enhancing Code Assessment and Feedback Generation with GenAI Agents
+https://cyberleninka.ru/article/n/integration-of-ai-models-for-question-generation-and-assessment-application-of-chatgpt-and-gemini-in-education | assessment | evaluation | Integration of AI models for question generation and assessment: application of ChatGPT and Gemini in education
+https://doi.org/10.3102/ip.25.2197254 | assessment | evaluation | Evaluating the Efficacy of Generative AI in Automating Assessment in Introductory Computer Science Courses (Poster 47)
+https://doi.org/10.1109/ccict65753.2025.00105 | assessment | evaluation | Comparative Study of LLMs in Assessment Evaluation and Affective Feedback Generation
+https://hdl.handle.net/11386/4935162 | assessment | evaluation | VALIDATION-DRIVEN LLM ARCHITECTURES FOR CODE GENERATION, TRANSLATION, AND AUTOMATED GRADING
+https://doi.org/10.2139/ssrn.5765202 | assessment | method | A Generative AI Framework for Adaptive Skill Assessment and MCQ Generation
+https://doi.org/10.3390/computers15070466 | survey | evaluation | Generative AI in Technology-Oriented Higher Education: A Systematized Review and Survey on Students’ Perceptions of Performance, Autonomy, and Ethical Implications
+https://doi.org/10.56975/ijnrd.v11i10.329373 | survey | theory | A Survey on Role of AI IoT and Blockchain in Education
+https://doi.org/10.1145/3623762.3633499 | survey | evaluation | The Robots Are Here: Navigating the Generative AI Revolution in Computing Education
+https://doi.org/10.5281/zenodo.18384855 | survey | evaluation | AI-Driven Education Systems: A Review of Applications, Explainable AI, and Generative Models
+https://arxiv.org/abs/2305.01185 | survey | application | Will generative AI replace teachers in higher education? A study of teacher and student perceptions
+https://doi.org/10.3390/bdcc9090237 | survey | evaluation | A Meta-Survey of Generative AI in Education: Trends, Challenges, and Research Directions
+https://arxiv.org/abs/2507.11543 | survey | evaluation | A Review of Generative AI in Computer Science Education: Challenges and Opportunities in Accuracy, Authenticity, and Assessment
+https://doi.org/10.1109/iceic64972.2025.10879632 | survey | method | Adoption of Generative AI and Large Language Models in Education: A Short Review
+https://doi.org/10.1109/access.2024.3461874 | survey | method | The Generative AI Landscape in Education: Mapping the Terrain of Opportunities, Challenges, and Student Perception
+https://arxiv.org/abs/2504.19673 | survey | application | Generative AI in Education: Student Skills and Lecturer Roles
+https://doi.org/10.1186/s41239-026-00630-9 | survey | method | Mapping generative AI in higher education teaching and learning: a scoping review
+https://doi.org/10.2196/95167 | survey | evaluation | AI-Powered Simulation for Nursing Education: Mixed Methods Systematic Review
+https://doi.org/10.26883/2010.261.7866 | survey | method | AI LITERACY IN PROFILED INFORMATICS EDUCATION – NEEDS DIAGNOSIS AND REVIEW OF FRAMEWORK DOCUMENTS
+https://doi.org/10.22364/htqe.2025.25 | survey | evaluation | Academic Integrity and Generative AI Research for Higher Education: A Systematic Literature Review
+https://doi.org/10.1007/978-3-032-24048-4_14 | survey | evaluation | Generative AI in Management Education
+https://doi.org/10.4324/9781003746157-2 | survey | method | Generative AI in Accounting Education
+https://doi.org/10.3390/su18147213 | survey | evaluation | Environmental Impacts of Generative AI in Education: A Systematic Review of Educational and Technical Evidence
+https://doi.org/10.48448/ndqe-ad02 | survey | evaluation | Beyond Prompting: AI Safety Education in the Generative AI Era
+https://doi.org/10.1016/j.ssaho.2026.103332 | survey | method | Rethinking assessment in the age of generative AI: A systematic literature review of African higher education
+https://doi.org/10.1007/s10805-024-09576-x | survey | method | Survey on AI-Generated Plagiarism Detection: The Impact of Large Language Models on Academic Integrity
+https://doi.org/10.32627/aims.v9i2.2253 | survey | method | Generative AI and ChatGPT in Accounting Education : A Scoping Review
+https://doi.org/10.1145/3649409.3691073 | survey | method | AI in and for K-12 Informatics Education. Life after Generative AI.
+https://doi.org/10.2139/ssrn.5181859 | survey | evaluation | Perspective of Generative AI for UNESCO Inclusive Education
+https://doi.org/10.3389/fmed.2026.2017131 | survey | evaluation | Artificial intelligence in radiology education: from AI-supported learning to clinical innovation—a narrative review
+https://doi.org/10.21608/ihites.2026.553637.1389 | survey | evaluation | Generative AI Use Among Special Education Teachers in Rural Türkiye: A Descriptive Survey
+https://westminsterresearch.westminster.ac.uk/item/x5yv4/marketing-education-in-the-age-of-generative-ai-preparing-graduates-for-human-ai-collaboration | survey | theory | Marketing Education in the Age of Generative AI: Preparing Graduates for Human–AI Collaboration
+https://doi.org/10.31992/0869-3617-2025-34-6-9-35 | survey | method | Falling Behind and Getting Ahead: Student Use of Generative AI in Education
+https://doi.org/10.5281/zenodo.24224767 | survey | evaluation | Generative AI: A New Era in Education
+https://doi.org/10.4018/ijaet.349233 | survey | evaluation | An Inquiry Into the Use of Generative AI and Its Implications in Education: Boon or Bane
+https://arxiv.org/abs/2412.14732 | survey | method | Beyond the Hype: A Comprehensive Review of Current Trends in Generative AI Research, Teaching Practices, and Tools
+https://arxiv.org/abs/2312.10868 | survey | method | From Google Gemini to OpenAI Q* (Q-Star): A Survey on Reshaping the Generative Artificial Intelligence (AI) Research Landscape
+https://doi.org/10.2478/picbe-2026-0054 | survey | evaluation | Perception and Integration of Generative AI in Today’s Education
+https://doi.org/10.1007/s44217-026-02401-0 | survey | evaluation | A hybrid bibliometric and systematic review of generative AI in engineering education since the advent of ChatGPT
+https://doi.org/10.2196/91785 | survey | evaluation | Generative AI for Personalized Learning Platforms in Otolaryngology–Head and Neck Surgery Education: Scoping Review
+https://doi.org/10.1007/978-981-95-1353-6_37 | survey | evaluation | GAITE: Generative AI for Interdisciplinary and Transdisciplinary Education
+https://doi.org/10.1145/3760545.3783970 | survey | method | The Rest of the Robots: Generative AI in Post-introductory Computing Education
+https://doi.org/10.1007/s40596-026-02352-6 | survey | evaluation | Are Psychiatry Faculty Prepared to Guide AI Use? A National Survey
+https://arxiv.org/abs/2608.03973 | survey | method | When AI Wears Many Hats: The Role of Generative Artificial Intelligence in Marketing Education
+https://hdl.handle.net/10400.19/10222 | survey | method | Impact of generative AI on higher education students
+https://doi.org/10.35542/osf.io/x3dct | survey | theory | The Future of Feedback: Integrating Peer and Generative AI Reviews to Support Student Work
+https://doi.org/10.2139/ssrn.5193128 | survey | evaluation | Role of Generative AI and Deep Learning in Higher Education
+https://doi.org/10.5281/zenodo.20057914 | survey | method | Replication Package: Generative AI in Requirements Engineering Education — Survey Data and Analysis Scripts
+https://doi.org/10.32431/kace.2025.28.6.001 | survey | evaluation | Development and Application of a Safe Generative AI Tool for Elementary Education
+https://doi.org/10.5281/zenodo.23526573 | survey | method | Generative AI Survey: Architectures, Applications, Challenges, and Future Directions
+https://doi.org/10.1016/j.ijme.2026.101524 | survey | method | Artificial intelligence and generative AI in entrepreneurship education: A systematic review of competency development, entrepreneurial intention, and the sustainability disconnect
+https://doi.org/10.1177/23821205251378794 | survey | method | Structured Development of Learning and Assessment Tasks to Prevent Generative AI Misuse and Enhance AI Literacy in the Faculty in Physiotherapy Education
+https://arxiv.org/abs/2404.05783 | survey | method | A Survey on Responsible Generative AI: What to Generate and What Not
+https://doi.org/10.1111/hequ.70075 | survey | evaluation | Mapping the Generative AI Research in Higher Education: 2022–2024 Insights
+https://doi.org/10.30935/cedtech/19499 | survey | evaluation | Generative AI in higher education: A scoping review and framework for student motivation and engagement
+https://doi.org/10.66558/eisf.2026.1.3 | survey | evaluation | OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education
+https://doi.org/10.2991/978-94-6239-693-7_87 | survey | method | Trust, Identity, and Security in the Metaverse: A Survey of AI and Blockchain Perspectives
+https://doi.org/10.1108/jhom-12-2023-0385 | survey | method | Evaluating the readiness of healthcare administration students to utilize AI for sustainable leadership: a survey study
+https://doi.org/10.1007/978-981-92-4305-1_8 | survey | evaluation | Beyond Vibe Coding: Human–AI Teaming for Generative AI-Enhanced Learning in Undergraduate Data Mining Education
+https://doi.org/10.1159/000543350 | survey | evaluation | The Future of AI-Assisted Patient Education in Critical Care Nephrology
+https://doi.org/10.65080/msi.v1.cm2601107004 | survey | evaluation | Generative AI in Academic Libraries: A Systematic Review of AI-Mediated Reference Services, Librarian Roles, and User Trust
+https://doi.org/10.64388/irev9i9-1715132 | survey | evaluation | Emerging Trends of Generative AI in Healthcare: A Survey and Future Direction
+https://doi.org/10.1109/istas65609.2025.11269643 | survey | method | Faculty Responses to Generative AI: The Shifting Landscape of Higher Education
+https://doi.org/10.70725/022533mcqtxp | survey | evaluation | Exploring Instructors' Views on Fine-Tuned Generative AI Feedback in Higher Education
+https://arxiv.org/abs/2502.08650 | survey | evaluation | Who is Responsible? The Data, Models, Users or Regulations? A Comprehensive Survey on Responsible Generative AI for a Sustainable Future
+https://doi.org/10.21203/rs.3.rs-4892155/v2 | survey | evaluation | Generative artificial intelligence in education: an umbrella review of applications and challenges
+https://doi.org/10.5281/zenodo.18922232 | survey | method | Deepfake in the Era of Generative AI: A Survey on Methods, Risks, and Mitigation Strategies
+https://doi.org/10.5281/zenodo.22685008 | survey | method | Transforming Research, Education, Industry, And Society Through Generative AI: A Survey-Based Multidisciplinary Study
+https://doi.org/10.5281/zenodo.24144396 | survey | method | Generative AI as a Study Coach in First-Year ICT Education
+https://aisel.aisnet.org/ukais2026/24 | survey | method | Guidelines for the Ethical Integration of Generative AI in Postgraduate Education at UK Universities
+https://doi.org/10.5281/zenodo.23968196 | survey | evaluation | Supplementary Data for "A Comprehensive Survey on Generative AI for Educational Resource Generation"
+https://doi.org/10.21125/inted.2026.0366 | survey | evaluation | A FRAMEWORK FOR CRITICAL AND RESPONSIBLE GENERATIVE AI INTEGRATION IN HIGHER EDUCATION

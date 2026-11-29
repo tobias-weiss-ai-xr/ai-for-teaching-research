@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-11-29  
-**Corpus:** 1,743 papers across 8 categories
+**Corpus:** 1,731 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,16 +12,16 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Assessment & Automated Feedback | 295 |
-| 2 | Ethics, Fairness & Privacy | 256 |
+| 2 | Ethics, Fairness & Privacy | 250 |
 | 3 | Adaptive & Personalized Learning | 219 |
 | 4 | Learning Analytics & Student Modeling | 207 |
 | 5 | Intelligent Tutoring Systems | 203 |
 | 6 | Teacher Support & Classroom Analytics | 190 |
-| 7 | Surveys & Reviews | 189 |
-| 8 | Content Generation & Lesson Planning | 184 |
+| 7 | Surveys & Reviews | 185 |
+| 8 | Content Generation & Lesson Planning | 182 |
 
 **Time span:** 2023–2026 (median year 2025)
-**Dominant aspects:** Evaluation (853), Method (794), Theory (49)
+**Dominant aspects:** Evaluation (849), Method (786), Theory (49)
 
 ---
 
@@ -30,12 +30,12 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Teacher Support | 190 | 152 | 29 | +424% | 80% | 12.7 |
-| Content Generation | 184 | 122 | 47 | +160% | 66% | 10.2 |
+| Content Generation | 182 | 122 | 47 | +160% | 67% | 10.2 |
 | Intelligent Tutoring | 203 | 122 | 52 | +135% | 60% | 10.2 |
-| Ethics | 256 | 164 | 77 | +113% | 64% | 13.7 |
+| Ethics | 250 | 160 | 75 | +113% | 64% | 13.3 |
 | Adaptive Learning | 219 | 135 | 67 | +102% | 62% | 11.2 |
 | Assessment | 295 | 175 | 97 | +80% | 59% | 14.6 |
-| Survey | 189 | 99 | 53 | +87% | 52% | 8.2 |
+| Survey | 185 | 96 | 53 | +81% | 52% | 8.0 |
 | Learning Analytics | 207 | 97 | 54 | +80% | 47% | 8.1 |
 
 ---
@@ -72,7 +72,7 @@
 
 ### Ethics, Fairness & Privacy (`ethics`)
 
-**Corpus size:** 256 papers
+**Corpus size:** 250 papers
 
 **Recent papers:**
 
@@ -132,7 +132,7 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 189 papers
+**Corpus size:** 185 papers
 
 **Recent papers:**
 
@@ -144,7 +144,7 @@
 
 ### Content Generation & Lesson Planning (`content-generation`)
 
-**Corpus size:** 184 papers
+**Corpus size:** 182 papers
 
 **Recent papers:**
 
