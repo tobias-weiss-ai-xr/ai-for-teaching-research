@@ -41614,3 +41614,177 @@ papers:
     analysis, revision guidance, and 3D visualization. With professional package knowledge and personalized feedback, the
     prototype is expected to support intuitive dieline understanding, learner self-review, and package design education.
   venue: Journal of Cultural Product & Design
+- title: 'Intelligent tutoring systems and adaptive platforms in education: experience of AI integration at Lutsk National
+    Technical University'
+  date: 2026-11
+  url: https://doi.org/10.1117/12.3132299
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Iurii Lukianchuk
+  abstract: 'This paper investigates the implementation of artificial intelligence technologies in the educational process
+    of Lutsk National Technical University, focusing on three key areas: intelligent tutoring systems (ITS), adaptive learning
+    platforms, and educational data mining (EDM). Based on the experience of implementing the author''s project "With AI on
+    ''You'' Terms" (2023–2026), the study analyses changes in teacher productivity and student learning outcomes when using
+    these technologies. In 2025 alone, 247 hours of training were delivered to 1,934 participants, including public officials,
+    educators, students, and schoolchildren. The results demonstrate a reduction in teacher time for preparing educational
+    materials by 60–80%, an increase in average student scores by 17%, and a growth in the proportion of students completing
+    advanced tasks from 23% to 58% due to the use of adaptive platforms. Recommendations for the integration of ITS and EDM
+    into the educational process are proposed.'
+  venue: ''
+- title: A Visualization-Based AI Tutoring System for Conceptual Understanding
+  date: 2026-04
+  url: https://doi.org/10.55041/isjem06534
+  category: intelligent-tutoring
+  subcategory: evaluation
+  authors:
+  - D. Tarak Reddy
+  - G. Yaswanth Reddy
+  - B. Rajasekhar Reddy
+  abstract: 'This paper proposes a Visualization-Based Artificial Intelligence Tutoring System (VATS) aimed at improving conceptual
+    understanding through synchronized multimodal learning. Existing Intelligent Tutoring Systems (ITS) provide personalized
+    instruction and adaptive feedback but rely predominantly on text-based explanations, limiting their effectiveness in explaining
+    abstract concepts. The proposed system integrates generative AI, multimodal visualization, and conversational tutoring
+    to dynamically generate visual representations such as diagrams, graphs, and animations aligned with AI-generated explanations.
+    The system architecture extends traditional ITS by incorporating a visualization engine and synchronization module that
+    ensures real-time alignment between textual explanations and visual outputs. The methodology adopts a design science approach
+    supported by recent advancements in generative AI and multimodal systems. The proposed model enhances learner engagement,
+    comprehension, and retention by leveraging dual-channel learning (visual and verbal). The study highlights technical challenges,
+    ethical considerations, and future research directions. Key Words: Intelligent Tutoring Systems, Generative AI, Multimodal
+    Learning, Visualization, Educational Technology, Conceptual Understanding.'
+  venue: International Scientific Journal of Engineering and Management
+- title: A Self-Adaptive AI Learning System for Personalized Marine Education using Meta-Learning Techniques
+  date: 2026-05
+  url: https://doi.org/10.5281/zenodo.20110690
+  category: adaptive-learning
+  subcategory: evaluation
+  authors:
+  - Vignesh.S Agesta Jenifer.A
+  abstract: 'Marine ecosystems represent some of the most complex and knowledge-intensive domains in environmental science.
+    Students and professionals pursuing marine education face distinct challenges: the sheer breadth of content spanning oceanography,
+    marine biology, fisheries management, and navigation systems, combined with the practical need to connect theoretical
+    knowledge with real-world underwater conditions. Traditional one-size-fits-all educational platforms are inadequate for
+    this diversity of learners. This paper presents a Self-Adaptive AI Learning System (SAALS-Marine) designed specifically
+    to address these gaps through the application of meta-learning techniques. The proposed system continuously profiles each
+    learner''s knowledge state, cognitive pace, and conceptual weaknesses using a Dynamic Learner Knowledge Graph (DLKG).
+    A Model-Agnostic Meta-Learning (MAML) core enables rapid adaptation to new learner profiles with minimal interaction data,
+    while a three-tier mastery classification engine categorizes learners as Beginner, Intermediate, or Advanced. The system
+    integrates real-time adaptive content delivery, spaced repetition scheduling, and an AI-powered marine concept tutor capable
+    of explaining complex phenomena such as tidal hydrodynamics, coral bleaching mechanisms, and fisheries stock assessment.
+    Experimental evaluation on a cohort of 340 marine science students demonstrated a knowledge retention improvement of 38.4%
+    and a curriculum completion rate of 91.7% over conventional e-learning platforms. SAALS-Marine offers a scalable, continuously
+    evolving educational framework applicable across maritime training academies, coastal universities, fisheries institutions,
+    and individual selflearners, with significant potential to elevate marine literacy and workforce readiness in India''s
+    vast coastal regions.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'XDSVM: A Machine Learning Classification Model for SMART Learning Analytics'
+  date: 2026-07
+  url: https://doi.org/10.1109/aeect69724.2026.11657823
+  category: learning-analytics
+  subcategory: evaluation
+  authors:
+  - MASUD MD HELAL
+  - Billal Hossain
+  - Asaduzzaman Asaduzzaman
+  abstract: This study proposes a hybrid XDSVM framework for multi-class student performance prediction by integrating a Support
+    Vector Machine (SVM) and a compact Deep Neural Network (DNN). Boruta feature selection identifies 20 key predictors from
+    engagement and interaction data, capturing over 70% normalized feature gain. The DNN uses a 32→16 architecture with batch
+    normalization and dropout between 0.2-0.4, while the SVM employs an RBF kernel optimized using Ray Tune for hyperparameter
+    tuning. An adaptive weighted soft-voting and neural fusion meta-network combine outputs based on confidence and class
+    imbalance. Evaluated on 29,850 instances across 8 performance classes, the model achieves 97.31% test accuracy, with precision
+    0.975, recall 0.9791, and F1-score 0.9771. The framework improves robustness, interpretability, and generalization, while
+    providing risk scoring and personalized learning insights. Overall, XDSVM demonstrates strong predictive capability and
+    scalability for educational analytics systems with potential real-world deployment in intelligent tutoring environments
+    and adaptive learning platforms successfully validated.
+  venue: IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies
+- title: 'CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.36012
+  category: assessment
+  subcategory: method
+  authors:
+  - Pranav Raikote
+  - Korbinian Randl
+  - Ioanna Miliou
+  abstract: Large Language Models (LLMs) offer promising capabilities for automated grading, but their adoption in educational
+    assessment raises concerns about grading reliability, transparency, and student data privacy. We present CHiLLER, an on-premise,
+    human-in-the-loop grading system built on open-weight LLMs. The system combines calibrated confidence-based routing, which
+    selectively defers uncertain predictions to teachers, with gradient-based token attribution and retrieval-grounded feedback
+    from course materials. Teachers can inspect predictions, adjust grades, and provide corrections for subsequent model adaptation.
+    Evaluated on 180 held-out student answers, the system routes only 16.1% of answers for human review while capturing 75%
+    of large grading errors. By integrating selective grading, explainability, and source-grounded feedback in a locally deployable
+    architecture, CHiLLER offers a practical approach to AI-assisted assessment that preserves teacher oversight and avoids
+    transmitting student data to external providers.
+  venue: arXiv
+- title: 'Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35608
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Pierre Schaus
+  - Benoît Ronval
+  abstract: 'While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity,
+    grading large cohorts of handwritten scripts remains a severe bottleneck. Manual marking is slow, prone to inter- and
+    intra-rater noise and cognitive biases, and rarely leaves time for individualized formative feedback beyond bare rubric
+    labels. We present and empirically evaluate a stateless multimodal Large Language Model (LLM) grading methodology for
+    open-ended handwritten assessments. For each question, our pipeline evaluates a cropped image of the handwritten response
+    against explicit, strictly additive rubric criteria in a single model call, outputting Boolean criterion selections, an
+    auditable justification for the examiner, and personalized student feedback, while computing scores deterministically
+    outside the LLM. We evaluate this approach on a high-stakes civil engineering mathematics entrance exam comprising 1,752
+    handwritten copies across four subjects (Geometry, Trigonometry, Analysis, and Algebra) graded by human instructors. Across
+    five research questions, we show that: (1) frontier multimodal grading aligns closely with human scores (Pearson r of
+    0.92-0.97; mean absolute error of 4.7%-7.1% of the scale); (2) a frontier model substantially reduces leniency bias and
+    dispersion over a compact open-weights alternative on multi-step symbolic derivations; (3) generated feedback is genuinely
+    copy-specific, letting a blind judge match feedback back to its target script among five candidates in 90% of cases; (4)
+    all 94 rubric criteria are meaningfully utilized across the cohort; and (5) grading is highly repeatable across independent
+    runs, achieving a single-run intraclass correlation of 0.99 and a mean pairwise score difference of 1.4% of the scale.'
+  venue: arXiv
+- title: 'AI-powered exercise and health apps among physical education and sport science students: Protocol for a scoping
+    review and a cross-sectional survey'
+  date: 2026-11
+  url: https://doi.org/10.51224/sportrxiv.1168
+  category: survey
+  subcategory: method
+  authors:
+  - Ανδρέας Σκιαδόπουλος
+  - Charikleia Patsi
+  - Theodoros Ellinoudis
+  abstract: 'Artificial intelligence (AI) is increasingly built into exercise and health apps. Physical education (PE) and
+    sport science students, as prospective PE teachers, are both users of these apps and future gatekeepers of how such technologies
+    enter school PE. This protocol describes a two-part study. Part 1 is a scoping review, following JBI methodology and PRISMA-ScR,
+    that will map evidence on the use of AI-powered exercise and health apps among students and prospective PE and sport science
+    teachers, searching Scopus, Web of Science, ERIC, and PubMed for peer-reviewed empirical studies in English from 2015.
+    Part 2 is a cross-sectional online survey that will examine the use, acceptance, and perceived usefulness of these apps
+    among students of departments of PE and Sport Science. Grounded in expectancy-value theory, it will examine the measurement
+    properties of the Questionnaire of AI Use Motives (QAIUM) and test three hypotheses: H1: QAIUM dimensions predict adoption,
+    frequency, and breadth of use. H2: Intrinsic/interest value and cost are the strongest predictors, with intrinsic/interest
+    value contributing more strongly to AI-powered than to generic health-app use. H3: intrinsic/interest value mediates the
+    effects of the other dimensions. Analyses will use confirmatory factor analysis, measurement invariance testing, regression-based
+    models, and structural equation modelling.'
+  venue: ''
+- title: Scaling Mentoring in Engineering Education With AI Video Avatars
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24590363
+  category: survey
+  subcategory: evaluation
+  authors:
+  - Swapneel Thite
+  - Anam Malik
+  abstract: Multimodal generative AI systems are emerging as a promising alternative to conventional text-based chatbots,
+    which often lack the social presence and non-verbal cues required for effective learning. Among these, AI-generated video
+    avatars offer potential by replicating aspects of human mentoring at scale and enhancing engagement, authenticity, and
+    feedback quality. Despite growing interest, their role in engineering education remains underexplored. This study examines
+    the effectiveness of real-time AI video avatars as mentors in a large postgraduate engineering course, focusing on their
+    impact on students' learning experiences and the contexts in which they are most beneficial. Using a mixed-methods design,
+    survey data were collected from 38 student teams following AI-supported mentoring sessions, alongside analysis of revised
+    student work. Results indicate strong instructional quality, with improvements in gap identification, clarity, and alignment
+    with assessment expectations. Notably, improvements were observed in 36 of the 38 teams' revised submissions, indicating
+    meaningful refinement of student work. Qualitative responses highlight strengths in identifying omissions, prompting specificity,
+    and supporting structured revision, while also revealing limitations in contextual awareness. Students perceived the AI
+    mentor as particularly valuable in feedback-intensive and time-sensitive contexts, such as clarification, drafting, and
+    pre-submission review, and expressed a strong preference for hybrid models combining AI and human mentoring. Interpreted
+    through the TPACK framework, the findings demonstrate how effectiveness emerged from the integration of technological,
+    pedagogical, and content knowledge. Overall, the study positions video-based AI mentoring as a scalable form of formative
+    support that complements human mentorship in engineering education.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
