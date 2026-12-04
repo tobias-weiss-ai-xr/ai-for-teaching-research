@@ -41788,3 +41788,555 @@ papers:
     pedagogical, and content knowledge. Overall, the study positions video-based AI mentoring as a scalable form of formative
     support that complements human mentorship in engineering education.
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'AI-Driven Formative Feedback in Mathematics Education: A Bibliometric Analysis of Intelligent Tutoring Systems and
+    Emerging Generative AI'
+  date: 2026-11
+  url: https://doi.org/10.11113/itlj.v10.346
+  category: intelligent-tutoring
+  subcategory: evaluation
+  authors:
+  - Nurul Hazreen Hanafi
+  - Mohamad Ikram Zakaria
+  - Norulhuda Binti Ismail
+  abstract: Artificial Intelligence (AI) supports formative feedback in mathematics education through Intelligent Tutoring
+    Systems (ITS) and emerging Generative Artificial Intelligence (GenAI). However, their relationship within the research
+    literature remains insufficiently understood. This bibliometric study examined the intellectual, social, and conceptual
+    structure of AI-driven formative feedback in mathematics education. The dataset comprised 73 Scopus-indexed publications
+    published between 1997 and 2026 and retrieved on 20 May 2026. Performance analysis and science mapping incorporated citation,
+    co-citation, co-authorship, and author-keyword co-occurrence analyses. Publication activity increased sharply in 2025,
+    while citation influence remained concentrated in earlier studies. Established themes included scaffolding, learner modelling,
+    formative assessment, personalised feedback, adaptive learning, and ITS. ChatGPT, AI chatbots, and related GenAI applications
+    appeared alongside these established traditions. Collaboration networks remained uneven and concentrated within selected
+    research groups. The findings suggest thematic continuity rather than technological replacement. ITS contributes structured
+    diagnosis and adaptive guidance, while GenAI enables more flexible explanations and conversational interaction. However,
+    bibliometric associations do not establish instructional effectiveness or confirm a direct technological transition. The
+    study clarifies how emerging generative applications relate to established tutoring traditions and identifies priorities
+    for pedagogically responsible feedback design.
+  venue: Innovative Teaching and Learning Journal
+- title: 'Brain-Wave Driven Offline Audio-Book Reader, Interactive AI Tutor, and Intelligent Sleep-Cycle Alarm System (B-SEAS):
+    A Non-Invasive Wearable Companion for Universal Education and Cognitive Focus Monitoring'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24714123
+  category: intelligent-tutoring
+  subcategory: method
+  authors:
+  - Banti Kumawat
+  abstract: 'आधिकारिक तकनीकी शोध पत्र — डिवाइस-2 (Official Technical Research Paper - Device 2)शोध पत्र शीर्षक (Title): ब्रेन-वेव
+    आधारित स्मार्ट एजुकेशन, ऑडियो बुक रीडर एवं इंटेलिजेंट स्लीप-अलार्म सहायक प्रणाली (B-SEAS: Brain-Wave Smart Education,
+    Audio-Book Reader & Intelligent Sleep-Alarm Companion Device)आविष्कारक एवं मुख्य शोधकर्ता (Inventor & Principal Investigator):
+    बंटी कुमावत (Banti Kumawat)स्थान (Location): झुंझुनू, राजस्थान, भारत (Jhunjhunu, Rajasthan, India)निर्माण, अनुसंधान एवं
+    विकास का देश (Country of Design, Research & Manufacturing): भारत (India)दिनांक (Date): 01 दिसंबर 2026दस्तावेज़ संदर्भ
+    संख्या (Document Reference ID): IND-RAJ-JHJ-BSEAS-DEV2-2026दस्तावेज़ श्रेणी (Classification): द्वितीय स्वतंत्र उपकरण (Device-2)
+    — पूर्ण अभियांत्रिकी ब्लूप्रिंट, आवश्यक सामग्री विनिर्देश, निर्माण पद्धति एवं बौद्धिक संपदा (पेटेंट) आधार दस्तावेज़1.
+    सारांश एवं प्रथम डिवाइस से भिन्नता (Abstract & Distinction from Device-1)यह शोध पत्र आविष्कारक बंटी कुमावत (झुंझुनू, राजस्थान,
+    भारत) द्वारा परिकल्पित द्वितीय स्वतंत्र उपकरण (Device-2) का पूर्ण वैज्ञानिक और अभियांत्रिकी दस्तावेज़ है।• प्रथम डिवाइस
+    (Device-1 / SD-BCI) का मुख्य कार्य इंसान के मस्तिष्क से विचार और यादें लेकर उन्हें कंप्यूटर में सेव करना तथा बिना टाइप
+    किए किताब लिखना था।• द्वितीय डिवाइस (Device-2 / B-SEAS) एक बिल्कुल अलग और स्वतंत्र दैनिक सहायक उपकरण (24-Hour Personal
+    AI Companion) है। इसमें मस्तिष्क के अंदर कोई भी बाहरी डेटा या तरंग अपलोड नहीं की जाती, बल्कि डिवाइस की अपनी आंतरिक मेमोरी
+    (Internal Storage) में दुनिया भर की किताबें, पाठ्यक्रम और दैनिक कार्य अपलोड किए जाते हैं।यह डिवाइस विशेष रूप से उन लोगों
+    के लिए वरदान है जिन्हें पढ़ना-लिखना नहीं आता, जिनका पढ़ाई में मन नहीं लगता, या जो सुबह सही समय पर बिना थकान के जागना चाहते
+    हैं। यह सिर की त्वचा से केवल नींद और एकाग्रता की तरंगों (Brainwaves) को पढ़ती है और बोन-कंडक्शन ऑडियो (Bone-Conduction
+    Audio) तथा आर्टिफिशियल इंटेलिजेंस (AI) की मदद से व्यक्ति को बोलकर किताबें पढ़ाती है, मन में सोचे गए सवालों के तुरंत जवाब
+    सुनाती है और हल्की नींद के चक्र (Light Sleep Cycle) में अलार्म बजाकर जगाती है।2. निर्माण का देश एवं राष्ट्रीय दृष्टिकोण
+    (Country of Development & National Context)• निर्माण और विकास का देश: इस द्वितीय डिवाइस का संपूर्ण इलेक्ट्रॉनिक डिजाइन,
+    हार्डवेयर असेंबली, ऑफलाइन AI वॉइस इंजन कोडिंग, प्रोटोटाइप निर्माण और पेटेंट पंजीकरण भारत (India) में किया जाएगा।• स्वदेशी
+    शिक्षा एवं स्वास्थ्य क्रांति: भारत के ग्रामीण और शहरी क्षेत्रों में साक्षरता बढ़ाने, दिव्यांगों/नेत्रहीनों को आत्मनिर्भर
+    बनाने और छात्रों की एकाग्रता सुधारने के उद्देश्य से इसे ''मेक इन इंडिया'' (Make in India) के तहत अत्यंत कम लागत में भारतीय
+    इलेक्ट्रॉनिक निर्माण केंद्रों (जयपुर, नोएडा, बेंगलुरु) में तैयार किया जाएगा।3. समस्या की पहचान और इस डिवाइस की आवश्यकता
+    (Problem Statement & Need)1. निरक्षरता और पढ़ने में कठिनाई: लाखों लोग ऐसे हैं जिन्हें अक्षर ज्ञान नहीं है या जिनकी आंखें
+    कमज़ोर हैं, जिस कारण वे किताबों के ज्ञान से वंचित रह जाते हैं।2. पढ़ाई में मन न लगना (Lack of Focus): छात्रों को लंबे
+    समय तक किताब देखकर पढ़ने में आलस आता है और उनका ध्यान बार-बार भटकता है।3. सामान्य अलार्म से होने वाली थकान: साधारण घड़ी
+    या मोबाइल का अलार्म गहरी नींद (Deep Sleep) के बीच में बजता है, जिससे व्यक्ति दिन भर थकान और सिरदर्द महसूस करता है।4. समाधान:
+    एक ऐसा पहनने योग्य स्मार्ट हेडबैंड (Smart Headband) जो बिना स्क्रीन देखे किताबों को कहानी की तरह सुनाए, ध्यान भटकते ही
+    अलर्ट करे, मन में सवाल सोचते ही किताब से उत्तर खोजकर सुना दे और सुबह हल्की नींद में मधुर आवाज़ से जगा दे।4. आवश्यक हार्डवेयर
+    एवं सॉफ्टवेयर सामग्रियों का विस्तृत विवरण (Detailed Bill of Materials)(नोट: डिवाइस-2 को बनाने के लिए आवश्यक सभी सामग्रियों
+    को बिंदुवार सूचीबद्ध किया गया है)भाग-अ: हार्डवेयर इलेक्ट्रॉनिक एवं यांत्रिक सामग्री (Hardware Components)• 1. सिंगल-चैनल
+    या डुअल-चैनल बायो-पोटेंशियल सेंसर चिप (NeuroSky TGAM या Texas Instruments ADS1292): • डिवाइस-1 के विपरीत, इसमें भारी 16-चैनल
+    चिप की आवश्यकता नहीं है। इसमें एक अत्यंत छोटी, कम बिजली खर्च करने वाली 2-चैनल EEG सेंसर चिप का उपयोग होगा, जो माथे से
+    केवल नींद (Delta/Theta) और एकाग्रता (Alpha/Beta) की तरंगों को सटीकता से पढ़ती है।• 2. ड्राई स्टेनलेस-स्टील या गोल्ड-प्लेटेड
+    सेंसर पैड (Dry Forehead Electrodes - 3 पीस): • माथे की त्वचा पर आराम से टिकने वाले 3 सपाट (Flat) और चिकने धातु के सेंसर
+    पैड, जिन्हें सोते समय पहनने पर भी कोई चुभन या असुविधा नहीं होती।• 3. बोन-कंडक्शन ऑडियो ट्रांसड्यूसर (Bone Conduction Speakers
+    - 2 पीस): • यह इस डिवाइस का सबसे खास हार्डवेयर पुर्जा है। सामान्य ईयरफोन कान के अंदर लगाए जाते हैं जिससे कान में दर्द
+    होता है, लेकिन बोन-कंडक्शन स्पीकर कान के ठीक सामने की हड्डी (Cheekbone) पर टिकते हैं। • ये बिना कान बंद किए सीधे ध्वनि
+    तरंगों को आंतरिक कान (Inner Ear) तक पहुंचाते हैं। इससे व्यक्ति को किताब की आवाज़ और अलार्म बिल्कुल साफ सुनाई देता है,
+    जबकि उसके कान आसपास की आवाज़ें सुनने के लिए खुले रहते हैं।• 4. इन-बिल्ट माइक्रोफोन (MEMS Noise-Cancelling Microphone):
+    • डिवाइस में एक अति-सूक्ष्म माइक्रोफोन लगा होगा, ताकि यदि उपयोगकर्ता धीरे से फुसफुसाकर (Whisper) या मन में कोई सवाल पूछे,
+    तो डिवाइस उसे स्पष्ट रूप से सुन सके।• 5. मुख्य एआई माइक्रोकंट्रोलर एवं मेमोरी कार्ड स्लॉट (ESP32-S3 + MicroSD Card Module):
+    • ESP32-S3 चिप: यह डिवाइस का मुख्य प्रोसेसर है जो ऑफलाइन वॉइस प्रोसेसिंग और ब्लूटूथ/वाई-फाई कनेक्टिविटी संभालता है। •
+    MicroSD कार्ड स्लॉट (32GB से 128GB तक): इसी मेमोरी कार्ड के अंदर हज़ारों किताबें (PDF/Text रूप में), पाठ्यक्रम और दैनिक
+    कार्यों की सूची अपलोड की जाएगी।• 6. अल्ट्रा-थिन फ्लेक्सिबल बैटरी (3.7V 600mAh LiPo Battery + Charging IC): • चूंकि इस
+    डिवाइस को रात भर पहनकर सोना है, इसलिए इसमें एक बेहद पतली और सुरक्षित लिथियम-पॉलिमर बैटरी तथा ओवर-चार्जिंग सुरक्षा सर्किट
+    (TP4056) लगाया जाएगा।• 7. सॉफ्ट सिलिकॉन एवं फैब्रिक स्लीप-हेडबैंड (Soft Breathable Fabric & Silicone Casing): • डिवाइस-1
+    के कठोर प्लास्टिक फ्रेम के बजाय, डिवाइस-2 को मुलायम, सांस लेने योग्य कपड़े (Breathable Lycra/Cotton Fabric) और लचीले मेडिकल
+    सिलिकॉन से बनाया जाएगा, ताकि तकिये पर सिर रखकर सोने पर भी यह बिल्कुल आरामदायक रहे।भाग-ब: सॉफ्टवेयर एवं ऑफलाइन AI टूल्स
+    (Software & Offline AI Engine)• 8. एम्बेडेड फर्मवेयर एवं स्लीप-ट्रैकिंग एल्गोरिदम (Embedded C/C++): • यह कोड सीधे डिवाइस
+    की चिप में चलेगा और हर सेकंड उपयोगकर्ता की नींद की गहराई (Deep Sleep vs Light Sleep) तथा पढ़ाई के दौरान एकाग्रता (Focus
+    Level) की गणना करेगा।• 9. ऑफलाइन टेक्स्ट-टू-स्पीच इंजन (Offline TTS - Piper / eSpeak NG): • यह सॉफ्टवेयर मेमोरी कार्ड
+    में अपलोड की गई किसी भी लिखित किताब (हिंदी, अंग्रेजी या क्षेत्रीय भाषा) को एक मधुर और प्राकृतिक मानवीय आवाज़ में बदलकर
+    बोन-कंडक्शन स्पीकर पर सुनाएगा।• 10. ऑफलाइन प्रश्न-उत्तर AI इंजन (TinyLLM / RAG Book Search Engine): • यह एक छोटा लेकिन
+    अत्यंत बुद्धिमान AI मॉडल होगा जो डिवाइस की मेमोरी में अपलोड की गई किताबों के अंदर से तुरंत किसी भी सवाल का सटीक उत्तर
+    खोजकर बोलकर सुनाएगा।5. डिवाइस-2 को तैयार करने की संपूर्ण चरणबद्ध प्रक्रिया (Step-by-Step Fabrication Process)इस द्वितीय
+    उपकरण को शून्य से लेकर एक पूर्ण कार्यशील उत्पाद (Working Product) बनाने की प्रक्रिया को निम्नलिखित 6 वैज्ञानिक चरणों में
+    पूरा किया जाएगा:चरण 1: फ्लेक्सिबल प्रिंटेड सर्किट बोर्ड (Flex-PCB) का डिजाइन1. चूंकि इस डिवाइस को सोते समय भी पहनना है,
+    इसलिए सामान्य सख्त बोर्ड के बजाय फ्लेक्सिबल पीसीबी (Flex-PCB) डिजाइन किया जाएगा जो सिर के आकार के अनुसार मुड़ सके।2. इस
+    बोर्ड पर ADS1292 बायो-सेंसर चिप, ESP32-S3 माइक्रोकंट्रोलर, ऑडियो एम्पलीफायर चिप (MAX98357A) और माइक्रो-एसडी कार्ड स्लॉट
+    को जोड़ा जाएगा।चरण 2: बोन-कंडक्शन स्पीकर और ड्राई सेंसर का संयोजन1. हेडबैंड के अगले हिस्से (माथे के ठीक बीच और बाईं ओर)
+    में 3 सपाट ड्राई इलेक्ट्रोड पैड लगाए जाएंगे।2. हेडबैंड के दोनों किनारों पर (जहां कान के सामने की हड्डी होती है) दो छोटे
+    बोन-कंडक्शन ट्रांसड्यूसर फिट किए जाएंगे, जो सीधे स्पीकर का काम करेंगे।चरण 3: मुलायम फैब्रिक और सिलिकॉन आवरण का निर्माण1.
+    सभी इलेक्ट्रॉनिक पुर्जों को पानी और पसीने से बचाने के लिए मेडिकल-ग्रेड लचीले सिलिकॉन की एक पतली परत में सील किया जाएगा।2.
+    इसके ऊपर मुलायम और धोने योग्य कपड़े का कवर चढ़ाया जाएगा, जिसमें वेल्क्रो (Velcro) या इलास्टिक पट्टी लगी होगी ताकि छोटे
+    बच्चे से लेकर बुजुर्ग तक हर कोई इसे अपने सिर के आकार के अनुसार फिट कर सके।चरण 4: किताबें अपलोड करने और बोलकर सुनाने वाले
+    सॉफ्टवेयर की कोडिंग1. डिवाइस के माइक्रोकंट्रोलर में ऑफलाइन टेक्स्ट-टू-स्पीच (TTS) और PDF/Text पार्सर कोड अपलोड किया जाएगा।2.
+    उपयोगकर्ता मोबाइल ऐप (Bluetooth) या USB केबल के माध्यम से अपनी कोई भी किताब, नोट्स या दैनिक कार्यों की समय-सारणी (Schedule)
+    डिवाइस के मेमोरी कार्ड में अपलोड कर सकेगा।3. प्ले बटन दबाते ही (या सोचकर कमांड देते ही) डिवाइस उस किताब को एक शिक्षक की
+    तरह स्पष्ट और मीठी आवाज़ में पढ़कर सुनाना शुरू कर देगी।चरण 5: एकाग्रता ट्रैकर (Focus Tracker) और स्मार्ट प्रश्न-उत्तर
+    प्रणाली का विकास1. फोकस ट्रैकिंग कोड: पढ़ाई करते समय सॉफ्टवेयर लगातार मस्तिष्क की Beta तरंगों (एकाग्रता) और Alpha/Theta
+    तरंगों (आलस या ध्यान भटकना) का अनुपात जांचेगा। जैसे ही उपयोगकर्ता का ध्यान पढ़ाई से हटेगा या उसे नींद आने लगेगी, डिवाइस
+    तुरंत हल्की घंटी या आवाज़ देकर कहेगी—"कृपया ध्यान केंद्रित करें"।2. तत्काल प्रश्न-उत्तर (Instant Q&A): यदि उपयोगकर्ता
+    को किताब के किसी हिस्से का अर्थ समझ नहीं आता या कोई उत्तर चाहिए, तो वह मन में उस प्रश्न को दोहराएगा या धीरे से पूछेगा।
+    डिवाइस का AI इंजन तुरंत अपलोड की गई किताब से उत्तर खोजकर उसे सुना देगा।चरण 6: इंटेलिजेंट स्लीप-साइकिल अलार्म (Smart Sleep
+    Alarm) की स्थापना1. रात को सोते समय उपयोगकर्ता डिवाइस पहनकर सो जाएगा और मोबाइल ऐप या बोलकर सुबह उठने का समय (जैसे सुबह
+    6:00 बजे) सेट कर देगा।2. रात भर डिवाइस मस्तिष्क की Delta तरंगों (गहरी नींद) और Theta तरंगों (हल्की नींद) का ग्राफ बनाएगी।3.
+    सुबह 5:45 से 6:00 बजे के बीच, जिस क्षण भी उपयोगकर्ता गहरी नींद से निकलकर हल्की नींद (Light Sleep) में आएगा, डिवाइस तुरंत
+    बोन-कंडक्शन स्पीकर पर मधुर संगीत या पक्षियों की आवाज़ बजाकर उसे जगा देगी और आज के ज़रूरी कामों की सूची याद दिलाएगी।6.
+    कार्यप्रणाली का संक्षिप्त प्रवाह (System Workflow Architecture - Device 2)text┌────────────────────────────────────────────────────────┐│
+    डिवाइस मेमोरी (MicroSD Card Storage) ││ (अपलोड की गई किताबें, पाठ्यक्रम और दैनिक कार्य सूची) │└───────────────────────────┬────────────────────────────┘
+    │ ▼┌────────────────────────────────────────────────────────┐│ ऑफलाइन AI इंजन (ESP32-S3 + TinyLLM + Text-to-Speech) ││
+    (किताब को आवाज़ में बदलना + सवालों के उत्तर खोजना) │└───────'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Exploration of Intelligent Educational Reform in University Foundational Courses Based on AI Tutors
+  date: 2025-09
+  url: https://doi.org/10.1109/cac67268.2025.11487473
+  category: intelligent-tutoring
+  subcategory: evaluation
+  authors:
+  - Qun Li
+  - Biyun Sheng
+  abstract: Evaluating the learning effectiveness of university students is essential for improving both instructional efficiency
+    and learning quality. However, traditional evaluation methods are often hindered by high subjectivity, limited sample
+    sizes, and negative impacts on teaching practices, which restrict their interpretability, feasibility, sustainability,
+    and scalability. With the rapid advancement of Artificial Intelligence (AI), the emerging paradigm of "AI + Education"
+    presents unprecedented opportunities to address these limitations. Motivated by this, the present study designs and implements
+    an AI tutor–based learning evaluation system. Specifically, we construct a real-world classroom interaction dataset and
+    develop a workflow for an interactive AI agent grounded in the AI tutor framework. Comparative experiments and expert
+    evaluations demonstrate the significant effectiveness of the AI tutoring system in enhancing student engagement and fostering
+    creative outcomes in higher education settings, particularly in tasks requiring creative problem solving. These findings
+    provide valuable insights into the application of Large Language Models (LLMs) in education and the pedagogical potential
+    of AI tutor agents. Furthermore, this study investigates the influence of the level of AI cognition of university students
+    on their learning behaviors and outcomes. The results suggest that sustained use of AI tools promotes deeper technological
+    understanding and stronger value alignment, leading to a reinforcing cycle of cognitive and behavioral development. Building
+    upon these insights, we propose a three-dimensional AI literacy development framework, i.e., Cognition, Skills, and Ethics,
+    to guide the design of intelligent educational tools, enhance AI literacy of students, and support the development of
+    discipline-specific AI-driven educational resources. This framework aims to precisely address the diverse needs of different
+    academic disciplines while offering both theoretical foundations and practical strategies for advancing intelligent education
+    reform.
+  venue: China Automation Congress (CAC)
+- title: 'Intelligent Learning Ecosystems: Leveraging AI and ICT for Personalized, Inclusive and Adaptive Education'
+  date: 2026-01
+  url: https://doi.org/10.66669/cineforum.v66is9.2452
+  category: adaptive-learning
+  subcategory: evaluation
+  authors:
+  - Santosh Kashinath Gaikwad
+  - Dipak Prakash Ganmote
+  - M. Nithya
+  abstract: 'is transforming the teaching-learning environment with new methods of teaching, learning, evaluation and involvement.
+    Intelligent Learning Ecosystems: Leveraging AI and ICT for Personalized, Inclusive and Adaptive Education'' provides an
+    overview on the potential of creating flexible learning systems by providing a learning environment that includes ICT-based
+    technologies and uses artificial intelligence, personalised, inclusive and adaptive learning. It explores the potential
+    of Smart Tutoring Systems, Adaptive Learning, Learning Analytics, Automated Assessment and Digital Learning Tools to enhance
+    learning processes and provide more personalized learning experiences. The individual learning trajectories, access of
+    learners with all kinds of competencies and access to digital tools and teachers position in the digital classroom will
+    be highlighted. Issues of digital inequality, data privacy, algorithmic bias and technological infrastructure and teachers''
+    digital competences are also taken into account. This is analytical research with secondary data, the main point of which
+    is to discuss the opportunities and challenges of making an intelligent learning ecosystem in learning environments. It
+    highlights the significance of, and the need to consider, the balance between technological innovation and pedagogical
+    principles, ethical and human interactions. According to the results of the study, integration of AI and ICT initiatives
+    when considering the institutional policies and the preparation of teachers could contribute to more responsive, accessible
+    and adaptive education. It suggests that there is significant potential for intelligent learning ecosystems to develop
+    new, inclusive learning environments that will appreciate the individual differences and promote lifelong learning.'
+  venue: ''
+- title: 'Retraction Notice: Context-Aware AI Framework for Personalized Learning in Adaptive E-Learning Systems'
+  date: 2026-05
+  url: https://doi.org/10.1109/iccrtee68719.2026.11752672
+  category: adaptive-learning
+  subcategory: evaluation
+  authors:
+  - Akanksha Srivastava
+  - Peeyush Dwivedi
+  - Shradha Dwivedi
+  abstract: The high rates of e-learning platforms development have added pressure on the necessity to implement smart personalisation
+    processes that do not operate on the existing levels of learner profiling and performance-oriented adjustment. The current
+    paper presents a Context-Aware AI Framework of Personalized Learning (CAF-PL), an AI-based framework that can be used
+    to provide adaptive and learnercentered learning opportunities with the use of multidimensional contextual data. The framework
+    incorporates five closely interconnected layers, including context acquisition, dynamic learner modeling, AI-based reasoning
+    and adaptation, personalization delivery, and ongoing feedback and evaluation. The contextual data on personal, behavioral,
+    affective, environmental and performance aspects outlined by CAF-PL are built into a dynamic learner profile, allowing
+    real-time changes in learning paths and content difficulty, and to the instructional strategies. Pedagogically coherent,
+    emotionally responsive, and context-sensitive personalization is guaranteed by the use of machine learning, knowledge
+    graph reasoning, reinforcement learning, and affective computing. The experimental assessment that was made on a dynamic
+    e-learning system proves that the CAF-PL is a much better platform than the traditional e-learning systems in terms of
+    learning performance, engagement, personalization accuracy and learner satisfaction. It is proven that, in the case of
+    contextaware and feedback-driven personalization, the learning effectiveness can be higher, the dropout rates can be lower,
+    and the learner engagement may be maintained. The suggested framework offers the proposal scaled and ethical solution
+    to the next generation intelligent e-learning systems.
+  venue: International Conference on Computational Robotics, Testing and Engineering Evaluation (ICCRTEE)
+- title: 'COGNILEARN: A Multimodal Adaptive AI Learning Assistant for Personalized and Interactive Education'
+  date: 2026-11
+  url: https://doi.org/10.26562/ijiris.2026.v1208.09
+  category: adaptive-learning
+  subcategory: evaluation
+  authors:
+  - Manjushree C V
+  abstract: Traditional digital Additional Platforms
+  venue: International Journal of Innovative Research in Information Security
+- title: Large Language Models for Automated Assessment and Feedback in Computer Science and Engineering Education
+  date: 2026-09
+  url: https://doaj.org/article/ff91ec502f3c45aabcbb35c5ff4bc61c
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Tomaščíková Nikola
+  - Marek Horváth
+  - Tomaščík Lukáš
+  abstract: Large language models (LLMs) are increasingly explored for automatic evaluation of student assignments, yet their
+    adoption in educational assessment raises methodological, ethical, and reliability concerns. While existing studies often
+    emphasize empirical performance, less attention has been given to a systematic conceptual analysis of the underlying challenges
+    and research limitations. This paper presents a structured conceptual study of LLM-based assignment evaluation. We analyze
+    key challenges related to grading consistency, feedback reliability, data governance, and model behavior, and provide
+    a comparative overview of representative LLMs relevant to educational assessment. In addition, we describe the structure
+    and constraints of a multi-year dataset derived from real coursework to illustrate practical issues surrounding reproducibility
+    and consent. The primary contribution of this work is a synthesized framework that clarifies current challenges and identifies
+    open research gaps in the use of LLMs for educational assessment. This work is purely conceptual and does not include
+    empirical evaluation. The analysis suggests that hybrid human–AI assessment workflows represent the most viable and responsible
+    approach for integrating LLMs into educational assessment.
+  venue: Acta Electrotechnica et Informatica
+- title: 'Effects of LLM-Generated Automated Feedback on Learning Outcomes in Higher Education: A Protocol for a Systematic
+    Review and Meta-Analysis with Comparator-Specific Estimates and Robustness Analyses'
+  date: 2026-07
+  url: https://doi.org/10.17605/osf.io/8s4qe
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Serkan Dinçer
+  abstract: 'This project is a systematic review and meta-analysis protocol examining the effect of large language model (LLM)-generated
+    automated feedback on learning outcomes among higher education students. Grounded in Hattie and Timperley''s (2007) feedback
+    model, Vygotskian scaffolding theory, and Black and Wiliam''s formative assessment framework, the review is restricted
+    to controlled experimental and quasi-experimental studies in which feedback constitutes the essential and separable difference
+    between intervention and comparison arms, published from November 2022 onward. The study addresses a gap in the current
+    literature: existing meta-analyses either predate the generative-AI era, pool education levels without isolating higher
+    education, or fail to disaggregate effects by the type of comparator against which LLM feedback is evaluated. This protocol
+    instead estimates effects separately against four comparator types (human expert feedback, non-LLM automated feedback,
+    minimal knowledge-of-results feedback, and no-feedback control) and evaluates whether disciplinary field moderates these
+    effects. A central methodological priority is linking outcome-level risk-of-bias assessment to the robustness of the primary
+    findings, in direct response to recent retractions and methodological critiques affecting prior syntheses in this area.
+    Expected outcomes include: comparator-specific pooled effect size estimates with associated uncertainty; an assessment
+    of whether effects generalize across computing/programming, STEM, health sciences, language/humanities, and social science
+    disciplines; sensitivity analyses testing the robustness of findings to risk of bias and to the inclusion of historical-comparator
+    study designs; and a GRADE-based certainty assessment for each comparator-specific outcome. The review will be reported
+    in accordance with PRISMA 2020 and is intended to inform both feedback theory and higher-education practice regarding
+    the responsible use of generative AI for student feedback.'
+  venue: Open Science Framework
+- title: EFL professors’ continuance intention to use ChatGPT in Iraqi Kurdistan higher education
+  date: 2026-12
+  url: https://doi.org/10.1007/s44163-026-02961-y
+  category: content-generation
+  subcategory: evaluation
+  authors:
+  - Faraidoon Namiq
+  abstract: 'This qualitative study explored how EFL university professors in the Kurdistan Region of Iraq understood and
+    negotiated their continued use of ChatGPT. Continuance intention was examined through participants’ accounts of sustained,
+    selective, reduced, or discontinued use rather than through a survey-based behavioural-intention measure. Using the Expectation–Confirmation
+    Model as an orienting framework, semi-structured interviews were conducted with 20 EFL professors, including 14 MA and
+    6 PhD holders in English-related fields. The data were analysed through reflexive thematic analysis. The findings revealed
+    a pattern of selective continuance. Participants retained ChatGPT mainly for low-stakes tasks such as lesson planning,
+    activity generation, and producing language examples, while restricting or discontinuing uses involving factual accuracy,
+    research content, and assessment. Continued use was supported by perceived usefulness, efficiency, and developing AI-literacy
+    practices such as effective prompting, verification, and post-editing. Professors’ recommendations to students were also
+    largely conditional: ChatGPT was viewed more favorably as a learning-support tool than as a means of producing graded
+    work or take-home assessments. Concerns about overreliance, academic integrity, and professional responsibility shaped
+    these boundaries. The study highlights the need for clearer institutional guidance, shared norms, and targeted professional
+    development to support responsible and context-sensitive integration of ChatGPT in Iraqi Kurdistan higher education.'
+  venue: Discover Artificial Intelligence
+- title: 'Harnessing ChatGPT in microbiology: A brief review on a transformative tool for faculty in teaching, research, and
+    innovation'
+  date: 2026-11
+  url: https://doi.org/10.4103/jehp.jehp_655_25
+  category: content-generation
+  subcategory: evaluation
+  authors:
+  - Manisha Mahesh Rajguru
+  abstract: 'BACKGROUND: ChatGPT, an advanced large language model (LLM), has rapidly emerged as a transformative tool in
+    higher education. Within microbiology, its potential to support teaching, research, and faculty workflows requires discipline-specific
+    evaluation. MATERIALS AND METHODS: A narrative review of peer-reviewed literature (2022–2024) was conducted across PubMed,
+    Scopus, and Google Scholar using search terms including “ChatGPT,” “microbiology education,” and “AI in higher education.”
+    Articles were screened for relevance to microbiology faculty teaching, research, communication, and professional development.
+    Additional emphasis was placed on comparative evaluations of GPT-3.5 vs GPT-4. RESULTS: ChatGPT supports microbiology
+    teaching by generating lesson plans, quizzes, and flipped classroom content. In research, it accelerates literature reviews,
+    hypothesis generation, and manuscript drafting. Applications also extend to bioinformatics workflows, antimicrobial resistance
+    modeling, and lab safety communication. Comparative insights suggest GPT-4 provides more reliable outputs than GPT-3.5
+    in microbiology Question and Answer. Limitations include risks of factual errors, overreliance, and ethical challenges.
+    CONCLUSION: ChatGPT holds promise for enhancing microbiology education and research, but requires structured adoption,
+    critical oversight, and alignment with health policy benchmarks on responsible artificial intelligence (AI) use. Future
+    research should include empirical studies (e.g., surveys or interviews with microbiology faculty) to validate real-world
+    effectiveness.'
+  venue: Journal of Education and Health Promotion
+- title: Teacher Readiness to Integrate Artificial Intelligence into Classroom Instruction in Bangladesh
+  date: 2026-12
+  url: https://doi.org/10.54536/ajds.v4i2.9025
+  category: teacher-support
+  subcategory: evaluation
+  authors:
+  - Atikun Nahar
+  abstract: While there are potential uses for AI to aid in instructional planning, learning activities and assessment, AI’s
+    role in education relies on teachers who are ready to use informed professional judgement. This research focuses on the
+    relationship between perceived AI literacy, perceived usefulness, perceived institutional support, and AI self-efficacy
+    in relation to teachers’ preparedness to teach AI in the classroom in the context of Bangladesh. Twenty indicators covering
+    five reflective constructs were included in a cross-sectional survey instrument. The analytical sample included 310 teachers
+    from various educational level, institutional setting and all the eight administrative divisions. Conventional partial
+    least squares structural equation modelling with Mode A measurement and 5,000 bootstrap resamples was used to assess direct
+    and indirect relationships. The measurement model showed good indicator reliability, internal consistency, convergent
+    validity and discriminant validity. The most direct relationship with readiness was with AI self-efficacy, followed by
+    perceived usefulness and perceived AI literacy. There was also a positive direct relationship with perceived institutional
+    support. There was a significant positive relationship of perceived literacy and institutional support to self-efficacy,
+    and these relationships were statistically mediated by self-efficacy. The model accounted for 36.12% of the variance in
+    readiness, and 20.03% of the variance in self-efficacy. All endogenous indicators showed positive predictive relevance
+    in repeated cross validation and RMSEP were smaller than the linear benchmark for 7/8 indicators. The findings advocate
+    for an integrated way of developing teachers, encompassing both practical knowledge of AI and its relevance to teaching,
+    supportive institutional structures and opportunities to practice and gain confidence in teaching with AI. It is recommended
+    that guided practice, critical evaluation of the content produced, curriculum-based activity and institutional support
+    of responsible classroom integration be emphasised.
+  venue: American Journal of Development Studies
+- title: 'Teaching in the Mirror: Hermeneutic Phenomenology of Teacher Identity and Emotional Agency in AI-Mediated EFL Classrooms'
+  date: 2026-12
+  url: https://doi.org/10.1016/j.amper.2026.100298
+  category: teacher-support
+  subcategory: method
+  authors:
+  - Mohamad Almashour
+  - Hesham Abdel Karim Aldamen
+  - Marwan Ali Jarrah
+  abstract: Artificial intelligence (AI) is reshaping the emotional and moral conditions of teaching, particularly in EFL
+    contexts where empathy and interpretive judgment remain central. This hermeneutic phenomenological study examines how
+    Jordanian university EFL instructors experience and interpret professional identity while teaching with AI-supported tools.
+    Drawing on van Manen’s hermeneutic phenomenology and Ricoeur’s account of narrative identity, the study interprets interviews,
+    reflective journals, and self-narratives from twenty-five instructors. The analysis identified recurrent but non-linear
+    patterns of pedagogical self-observation, affective-ethical judgment, negotiation of professional authority, resistance,
+    ambivalence, and partial reorientation. The term Reflective AI Selfhood is used retrospectively as a corpus-bound interpretive
+    synthesis of these patterns rather than as a prior analytic framework or new theory of teacher identity. The study offers
+    a culturally situated phenomenological account of teacher identity in AI-mediated language education and contributes to
+    broader international debates on ethics, affect, and technological mediation.
+  venue: Ampersand
+- title: AI TECHNOLOGIES FOR STUDENT LEARNING SUPPORT IN PEDAGOGICAL DISCIPLINES
+  date: 2026-11
+  url: https://doi.org/10.17721/2415-3699.2026.23.05
+  category: teacher-support
+  subcategory: method
+  authors:
+  - Оксана Жихорська
+  abstract: 'Background. Modern higher education operates in the context of rapid digitalization, the experience of emergency
+    remote teaching gained during the COVID-19 pandemic, and the specific conditions of education during wartime. These factors
+    have significantly altered students'' expectations regarding educational support, which is now expected to be timely,
+    flexible, and accessible beyond classroom settings. Pedagogical disciplines pose a particular challenge for organizing
+    such support, as they are rich in abstract theoretical content and require students to engage in reflection and conceptual
+    understanding. Despite growing research interest in the use of artificial intelligence in higher education, its application
+    in teaching pedagogical disciplines remains under-researched. The aim of the article is to systematize and provide a didactic
+    rationale for the use of AI technologies in supporting student learning in pedagogical disciplines. Results. The article
+    identifies four forms of AI-supported student support: an AI bot as a 24/7 learning assistant (Gem-bot powered by Google
+    Gemini), audio summaries of lectures (NotebookLM), video overviews of course topics, and multimedia visual materials (NotebookLM,
+    Canvas Gemini). The pedagogical experience of implementation in the “Pedagogy” course for undergraduate students is described:
+    the majority of interactions with the bot were related to navigation and organization; students who had previously consulted
+    the bot asked more specific and analytical questions in class. The audio format emerged as the most popular among the
+    multimedia support formats. The key principles of pedagogically responsible AI use are outlined: academic integrity, transparency
+    regarding the nature of AI generated content, students’ critical thinking, and the preservation of the teacher’s pedagogical
+    responsibility. Conclusions. The described forms of AI support constitute a complementary system that helps bridge gaps
+    in pedagogical support between classes, provides a multimodal presentation of theoretical content, and supports student
+    autonomy. The article is descriptive and reflective in nature and is based on initial implementation experience. Future
+    research should focus on systematically surveying students regarding the usefulness of AI tools and examining their impact
+    on learning outcomes.'
+  venue: Visnyk Taras Shevchenko National University of Kyiv Pedagogy
+- title: 'AI - Driven Adaptive Learning Ecosystems for Personalized Higher Education: Integration Learning Analytics, Cognitive
+    Modeling and Predictive Student Performance Framework'
+  date: 2026-07
+  url: https://doi.org/10.70917/ijcisim-2026-3442
+  category: learning-analytics
+  subcategory: method
+  authors:
+  - N. Abiramasundari
+  - Varanasi Rahul
+  - M. Bala Koteswari
+  abstract: 'Higher education systems globally are transitioning from a standardized, uniform approach to instruction towards
+    customized, data-driven learning experiences facilitated by artificial intelligence (AI). This paper introduces a comprehensive
+    conceptual framework known as the AI-driven Adaptive Learning Ecosystem (AI-ALE), which integrates three foundational
+    components: learning analytics (LA), cognitive modeling (including knowledge tracing), and predictive modeling of student
+    performance, all within a cohesive architecture designed for personalized higher education. Drawing on recent systematic
+    reviews and empirical research conducted between 2020 and 2026, the paper consolidates global trends in the design of
+    adaptive learning systems, the progression of cognitive and knowledge-tracing models from Bayesian methodologies to deep
+    learning and attention-based frameworks, as well as techniques in predictive analytics aimed at identifying students at
+    risk. The framework is then analyzed thoroughly within the context of Indian higher education, taking into account the
+    National Education Policy (NEP) 2020, the India AI Mission, state-level policies on AI education, and the ongoing digital
+    divide between elite institutions and those with limited resources. The findings reveal that while India demonstrates
+    robust policy intentions and developing infrastructure for AI-enabled personalization, challenges such as unequal connectivity,
+    disparities in device access, language barriers, and varied capacities for institutional data governance threaten to create
+    an uneven higher education landscape. The paper concludes with recommendations regarding governance, ethics, and future
+    research advocating for federated and privacy-conscious analytics, multilingual cognitive models, and human oversight,
+    to assist Indian educational institutions in responsibly implementing adaptive learning ecosystems on a large scale.'
+  venue: International Journal of Computer Information Systems and Industrial Management Applications
+- title: Developing an AI Ethics Framework for Teacher Educators in Kano State
+  date: 2026-11
+  url: https://doi.org/10.56314/ijoleh.v5i2.609
+  category: ethics
+  subcategory: evaluation
+  authors:
+  - Aminu ADO
+  - Nafisat Afolake Adedokun-Shittu
+  abstract: This study developed a proposed artificial intelligence (AI) ethics framework for lecturers in Colleges of Education
+    in Kano State, Nigeria. A development-oriented design combined a needs assessment, review of UNESCO and OECD AI principles,
+    framework construction, and expert appraisal. The study population comprised 1,855 lecturers across five colleges, and
+    322 were selected using purposive institutional selection followed by proportionate stratified sampling. Questionnaire
+    data were summarized descriptively, and interview responses were reviewed thematically. Reported questionnaire reliability
+    coefficients ranged from .84 to .96, while the expert checklist had a reported coefficient of .801. Lecturers identified
+    academic integrity, detection of AI misuse, privacy, assessment fairness, unreliable outputs, and inadequate institutional
+    guidance as concerns. The reported mean for institutional policy and support adequacy was 2.25 on a four-point scale,
+    below the predetermined 2.50 benchmark. These findings informed an eight-domain proposed framework integrating academic
+    integrity, data governance, fairness and inclusion, transparency, human oversight, accountability, professional competence,
+    and institutional implementation. The available manuscript describes expert review but does not provide the number of
+    framework evaluators, item-level validation ratings, or a documented pilot implementation; therefore, neither validation
+    magnitude nor practical effectiveness can be established from the reported evidence. The proposed framework offers an
+    initial basis for institution-specific guidance and professional development. Further research should document framework
+    appraisal and evaluate implementation in real instructional settings.
+  venue: IJOLEH International Journal of Education and Humanities
+- title: 'Ethical AI in Education: Balancing Automation with Human-Centered Learning'
+  date: 2026-08
+  url: https://doi.org/10.70917/ijcisim-2026-5367
+  category: ethics
+  subcategory: evaluation
+  authors:
+  - Praveen Kumar S.
+  - Ganesh Sai Kopparthi
+  - C Dhanalakshmi
+  abstract: Artificial Intelligence (AI) is transforming the education landscape by impacting the way teaching and learning,
+    assessment, and academic administration are done. AI-powered tools can aid personalised learning, automate repetitive
+    school work, offer instant feedback, and detect learning obstacles, helping teachers to make informed decisions based
+    on AI. Greater reliance on the automated systems, however, does pose important ethical issues related to student privacy,
+    algorithmic bias, transparency, accountability, digital inequality, and the potential for less valuable human interactions
+    in the learning environment. The current research examines the ethical issues related to the use of AI in the education
+    domain and the need to complement AI with human education. This research aims to examine teachers and students' attitudes
+    towards the use of AI in teaching and learning, assessment, assisting students and decision making. The human oversight,
+    fairness, responsible use of data, explainability and the autonomy and relations between teacher and student are emphasized.
+    The paper calls into question the notion that AI should replace the teacher's professional judgment, empathy, creativity
+    and context, and advocates the use of AI as an adjunctive tool for education. Clear ethical guidelines should be provided
+    by educational institutions, educators and students should be made aware of AI literacy, data governance policies should
+    be established and regularly reviewed, and the social and pedagogical effects of AI-powered tools should be assessed.
+    Creating and communicating clear rules and ethics, developing AI literacy of the teachers and students, defining data
+    governance policies and regularly evaluating the social and pedagogical effects of the tools that aim at using AI are
+    all essential steps in adopting a human-centric perspective. Finally, the study suggests that adopting human values, inclusiveness,
+    transparency, and education as principles in leading technological innovations can improve the effectiveness of education
+    by responsibly using AI. While not to be confused with maximum automation to ensure sustainable use, sustainable use of
+    automation is possible by balancing the machine with the human aspects of teaching and learning.
+  venue: International Journal of Computer Information Systems and Industrial Management Applications
+- title: 'GradeAI: Automated Handwritten Assessment Grading Software System'
+  date: 2025-12
+  url: https://doi.org/10.1109/tale66047.2025.11346768
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Wei Bing Chong
+  - Sye Loong Keoh
+  - Yiyu Cai
+  abstract: 'In the educational landscape, grading handwritten assessments is time-consuming, diverting educators from other
+    responsibilities. GradeAI as an Artificial intelligence (AI) enabled web software application is proposed in this research
+    that leverages the image and natural language processing (NLP) capabilities of ChatGPT-4V Turbo and Google Gemini 1.5
+    Pro to automate this process. It assesses 12 combinations of prompt engineering techniques among shot prompting, role
+    prompting, and context addition, to determine their impact on the grading accuracy. In this research, 30 short-answer
+    papers are manually collected, and 34 handwritten essays are obtained from The Hewlett Foundation: Automated Essay Scoring
+    dataset. Findings reveal that while ChatGPT-4V Turbo demonstrates high accuracy in short-answer tasks, it underperforms
+    in rubric-based long-answer tasks compared to Google Gemini 1.5 Pro. Additionally, the accuracy of Google Gemini 1.5 Pro
+    is improved with context and role prompting. Operational metrics show ChatGPT-4V Turbo as more costly and time-intensive.
+    User feedback is generally positive though satisfaction with accuracy varied.'
+  venue: IEEE International Conference on Teaching, Assessment, and Learning for Engineering
+- title: 'LLM-Assisted Essay Grading in Computer Ethics: An Empirical Evaluation of Human–AI Grading Agreement'
+  date: 2026-10
+  url: https://doi.org/10.1109/samyrad69721.2026.11802020
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - Katerina Zdravkova
+  - Antonio Burevski
+  - Bojan Ilijoski
+  abstract: 'Large language models (LLMs) are increasingly being adopted for educational assessment, but their agreement with
+    human evaluators remains insufficiently explored. This paper examines human-LLM grading agreement using essays produced
+    through three writing approaches: independent writing, hybrid human-AI writing, and primarily LLM-assisted writing. Essays
+    from two independent course projects were graded by two professors using common assessment criteria, with each professor
+    evaluating one project. Five LLMs subsequently evaluated the essays following the same calibration and assessment procedure.
+    The results revealed considerable variation in grading agreement across models and essay collections, further influenced
+    by the availability of feedback in the first project and differences between the two professors'' evaluations. Although
+    several LLMs demonstrated moderate to strong correlations with human scores, absolute grading deviations remained substantial,
+    and no model consistently achieved the closest agreement across both projects. Agreement also varied by writing approach,
+    with different patterns emerging across the two projects. These findings demonstrate the context-dependent nature of human-LLM
+    grading agreement and support the use of human-supervised rather than fully automated LLM-based assessment.'
+  venue: ''
+- title: AI-Driven Vocational Education for the Future
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24714096
+  category: survey
+  subcategory: method
+  authors:
+  - Gábor Kismihók
+  - Stefan T. Mol
+  abstract: The "AI4VET4AI" presentation at the TCA 2026 Conference of the Dutch Erasmus Plus National Agency outlines a 4-year
+    European Union co-funded project (June 2023 – June 2027) with a €3.95 million grant spanning 11 countries and 18 NUTS2
+    regions, focused on mapping and integrating artificial intelligence skills into vocational education and training (VET)
+    curricula. Presented by researchers Gábor Kismihók and Stefan Mol, the project synthesizes insights from systematic literature
+    reviews, job advertisement data, surveys across NUTS2 statistical regions, and 112 expert Delphi interviews to compile
+    a core catalog of AI skills and competencies. Key findings emphasize the importance of job-specific knowledge over generic
+    ability, categorize competencies into DigComp clusters (such as ethics, data literacy, and prompt engineering), and identify
+    key challenges in maintaining dynamic skill taxonomies like ESCO to support future curriculum development.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'AI-mediated vocabulary learning in tertiary education: a scoping review of technologies, pedagogical approaches,
+    and research gaps'
+  date: 2026-12
+  url: https://doi.org/10.3389/feduc.2026.1913011
+  category: survey
+  subcategory: evaluation
+  authors:
+  - Harish Derangula
+  - J. Mary Jennifer
+  abstract: The growing involvement of AI technology has significantly transformed pedagogical practices in language education,
+    specifically in vocabulary learning. Although significant research has examined AI-enabled vocabulary learning, the available
+    evidence remains fragmented across AI tools, pedagogical approaches, research designs, and learning-related outcomes,
+    limiting a comprehensive understanding of the field. To address this gap, the present review adopts a scoping review methodology
+    to systematically map the nature and characteristics of existing literature on the use of AI tools for vocabulary development,
+    pedagogical practices, and learner perceptions in tertiary educational contexts. Arksey and O'Malley's five-stage framework
+    was incorporated in accordance with PRISMA-ScR guidelines in the review. Thirty-six studies met the inclusion criteria
+    after screening 62,499 abstracts from Scopus, Web of Science, IEEE Xplore, and ERIC databases. The included studies employed
+    experimental, quasi- experimental, empirical studies, and survey-based approaches. The reviewed studies predominantly
+    reported that AI tools were employed as instructional and learning facilitators, supporting personalized learning, adaptive
+    feedback, and increased learner engagement. The included studies were largely grounded in constructivist, cognitive, and
+    self-regulated learning frameworks. The review also identified limited evidence concerning long-term retention, diverse
+    learner populations, and robust experimental controls are limited in the existing studies. Finally, this scoping review
+    identifies important methodological and pedagogical considerations, and offers directions for future AI-enabled vocabulary
+    research and practice in tertiary education.
+  venue: Frontiers in Education
+- title: Regulatory-Driven Institutional AI Integration Framework for Higher Education
+  date: 2026-12
+  url: https://doi.org/10.3390/educsci16122046
+  category: survey
+  subcategory: evaluation
+  authors:
+  - Aija Cunska
+  - Oskars Java
+  - Anžela Jurāne-Brēmane
+  abstract: Governance of generative artificial intelligence (GenAI) in higher education requires universities to translate
+    European legal obligations and international recommendations into institutional procedures and support. This study examines
+    that translation using empirical evidence drawn primarily from Latvian higher education institutions, complemented by
+    focus groups involving selected institutions in Finland, Germany, and The Netherlands. A structured analysis of international,
+    EU, national, and institutional documents was combined with focus group interviews (19 participants), a survey of 116
+    individual respondents working in Latvian higher education, and a stakeholder workshop (46 participants). The findings
+    identify gaps between formal guidance and everyday use, particularly in tool provision, academic integrity, data protection,
+    and staff support. On this basis, the Regulatory-Driven Institutional AI Integration Framework (hereinafter the Framework)
+    is proposed as a sequence of institutional review, risk-sensitive tool governance, teaching and mentoring, monitoring
+    and evaluation. The Framework is intended to illustrate how institutions in a small EU member state can translate broader
+    European requirements into operational responsibilities and services; its wider transferability and long-term effectiveness
+    remain to be tested.
+  venue: Education Sciences
