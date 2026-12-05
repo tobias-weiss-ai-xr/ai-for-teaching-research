@@ -42340,3 +42340,39 @@ papers:
     European requirements into operational responsibilities and services; its wider transferability and long-term effectiveness
     remain to be tested.
   venue: Education Sciences
+- title: ENHANCING LEARNING PERSONALIZATION THROUGH AI-BASED SKILL ASSESSMENT IN ADAPTIVE E-LEARNING SYSTEM
+  date: 2026-04
+  url: https://doi.org/10.56726/irjmets94452
+  category: adaptive-learning
+  subcategory: evaluation
+  authors: []
+  abstract: This study presented the design and evaluation of an AI-Based Skill Assessment System integrated within an Adaptive
+    E-Learning Platform that enhanced learning personalization through intelligent performance analysis and automated skill
+    profiling. The system employed machine learning algorithms to evaluate student activities, identify competency gaps, and
+    dynamically recommend personalized learning pathways. Developed using PHP, Python, MySQL, and Bootstrap, the platform
+    analyzed learner data to adjust content sequencing and assessment difficulty levels. Evaluation with 45 participants-comprising
+    students and faculty-resulted in an average System Usability Scale (SUS) score of 88.2 (Excellent) and an AI model accuracy
+    of 93.4%. These findings indicated that the proposed system effectively improved adaptive learning experiences by aligning
+    instructional materials with learners' evolving skill profiles.
+  venue: International Research Journal of Modernization in Engineering Technology and Science
+- title: 'From student experience to institutional AI policy: Evidence for human-centered AI governance in Philippine higher
+    education'
+  date: 2026-12
+  url: https://doi.org/10.32674/24bt9x28
+  category: survey
+  subcategory: method
+  authors:
+  - Mathew Jun Pego Mariani
+  - Jemalyn Grace Tumbali Mendoza
+  - Aleli Massed Langgaman
+  abstract: Artificial intelligence (AI) policy in higher education often develops faster than institution-level evidence
+    about how students experience AI-supported learning, readiness, and risk. This cross-sectional study surveyed 1,164 students
+    at a public state university in Northern Philippines using a 64-item instrument. Personalized learning and motivation
+    was strongly associated with teaching-learning integration (r = .683) and institutional readiness (r = .669). In hierarchical
+    regression, teaching-learning integration (β = .399) and institutional readiness (β = .359) were the strongest unique
+    correlates, whereas ethics/privacy/inclusion did not add a statistically clear unique contribution after overlap was controlled.
+    Perceived learning benefits also coexisted with anxiety and overreliance. The findings inform a six-stage, human-centered
+    institutional AI policy cycle emphasizing bounded use cases, policy accountability, minimum readiness, pedagogical implementation,
+    paired benefit-risk monitoring, and iterative review. The framework is a design proposition rather than a validated causal
+    model.
+  venue: Journal of Interdisciplinary Studies in Education
