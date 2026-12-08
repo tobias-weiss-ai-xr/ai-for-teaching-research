@@ -46,8 +46,10 @@
 
 ##### 2026
 
+- [2026] **Brain-Wave Driven Offline Audio-Book Reader, Interactive AI Tutor, and Intelligent Sleep-Cycle Alarm System (B-SEAS): A Non-Invasive Wearable Companion for Universal Education and Cognitive Focus Monitoring** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24714123)]
 - [2026] **GENERATIVE AI–POWERED INTELLIGENT TUTORING SYSTEMS IN SCHOOL EDUCATION: OPPORTUNITIES FROM A SYSTEMATIC REVIEW** *Veredas do Direito Direito Ambiental e Desenvolvimento Sustentável* [[paper](https://doi.org/10.18623/rvd.v23.8895)]
 - [2026] **EFL Students’ Experiences with AI-Powered Language Learning Tools: Implications for Learner-Centered Intelligent Tutoring Systems** *European Journal of Educational Research* [[paper](https://doi.org/10.12973/eu-jer.16.1.137)]
+- [2026] **Intelligent tutoring systems and adaptive platforms in education: experience of AI integration at Lutsk National Technical University** [[paper](https://doi.org/10.1117/12.3132299)]
 - [2026] **Multi-sourced AI Tutor for Non-Native English Speaker Students** [[paper](https://arxiv.org/abs/2610.22163)]
 - [2026] **Can AI Guide Testing Without Generating Tests? A Comparative Study of AI-Assisted Unit Testing** [[paper](https://arxiv.org/abs/2610.36185)]
 - [2026] **Offline Apprenticeship Learning for Human-Centric Environments** [[paper](https://arxiv.org/abs/2610.28716)]
@@ -67,7 +69,10 @@
 - [2026] **AI in Smart Education and Intelligent Tutoring Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21620770)]
 - [2026] **Leveraging Intelligent Tutoring Systems and AI Analytics for Personalized Classroom Management and Student Engagement** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-28594-2_21)]
 - [2026] **Review on Explainable AI–Driven Intelligent Tutoring System for Hyper-Personalized Lifelong Learning** *International Journal of Computer Applications* [[paper](https://doi.org/10.5120/ijcad9695f624bf9)]
+- [2026] **The Paternalistic Filter: Epistemic Injustice and Differential Refusal in LLM-Mediated History Education for Marginalized Romanian Students** [[paper](https://arxiv.org/abs/2607.11292)]
 - [2026] **Explainable AI for Hyper-Personalized Learning: Personalized Intelligent Tutoring Systems** *Atlantis Highlights in Intelligent Systems/Atlantis highlights in intelligent systems* [[paper](https://doi.org/10.2991/978-94-6239-713-2_53)]
+- [2026] **Why does AI unlock new possibilities in STEM education? A Bibliometric Analysis of Trends and Future Agenda** [[paper](https://arxiv.org/abs/2607.05412)]
+- [2026] **An Integrated Machine Learning and Hierarchical Variance Decomposition Pipeline for Student Performance Prediction and Metacognitive Calibration on Multi-Signal Telemetry** [[paper](https://arxiv.org/abs/2606.28881)]
 - [2026] **Intelligent Tutoring Systems from Symbolic AI to LLMs: A Critical Review** *International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)* [[paper](https://doi.org/10.1109/iraset68627.2026.11538663)]
 - [2026] **AI-Tutor: An Intelligent System That Adapts Teaching to Neurodiverse Learners** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20110241)]
 - [2026] **AI as a Teacher Assistant: Intelligent Tutoring Systems and Adaptive Feedback Mechanisms in Engineering Education** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-18891-5_11)]
@@ -119,6 +124,7 @@
 - [2025] **The Role of AI in Supporting Inclusive Education: Addressing Divers Learning Needs Through Intelligent Tutoring System** *Review of Applied Management and Social Sciences* [[paper](https://doi.org/10.47067/ramss.v8i2.519)]
 - [2025] **AI-Based Tutoring Systems in Education: A Systematic Literature Review on Personalized Learning, Intelligent Agents, and Learning Analytics** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-0847-0.ch007)]
 - [2025] **Using Intelligent Tutoring Systems to Enhance Student Engagement** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-1827-1.ch008)]
+- [2025] **BRIDGING THE SKILLS GAP IN ONLINE STEM EDUCATION WITH INTELLIGENT TUTORING SYSTEMS IN THE AGE OF AI** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2025.2668)]
 - [2025] **Reform of “Ship Awareness Internship” Course Based on AI Intelligent Tutoring System in the Context of Engineering Certification** *EAI/Springer Innovations in Communication and Computing* [[paper](https://doi.org/10.1007/978-3-031-85225-1_18)]
 - [2025] **AI in Education: Personalized Learning and Intelligent Tutoring Systems** *European Journal of Computer Science and Information Technology* [[paper](https://doi.org/10.37745/ejcsit.2013/vol13n321527)]
 - [2025] **AI and Intelligent Tutoring Systems: A New Paradigm for Student-Centered Learning** *AI EDIFY Journal* [[paper](https://researchcorridor.org/article/view/258)]
@@ -172,9 +178,11 @@
 
 ##### 2026
 
+- [2026] **Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier** [[paper](https://arxiv.org/abs/2612.02860)]
 - [2026] **Ethical Governance of AI-Driven Intelligent Tutoring Systems in Inclusive Education** *Crossroads of Social Inquiry* [[paper](https://doi.org/10.64851/csi.v2i4.143)]
 - [2026] **SmartTutor-GPT: An AI-Driven Intelligent Tutoring System Using ChatGPT for Enhancing Personalized Learning in Online Education Platforms** *International Journal of Artificial Intelligence and Education Technology* [[paper](https://doi.org/10.54216/ijaiet.060102)]
 - [2026] **Nka’ayemba IA: An AI-Based Intelligent Tutoring System with Syllable-Tone Fusion ASR for Personalized Learning of Cameroonian Tonal Languages** *E3S Web of Conferences* [[paper](https://doi.org/10.1051/e3sconf/202675202003)]
+- [2026] **AI-Driven Formative Feedback in Mathematics Education: A Bibliometric Analysis of Intelligent Tutoring Systems and Emerging Generative AI** *Innovative Teaching and Learning Journal* [[paper](https://doi.org/10.11113/itlj.v10.346)]
 - [2026] **Generative AI in Intelligent Tutoring Systems: A Systematic Literature Review of Pedagogical Feedback, Conversational Interaction, and Learning Safety** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23723649)]
 - [2026] **Arandu: A Multiagent Intelligent Tutoring System Architecture with Generative AI for Gamified Teaching of Heuristic Evaluation in HCI** [[paper](https://doi.org/10.5753/eniac.2026.30638)]
 - [2026] **StudentBench: AI and human tutoring yield equivalent GRE learning gains** [[paper](https://arxiv.org/abs/2609.28470)]
@@ -183,10 +191,18 @@
 - [2026] **Impact of AI-Based Intelligent Tutoring Systems on Student Engagement: An Empirical Data Study** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23082560)]
 - [2026] **Ethical Evaluation of AI-Powered Intelligent Tutoring Systems in Mathematics Education Using Hybrid ANN–ANFIS Frameworks** *Studies in big data* [[paper](https://doi.org/10.1007/978-3-032-31204-4_5)]
 - [2026] **Development of a System Model Equipped with Intelligent Tutor for Audio/Video based Intelligent Learning: Integration of RAG -Based AI into Augmented Reality** *International Conference on Computational Intelligence: Methods, Models, and Real-World Applications (ICCIMMR)* [[paper](https://doi.org/10.1109/iccimmr71310.2026.11731667)]
+- [2026] **Towards Sustainable Learning in Online Education: A Reinforcement Learning Approach** [[paper](https://arxiv.org/abs/2608.11245)]
+- [2026] **Methodologies for Improving the Quality of AI Tutoring in K-12 Education** [[paper](https://arxiv.org/abs/2608.11259)]
+- [2026] **TutorTrace: A Dataset and Taxonomy for Classifying Learner Behavioral States during AI-Assisted Programming Education** [[paper](https://arxiv.org/abs/2608.26184)]
+- [2026] **EduClaw-Bench: A Long-Horizon Benchmark for Pedagogical LLM Agents with Simulated Learners** [[paper](https://arxiv.org/abs/2608.03206)]
+- [2026] **Evaluating and Improving Pedagogical Fit in LLM-Based AI Tutors with the Pedagogical Suitability Index** [[paper](https://arxiv.org/abs/2608.05411)]
 - [2026] **Construction and effectiveness evaluation of an AI-based intelligent tutoring system for product design instruction** *Discover Artificial Intelligence* [[paper](https://doi.org/10.1007/s44163-026-01799-8)]
 - [2026] **From Intelligent Tutoring Systems to Generative AI: Changing Educational Priorities in Research Involving Asian-Affiliated Scholars** *Journal of Educational Research and Practice.* [[paper](https://doi.org/10.70376/jerp.v4i2.458)]
 - [2026] **Applications of Artificial Intelligence in Emotionally Intelligent Tutoring Systems** *IEEE International Conference on Human-Machine Systems (ICHMS)* [[paper](https://doi.org/10.1109/ichms69701.2026.11602382)]
 - [2026] **The Design and Implementation of an Intelligent Tutoring System for Electronic Organ Performance** *International Conference on Educational Technology and Artificial Intelligence (ICETAI)* [[paper](https://doi.org/10.1145/3856604.3856637)]
+- [2026] **CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming** [[paper](https://arxiv.org/abs/2607.05571)]
+- [2026] **Interaction Readiness: A Framework for Building and Evaluating AI Agents in Human Roles** [[paper](https://arxiv.org/abs/2608.12358)]
+- [2026] **Learning Engagement Assistant (LEA): Cross-Course Scalability and Classroom Evaluation of an Agentic AI Tutoring System** [[paper](https://arxiv.org/abs/2607.13370)]
 - [2026] **Intelligent Tutoring System using Generative AI for Personalized Learning** *International Conference on Inventive Computing and Informatics (ICICI)* [[paper](https://doi.org/10.1109/icici68773.2026.11580657)]
 - [2026] **Neurotutor: an Emotion-Adaptive Ai-Based Intelligent Tutoring System** *IEEE Global Symposium on Emerging and Communication Technologies (GSEACT)* [[paper](https://doi.org/10.1109/gseact68539.2026.11620316)]
 - [2026] **Personalized AI Tutor An Intelligent Adaptive Learning System for Early Education** *International Journal of Latest Technology in Engineering Management & Applied Science* [[paper](https://doi.org/10.51583/ijltemas.2026.150500078)]
@@ -194,6 +210,9 @@
 - [2026] **From Intelligent Tutoring to Generative AI: Rethinking Teaching and Learning in the Age of AI** *Journal of Non-Formal and Digital Education* [[paper](https://doi.org/10.63734/jnfde.02.01.006)]
 - [2026] **AI in Smart Tutor System** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets98793)]
 - [2026] **solex2006/ASTRA-social-multi-agent-tutor: ASTRA: Socially Intelligent Multi-Agent AI Tutor for Introductory Programming** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20812122)]
+- [2026] **Rethinking Scaffolding in LLM Tutors: The Interactional Mismatch Between Benchmarks and Real-World Deployments** [[paper](https://arxiv.org/abs/2606.15766)]
+- [2026] **FairTutor: Equity-Aware Pedagogical LLM Routing for Budget-Constrained AI Tutoring** [[paper](https://arxiv.org/abs/2606.20713)]
+- [2026] **Bidirectional Tutoring for Developmental Motor Learning in Robots: Co-Developed Interaction Dynamics Support Stable Learning** [[paper](https://arxiv.org/abs/2606.19728)]
 - [2026] **Jignyasa: An AI-powered Intelligent Tutoring System** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20156065)]
 - [2026] **AI as a Teaching Assistant: Intelligent Tutoring Systems in Statistics Education** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-6259-5.ch003)]
 - [2026] **Assessment and Feedback Through Generative AI Intelligent Tutoring Systems** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-6063-8.ch005)]
@@ -210,6 +229,7 @@
 - [2026] **Toward Intelligent Feedback Systems in Programming Education: AI Tutors, Large Language Models, and Future Directions** *ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)* [[paper](https://doi.org/10.1145/3774748.3787643)]
 - [2026] **Enhancing Grade 11 Stem Students' Conceptual Understanding and Mastery of Scientific Terminology Through AI-Powered Intelligent Tutoring Systems in General Biology** *International Conference on e-Education, e-Business, e-Management and e-Learning* [[paper](https://doi.org/10.1109/ic4e69618.2026.11631571)]
 - [2026] **AI-Powered Intelligent Programming Tutor: Adaptive Learning and Auto-Evaluation** *International Conference on Connected Intelligence for Industrial Applications (CI2A)* [[paper](https://doi.org/10.1109/ci2a69097.2026.11577045)]
+- [2026] **A Visualization-Based AI Tutoring System for Conceptual Understanding** *International Scientific Journal of Engineering and Management* [[paper](https://doi.org/10.55041/isjem06534)]
 - [2026] **Explainable AI for English Reading Comprehension Support in Intelligent Tutoring Systems** *IEEE International Conference on AI Engineering and Innovations (AIEI)* [[paper](https://doi.org/10.1109/aiei69164.2026.11497225)]
 - [2026] **An Online Learning Platform with Intelligent Tutoring using AI Components** *International Scientific Journal of Engineering and Management* [[paper](https://doi.org/10.55041/isjem.acme017)]
 - [2026] **L-RISK: A reproducible annotation and evaluation method for learning-risk in generative AI for intelligent tutoring systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18723107)]
@@ -241,6 +261,7 @@
 - [2025] **AI-Driven Educational Data Analytics and Intelligent Tutoring in Learning Factory Environments** *International Transactions on Education Technology (ITEE)* [[paper](https://doi.org/10.33050/itee.v4i1.950)]
 - [2025] **AI Intelligent Tutoring System Tailored to the Students’ Personality and Neurodiversity** *European Conference on e-Learning* [[paper](https://doi.org/10.34190/ecel.24.1.3792)]
 - [2025] **Enhancing Student Engagement and Learning Outcomes through AI-Powered Intelligent Tutoring Systems** *Dialogue Social Science Review (DSSR)* [[paper](https://dialoguesreview.com/index.php/2/article/view/1079)]
+- [2025] **Exploration of Intelligent Educational Reform in University Foundational Courses Based on AI Tutors** *China Automation Congress (CAC)* [[paper](https://doi.org/10.1109/cac67268.2025.11487473)]
 - [2025] **Multimodal dialogue generation and pronunciation feedback system based on AI for intelligent English tutoring** *International Conference on Image, Video Processing and Artificial Intelligence (IVPAI)* [[paper](https://doi.org/10.1117/12.3076194)]
 - [2025] **LPITutor: an LLM based personalized intelligent tutoring system using RAG and prompt engineering** *PeerJ Computer Science* [[paper](https://doi.org/10.7717/peerj-cs.2991)]
 - [2025] **A Comprehensive Review of AI-based Intelligent Tutoring Systems: Applications and Challenges** *arXiv* [[paper](https://arxiv.org/abs/2507.18882)]
@@ -308,6 +329,7 @@
 - [2026] **Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection** [[paper](https://arxiv.org/abs/2610.00685)]
 - [2026] **On Growth and Form, and Function: Reusable Regulatory Handles Control Phenotypic Variation** [[paper](https://arxiv.org/abs/2609.29755)]
 - [2026] **AI-Powered Personalized Learning Systems: Using Adaptive Technologies to Transform Education** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781042005376-124)]
+- [2026] **Development of a Standalone Adaptive Mobile Learning Management System with AI-Based Personalized Learning Recommendations** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23070300)]
 - [2026] **Compression-Aware Abstention: Teaching LLMs to Refuse When KV-Compression Masks Remove Answer Evidence** *EMNLP 2026. Code* [[paper](https://arxiv.org/abs/2608.29934)]
 - [2026] **One Adapter, Many Tasks: Task-Conditioned Feature Transformations for Continual Learning** [[paper](https://arxiv.org/abs/2608.31096)]
 - [2026] **EDUSYNAPSE: A Multi-Agent AI Framework for Adaptive Personalized Learning** *International Conference on Advancements in Smart, Secure and Intelligent Computing (ASSIC)* [[paper](https://doi.org/10.1109/assic70037.2026.11717421)]
@@ -317,6 +339,7 @@
 - [2026] **AI-Driven Personalization and Adaptive Learning Environments** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-1674-9.ch001)]
 - [2026] **PERSONALIZED AND ADAPTIVE LEARNING: RESEARCHING THE EFFICACY OF AI TOOLS TO CUSTOMIZE CONTENT, FEEDBACK, AND LEARNING** *Mental Enlightenment Scientific-Methodological Journal* [[paper](https://mentaljournal-jspu.uz/index.php/mesmj/article/view/1409)]
 - [2026] **ADAPTIVE AI LEARNING SYSTEMS FOR PERSONALIZED ENGLISH EDUCATION IN SECONDARY SCHOOL: A REVIEW** *International Education and Research Journal* [[paper](https://doi.org/10.5281/zenodo.20964474)]
+- [2026] **Homogenization of $\ell_2$-Adversarial Training in High-Dimensions: Exact Dynamics under Stochastic Gradient Descent** [[paper](https://arxiv.org/abs/2607.00207)]
 - [2026] **From Personalization to Responsibility: AI-Driven Adaptive Learning Environments** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-1840-8.ch010)]
 - [2026] **"The Evolving Role of AI in Personalized Learning: A Review of Adaptive Educational System "** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20157460)]
 - [2026] **Personalized Assistive Learning for Dyslexia Using Adaptive AI and Emotion Recognition** *JOIV International Journal on Informatics Visualization* [[paper](https://doi.org/10.62527/joiv.10.3.4859)]
@@ -335,6 +358,7 @@
 - [2026] **Revolutionizing Higher Education: Integrating AI Personalized Learning and Adaptive Curriculum Design** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-2752-5.ch006)]
 - [2026] **AI INTEGRATED E LEARNING PLATFORM FOR PERSONALIZED LEARNING, ADAPTIVE ASSESSMENT, REAL-TIME ANALYTICS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18801736)]
 - [2026] **AI-based Adaptive Learning Platforms for Vocational Education: A Personalized Approach to Skill Development** *International Journal of Scientific Research in Modern Science and Technology* [[paper](https://doi.org/10.59828/ijsrmst.v5i2.417)]
+- [2026] **Exploring the Impact of Teachers in AI-Powered Personalized Adaptive Learning in Educational Environments: A Systematic Review** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-4982-4.ch009)]
 - [2026] **AI for Personalized and Adaptive Learning in Higher Education in India** *BENTHAM SCIENCE PUBLISHERS eBooks* [[paper](https://doi.org/10.2174/9798898813697126010016)]
 - [2026] **An AI-Powered Dual-Model Framework for Personalized and Adaptive Learning Support** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-10824-1_14)]
 - [2026] **Enhancing Student Engagement With AI: Personalized Learning and Adaptive Motivation Strategies** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-3000-6.ch007)]
@@ -375,6 +399,7 @@
 - [2025] **Generative AI for Personalized E-Learning: A Conversational and Adaptive Framework for Language Acquisition** *Lecture notes in information systems and organisation* [[paper](https://doi.org/10.1007/978-3-032-06725-8_36)]
 - [2025] **Adaptive Educational Avatars: A Systematic Review of Generative Ai and Metaverse Integration for Personalized Learning** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5276474)]
 - [2025] **Personalization of learning in smart cities: using AI technologies to create adaptive educational platforms** *International Scientific and Professional Conference ALFATECH: Smart Cities and Modern Technologies (ALFATECH)* [[paper](https://doi.org/10.46793/alfatechproc25.001s)]
+- [2025] **PERSONALIZED LANGUAGE LEARNING THROUGH AI-POWERED ADAPTIVE PLATFORMS** *IRASA International Scientific Conference Science, Education, Technology and Innovation (SETI)* [[paper](https://doi.org/10.62982/seti07.sldo.22)]
 
 ##### 2024
 
@@ -447,7 +472,9 @@
 
 ##### 2026
 
+- [2026] **AI-Based Personalized Learning Tutor Using Retrieval-Augmented Generation and Adaptive Assessment** *IJARCCE* [[paper](https://doi.org/10.17148/ijarcce.2026.151231)]
 - [2026] **AI-Powered Adaptive Braille Learning Tablet with Personalized Tactile and Voice Feedback** *International Journal of Latest Technology in Engineering Management & Applied Science* [[paper](https://doi.org/10.51583/ijltemas.2026.151100052)]
+- [2026] **COGNILEARN: A Multimodal Adaptive AI Learning Assistant for Personalized and Interactive Education** *International Journal of Innovative Research in Information Security* [[paper](https://doi.org/10.26562/ijiris.2026.v1208.09)]
 - [2026] **An AI Adaptive Learning Game for Personalized Child Education** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem68197)]
 - [2026] **INTELLIGENT LEARNING ECOSYSTEMS: AI-DRIVEN APPROACHES TO PERSONALIZED TEACHING, ADAPTIVE LEARNING, AND ASSESSMENT** *Archives The Journal of the British Records Association* [[paper](https://archives.publishing.org.in/index.php/archives/article/view/3943)]
 - [2026] **AI-Powered Personalized Education System for Adaptive, Interactive and Student-Centric Learning** *Indian Journal of Computer Science and Technology* [[paper](https://doi.org/10.59256/indjcst.20260503065)]
@@ -461,6 +488,10 @@
 - [2026] **Personalized AI Tutoring Through Learner Profiling and Adaptive Learning Path Optimization** *International Conference on Next-Gen Intelligent Computing and Applications (ICONICA)* [[paper](https://doi.org/10.1109/iconica70605.2026.11736632)]
 - [2026] **AI-Driven Adaptive Learning Systems Using Reinforcement Learning for Personalized Student Modeling and Instructional Adaptation** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781042009053-10)]
 - [2026] **Personalized Textile Engineering English Teaching: An AI-Driven Adaptive Learning System for Optimizing Learning Outcomes** *Advanced Electromagnetics* [[paper](https://doi.org/10.7716/aem.v15i3.3122)]
+- [2026] **Closing the loop in learning with missing data** [[paper](https://arxiv.org/abs/2608.09030)]
+- [2026] **MobileMem: Learning from a Year of Mobile Experiences** [[paper](https://arxiv.org/abs/2608.13606)]
+- [2026] **QGPINNs: A Physics-Informed Neural Network Framework for Nonlocal Differential Equations on Quantum Graphs** [[paper](https://arxiv.org/abs/2608.28589)]
+- [2026] **Multi-Feature Riemannian Hypergraph for Online Test-Time Adaptation of Motor Imagery Brain-Computer Interface** [[paper](https://arxiv.org/abs/2608.16134)]
 - [2026] **LearnSphere: AI-Powered Offline Platform for Personalized Learning and Adaptive Evaluation** *International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)* [[paper](https://doi.org/10.1109/i2itcon69735.2026.11747147)]
 - [2026] **A REVIEW OF AI-ENABLED INTELLIGENT ASSISTANTS FOR PERSONALIZED AND ADAPTIVE LEARNING IN HIGHER EDUCATION** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets96012)]
 - [2026] **Design and Application of an AI-Driven Adaptive Learning System for Personalized Piano Instruction** [[paper](https://doi.org/10.1145/3848774.3848838)]
@@ -468,11 +499,25 @@
 - [2026] **Multimodal AI-Driven Adaptive Assessment System for Personalized E-Learning Environments** *International Conference on Emerging Trends in Information, Communication & Systems (ICETICS)* [[paper](https://doi.org/10.1109/icetics69505.2026.11651325)]
 - [2026] **AI-Driven Personalized Learning Framework for Adaptive Curriculum Design and Student Performance Optimization** *International Conference on Smart Systems and Inventive Technology (ICSSIT)* [[paper](https://doi.org/10.1109/icssit69151.2026.11656421)]
 - [2026] **EduAI: An Multimodel AI Powered Adaptive Tutoring Platform for Personalized and Inclusive Learning** *International Conference on Computing Methodologies and Communication (ICCMC)* [[paper](https://doi.org/10.1109/iccmc69250.2026.11624814)]
+- [2026] **Translation as Augmentation: Effect of Translated Data on Assessment of Difficulty** [[paper](https://arxiv.org/abs/2607.19101)]
+- [2026] **FastCentNN: Accelerating Centroid Neural Network with Entropy Proxy** [[paper](https://arxiv.org/abs/2607.13613)]
+- [2026] **Cross-Platform Control for Autonomous Surface Vehicles via Adaptive Reinforcement Learning** [[paper](https://arxiv.org/abs/2607.02037)]
+- [2026] **Dynamic Regret for Non-Stationary Linear Bandits via Misspecification Reductions** [[paper](https://arxiv.org/abs/2607.02891)]
+- [2026] **AI-Augmented Adaptive Digital Twin Modeling for Brain Tumor Evolution Prediction and Treatment Scheduling** [[paper](https://arxiv.org/abs/2607.13877)]
+- [2026] **Token-Level Off-Policy Learning for Faithful Generation Under Distribution Shift** [[paper](https://arxiv.org/abs/2607.17524)]
 - [2026] **Adaptive AI Tutor with Tailored NLP for Personalized Learning** *International Journal for Modern Trends in Science and Technology* [[paper](https://doi.org/10.5281/zenodo.20739494)]
 - [2026] **AN ADAPTIVE AI-POWERED INTERVIEW PREPARATION SYSTEM WITH PERSONALIZED LEARNING ROADMAP** *INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS* [[paper](https://doi.org/10.56975/ijcrt.v14i11.402136)]
 - [2026] **Revolutionizing Exam Preparation with AI: A Smart Platform for Adaptive and Personalized Learning** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-981-95-7238-0_37)]
 - [2026] **LectūraAgents: A Multi-Agent Framework for Adaptive Personalized AI-Assisted Learning and Embodied Teaching** *arXiv* [[paper](https://arxiv.org/abs/2606.16428)]
 - [2026] **AI-DRIVEN ADAPTIVE LEARNING IN DIGITAL EDUCATION: A METHODOLOGICAL MODEL FOR PERSONALIZED COMPETENCY DEVELOPMENT** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20780799)]
+- [2026] **Counterfactual learning of new adaptive instructional policies using logged data** [[paper](https://arxiv.org/abs/2606.23015)]
+- [2026] **BLADE: Scalable Bi-level Adaptive Data Selection for LLM Training** [[paper](https://arxiv.org/abs/2606.18650)]
+- [2026] **A comparative and critical study of EEGNet for fNIRS-driven cognitive load classification** [[paper](https://arxiv.org/abs/2606.16160)]
+- [2026] **Learning the Context of Errors: Black-Box Online Adaptation of Time Series Foundation Models** [[paper](https://arxiv.org/abs/2606.14222)] [[code](https://github.com/Fifthky/ORCA)]
+- [2026] **TokenMem: Faithful Knowledge Injection for Frozen LLMs** [[paper](https://arxiv.org/abs/2607.22625)]
+- [2026] **Information-Theoretic Decomposition for Multimodal Interaction Learning** [[paper](https://arxiv.org/abs/2606.11614)] [[code](https://github.com/GeWu-Lab/DMIL)]
+- [2026] **CANS: Accelerating Multiuser Collaborative Edge Inference via Cooperative Autodidactic NeuroSurgeon** [[paper](https://arxiv.org/abs/2606.09175)]
+- [2026] **Robust Learning under Non-Gaussian Noise with Adaptive Log-Correntropy Loss** [[paper](https://arxiv.org/abs/2606.16050)]
 - [2026] **Adaptive AI Tutor for personalized Learning** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem63153)]
 - [2026] **Emotionally Adaptive Conversational AI for Personalized Learning** *International Conference on Computational Intelligence Approaches and Applications (ICCIAA)* [[paper](https://doi.org/10.1109/icciaa68481.2026.11543663)]
 - [2026] **Adaptive Learning Management System with AI-Enhanced Personalized Curriculum** *International Journal of Computer Science and Mobile Computing* [[paper](https://doi.org/10.47760/ijcsmc.2026.v15i05.011)]
@@ -480,7 +525,10 @@
 - [2026] **AI-POWERED ADAPTIVE LEARNING & ASSESSMENT: DRIVING PERSONALIZATION IN EDUCATION AND WORKFORCE UPSKILLING** *TPM Testing, psychometrics, methodology in applied psychology* [[paper](https://tpmap.org/submission/index.php/tpm/article/view/2285)]
 - [2026] **AI-Driven Personalized Learning in Higher Education: Balancing Adaptivity and Academic Rigor** *International Journal of Science and Research (IJSR)* [[paper](https://doi.org/10.21275/sr26503141339)]
 - [2026] **AI and ML-Enabled Adaptive Learning Technologies for Personalized Education Pathways** *Lecture notes in electrical engineering* [[paper](https://doi.org/10.1007/978-3-032-20544-5_50)]
+- [2026] **A Self-Adaptive AI Learning System for Personalized Marine Education using Meta-Learning Techniques** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20110690)]
+- [2026] **Retraction Notice: Context-Aware AI Framework for Personalized Learning in Adaptive E-Learning Systems** *International Conference on Computational Robotics, Testing and Engineering Evaluation (ICCRTEE)* [[paper](https://doi.org/10.1109/iccrtee68719.2026.11752672)]
 - [2026] **Prompt-Based Adaptive English Learning: Leveraging AI for Personalized Practice** *Simen Owen Academic Proceedings Series* [[paper](https://simonowenpub.com/index.php/SOAPS/article/view/99)]
+- [2026] **ENHANCING LEARNING PERSONALIZATION THROUGH AI-BASED SKILL ASSESSMENT IN ADAPTIVE E-LEARNING SYSTEM** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets94452)]
 - [2026] **Explainable AI for Personalized Learning: Enhancing Transparency in Adaptive Education Systems** *International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)* [[paper](https://doi.org/10.1109/aaiml67890.2026.11498138)]
 - [2026] **A Unified AI-Integrated Adaptive Learning Framework for Personalized Education in Blended Learning Environments** *International Research Conference on Smart Computing and Systems Engineering (SCSE)* [[paper](https://doi.org/10.1109/scse70081.2026.11499939)]
 - [2026] **An Intelligent AI-Driven Cognitive Computing Framework for Adaptive Smart Learning Environments with Personalized Learning Analytics** *International Journal of Creative and Open Research in Engineering and Management* [[paper](https://doi.org/10.55041/ijcope.v2i3.176)]
@@ -495,6 +543,9 @@
 - [2026] **Beyond Answering: A Learner-Adaptive AI Tutoring Framework for Guided and Personalized Learning** *International Journal of Scientific Development and Research* [[paper](https://doi.org/10.56975/ijsdr.v11i8.311317)]
 - [2026] **AI-Powered Adaptive English Learning Systems for Personalized Language Instruction in Pakistani Universities** *ACADEMIA International Journal for Social Sciences* [[paper](https://doi.org/10.63056/academia.5.1(a).2026.1870)]
 - [2026] **AI-Powered Personalized Education System for Adaptive, Interactive, and Student-Centric Learning** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets86619)]
+- [2026] **AI-Powered Adaptive Quizzing: Enhancing Personalized Learning, Student Engagement, and Performance in Digital Classrooms** *Salud Ciencia y Tecnología* [[paper](https://doi.org/10.56294/saludcyt20262647)]
+- [2026] **Intelligent Learning Ecosystems: Leveraging AI and ICT for Personalized, Inclusive and Adaptive Education** [[paper](https://doi.org/10.66669/cineforum.v66is9.2452)]
+- [2026] **Personalization of AI-based learning: adaptive systems Duolingo Max and Lingvist – methodological effectiveness** *Repository of Vitebsk State University named after P.M. Masherov* [[paper](https://rep.vsu.by/handle/123456789/51658)]
 
 ##### 2025
 
@@ -563,6 +614,7 @@
 - [2026] **Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk** [[paper](https://arxiv.org/abs/2611.07072)]
 - [2026] **AI in Smart Education Systems – An Overview** *River Publishers eBooks* [[paper](https://doi.org/10.1201/9788743814573-19)]
 - [2026] **Rethinking AI in education: governance, curriculum, and sustainable transformation** *Interactive Technology and Smart Education* [[paper](https://doi.org/10.1108/itse-09-2026-402)]
+- [2026] **CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback** *arXiv* [[paper](https://arxiv.org/abs/2611.36012)]
 - [2026] **AISSA Demo: AI-Based Student Slides Analysis Tool for Automated Grading and Feedback** *Lecture notes in computer science* [[paper](https://arxiv.org/abs/2610.06506)]
 - [2026] **AI-Enhanced Assignment Grading in Higher Education: A Multi-Agent Approach** *International Journal of Web Services Research* [[paper](https://doi.org/10.4018/ijwsr.426139)]
 - [2026] **Assessing Trust Quality, Integrity, and Power in AI-Mediated Higher Education Assessment** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-8939-4.ch008)]
@@ -636,6 +688,7 @@
 - [2025] **Design of AI-Powered Tool for Self-Regulation Support in Programming Education** *arXiv* [[paper](https://arxiv.org/abs/2504.03068)]
 - [2025] **An Exploratory Study on the Challenges of AI Technology in Education and its Practical Recommendations** *International Journal of Social Science Research and Review* [[paper](https://doi.org/10.47814/ijssrr.v8i3.2481)]
 - [2025] **Future of Education: Exploring the Potential of AI-Powered Learning Platforms** *European Economic Letters (EEL)* [[paper](https://eelet.org.uk/index.php/journal/article/view/2680)]
+- [2025] **Comparing Student Preferences for AI-Generated and Peer-Generated Feedback in AI-driven Formative Peer Assessment** *International Conference on Learning Analytics and Knowledge (LAK)* [[paper](https://doi.org/10.1145/3706468.3706488)]
 - [2025] **Future of Education Using Adaptive AI, Intelligent Systems, and Ethical Challenges** *Advances in educational technologies and instructional design book series* [[paper](https://doi.org/10.4018/979-8-3693-6527-4.ch006)]
 - [2025] **The Impact of AI-Powered Educational Tools on Student Engagement and Education** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5213495)]
 - [2025] **A Generative AI Framework for Adaptive Skill Assessment and MCQ Generation** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5765202)]
@@ -700,8 +753,10 @@
 ##### 2026
 
 - [2026] **AI-Driven Adaptive Learning and Exam Intelligence Platform: A Methodological Framework for Automated Assessment, Performance Prediction, and Personalized Tutoring** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.85709)]
+- [2026] **Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation** *arXiv* [[paper](https://arxiv.org/abs/2611.35608)]
 - [2026] **Reliability of Language-Model Judges for Quantitative Scientific Question Answering: Evidence from Perovskite Photovoltaics** [[paper](https://arxiv.org/abs/2611.31269)]
 - [2026] **AI-Tutor: Adaptive Feedback and Problem Recommendation for ACPC Training** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-39783-6_4)]
+- [2026] **LLM-Assisted Essay Grading in Computer Ethics: An Empirical Evaluation of Human–AI Grading Agreement** [[paper](https://doi.org/10.1109/samyrad69721.2026.11802020)]
 - [2026] **ImpossibleRubrics: Stress-Testing Generated Rubrics as Reward Signals** [[paper](https://arxiv.org/abs/2609.16816)]
 - [2026] **A Dataset for Modeling Iterative Problem-Solving** [[paper](https://arxiv.org/abs/2609.00940)]
 - [2026] **Artificial Intelligence Driven Grading and Personalised Feedback in Higher Education Assessment** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-10810076/v1)]
@@ -714,6 +769,7 @@
 - [2026] **Automated Evaluation System for Handwritten Answer Scripts Using AI** *Communications in computer and information science* [[paper](https://doi.org/10.1007/978-3-032-31230-3_20)]
 - [2026] **An AI-Powered Sentence-BERT Framework for Automated Assessment of Open-Ended Responses: A Multi-Model Evaluation and Response-Length Bias Analysis** *Journal of Future Artificial Intelligence and Technologies* [[paper](https://doi.org/10.62411/faith.3048-3719-427)]
 - [2026] **A Pattern-Oriented Reference Architecture for AI-Native Programming Assessment Systems** *International Conference on Sustainability, Innovation & Technology (ICSIT)* [[paper](https://doi.org/10.1109/icsit70359.2026.11766084)]
+- [2026] **Large Language Models for Automated Assessment and Feedback in Computer Science and Engineering Education** *Acta Electrotechnica et Informatica* [[paper](https://doaj.org/article/ff91ec502f3c45aabcbb35c5ff4bc61c)]
 - [2026] **Dual-Signal Explainability for LLM-Based Automated Grading and Feedback: A Pilot Study** *International Conference on Computing Communication Control and automation* [[paper](https://doi.org/10.1109/iccubea69821.2026.11701989)]
 - [2026] **AI-assisted, instructor-supervised grading and feedback in higher education: Design and evaluation of an end-to-end pipeline** *Computers and Education Open* [[paper](https://doi.org/10.1016/j.caeo.2026.100411)]
 - [2026] **Mentis : An AI-Powered Platform for Automated Academic Assessment and Rubric-Based Feedback** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22025917)]
@@ -726,10 +782,14 @@
 - [2026] **Automated Assessment using AI-Enhanced Guided-Inquiry Learning Platform** *ASEE Northeast Section Conference (ASEE-NE)* [[paper](https://doi.org/10.18260/1-2--58573)]
 - [2026] **AIVI: A Modular AI-Driven Framework for Automated Interview Assessment** *IEEE World Conference on Applied Intelligence and Computing (AIC)* [[paper](https://doi.org/10.1109/aic70896.2026.11717060)]
 - [2026] **Assessment for Learning in the Era of Artificial Intelligence: Rethinking Feedback, Evaluation, and Academic Integrity** [[paper](https://doi.org/10.66857/srh4-c166)]
+- [2026] **Unleashing the Potential of Large Language Models: A Blueprint for Real-Time, Enterprise-Ready Deployments** [[paper](https://arxiv.org/abs/2608.00419)]
+- [2026] **Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners** [[paper](https://arxiv.org/abs/2611.34956)]
 - [2026] **AI-Driven Formative Assessment: Enhancing Personalized Feedback and Learning Outcomes in Higher Education** *Polo del Conocimiento* [[paper](https://polodelconocimiento.com/ojs/index.php/es/article/view/12070)]
 - [2026] **Beyond the Score: A Neuro-Symbolic Framework for Explainable Automated Grading in Higher Education** *International Conference on Circuit, Systems and Communication (ICCSC)* [[paper](https://doi.org/10.1109/iccsc71566.2026.11650261)]
 - [2026] **Effect of AI-Generated Immediate Feedback on Student Hybrid Learning, Engagement, and Knowledge Retention** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/irev10i1-1720057)]
 - [2026] **NITHYA NRUTHYA: A Hybrid AI-Based System for Bharatanatyam Pose Evaluation and Feedback** [[paper](https://doi.org/10.1109/icwite70404.2026.11764816)]
+- [2026] **Effects of LLM-Generated Automated Feedback on Learning Outcomes in Higher Education: A Protocol for a Systematic Review and Meta-Analysis with Comparator-Specific Estimates and Robustness Analyses** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/8s4qe)]
+- [2026] **Beyond Score Prediction: LLM-Based Essay Scoring and Feedback Generation via Reinforcement Learning with Rubric Rewards** [[paper](https://arxiv.org/abs/2607.19219)] [[code](https://github.com/hellomuyi/RLAES)]
 - [2026] **An AI-supported automated feedback system for programming education in engineering courses** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24450695)]
 - [2026] **"AICourse360-10X: Fully AI-Designed, AI-Delivered, AI-Assessed, and AI-Feedback Course Dataset"** *IEEE DataPort* [[paper](https://doi.org/10.21227/z3h5-vb41)]
 - [2026] **Use of large language models for providing automated feedback in medical imaging education: a systematic review** *Frontiers in Medicine* [[paper](https://doi.org/10.3389/fmed.2026.1803921)]
@@ -739,6 +799,8 @@
 - [2026] **Architecting a Kubernetes-Native Platform for On-Demand Coding Environments and Automated Assessment in Higher Education** *IEEE Digital Education and MOOCS Conference (DEMOcon)* [[paper](https://doi.org/10.1109/democon70840.2026.11708525)]
 - [2026] **an AI-Assisted Mobile Learning Application for Supporting EFL Writing in Distance Higher Education** *Journal of Education Technology and Inovation* [[paper](https://doi.org/10.31537/jeti.v9i1.3115)]
 - [2026] **Beyond Automated Scoring: Toward Dialogic Assessment and Interactional Fairness in Human–AI Collaboration** *Communications in computer and information science* [[paper](https://doi.org/10.1007/978-3-032-29791-4_30)]
+- [2026] **Multimodal Speaker Identification in Classroom Environments** [[paper](https://arxiv.org/abs/2606.13712)]
+- [2026] **Benchmarking Frontier LLMs on Arabic Cultural and Sociolinguistic Knowledge: A Cross-Evaluation Framework with Human SME Ground Truth** [[paper](https://arxiv.org/abs/2607.00139)]
 - [2026] **Evaluating AI-Assisted Assessment: A Comparative Study of GPT-4 and GPT-5 in Automated Grading of Student Programming Submissions** *International Convention on Information and Communication Technology, Electronics and Microelectronics* [[paper](https://doi.org/10.1109/mipro70003.2026.11591538)]
 - [2026] **AI-DRIVEN AUTOMATED ACADEMIC EVOLUTION USING NLP** *American Journal of AI Cyber Computing Management* [[paper](https://ajaccm.com/journal/index.php/ajaccm/article/view/526)]
 - [2026] **Transforming STEM Education with AI: Potential and Pitfalls** *Springer texts in education* [[paper](https://doi.org/10.1007/978-3-032-18806-9_9)]
@@ -805,6 +867,8 @@
 - [2025] **AI-DRIVEN FEEDBACK IN ENGLISH WRITING ASSESSMENT: IS IT MORE EFFECTIVE THAN CONVENTIONAL FEEDBACK?** *ELT Echo The Journal of English Language Teaching in Foreign Language Context* [[paper](https://doi.org/10.24235/eltecho.v10i2.25046)]
 - [2025] **RAAF: Responsible AI-Supported Assessment and Feedback – From Technical Appraisal to Institutional Accountability** *International Hellenic University* [[paper](https://doi.org/10.26234/heal.ihu.338)]
 - [2025] **Streamlining Assignment Grading with Automated Categorization and Multi-Agent Systems** *Applied and Computational Engineering* [[paper](https://doi.org/10.54254/2755-2721/2025.30694)]
+- [2025] **Evaluex Student Gradient System: A Survey of AI-Driven Academic Evaluation and Feedback Models** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2025.75457)]
+- [2025] **GradeAI: Automated Handwritten Assessment Grading Software System** *IEEE International Conference on Teaching, Assessment, and Learning for Engineering* [[paper](https://doi.org/10.1109/tale66047.2025.11346768)]
 - [2025] **A systematic review on the future of educational assessment: AI-driven grading and personalised feedback in higher education** *Artificial Intelligence in Education* [[paper](https://doi.org/10.1108/aiie-03-2025-0036)]
 - [2025] **Cloud-Based Hybrid AI Framework for Automated Grading and Adaptive Assessment in Higher Education** *IEEE International Conference on Emerging Trends in Computing and Communication (ETCOM)* [[paper](https://doi.org/10.1109/etcom66606.2025.11436178)]
 - [2025] **A supervised learning AI model for automated holistic vocal performance feedback** *STEM Fellowship Journal* [[paper](https://doi.org/10.17975/sfj-2025-017)]
@@ -875,6 +939,7 @@
 - [2025] **Perspectives of Using Artificial Intelligence as an Automated Knowledge Assessment Instrument** *Journal of Educational Technology Development and Exchange* [[paper](https://doi.org/10.18785/jetde.1804.08)]
 - [2025] **Evaluating the Efficacy of Generative AI in Automating Assessment in Introductory Computer Science Courses (Poster 47)** *American Educational Research Association Annual Meeting (AERA)* [[paper](https://doi.org/10.3102/ip.25.2197254)]
 - [2025] **Enhancing peer assessment with artificial intelligence** *International Journal of Educational Technology in Higher Education* [[paper](https://doi.org/10.1186/s41239-024-00501-1)]
+- [2025] **Managing student assessment with AI: Opportunities and challenges of applying NLP models** *CROSBI - Croatian Scientific Bibliography (CroRIS)* [[paper](https://www.croris.hr/crosbi/publikacija/resolve/croris/913982)]
 
 ##### 2024
 
@@ -892,9 +957,12 @@
 - [2024] **Development and Evaluation of an AI-Enhanced Python Programming Education System** *IEEE Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON)* [[paper](https://doi.org/10.1109/uemcon62879.2024.10754661)]
 - [2024] **From entry to transformation: exploring AI integration in teachers’ K–12 assessment practices** *Technology Pedagogy and Education* [[paper](https://doi.org/10.1080/1475939x.2024.2413378)]
 - [2024] **INTEGRATING AI-BASED SPEECH RECOGNITION TECHNOLOGY TO ENHANCE READING ASSESSMENTS WITHIN MOROCCO’S TaRL PROGRAM** *Turkish Online Journal of Distance Education* [[paper](https://doi.org/10.17718/tojde.1335062)]
+- [2024] **EVALUATING THE BENEFITS AND CHALLENGES OF AI APPLICATION IN HIGHER EDUCATION** *EDULEARN proceedings* [[paper](https://dx.doi.org/10.21125/edulearn.2024.1711)]
+- [2024] **A Systematic Review of AI-Driven Assessment Tools in Education** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24788212)]
 - [2024] **The Deep Investigation of the Part of AI Integ in The Field of Education: A Technical Review** *International Conference on Advance Computing and Innovative Technologies in Engineering (ICACITE)* [[paper](https://dx.doi.org/10.1109/icacite60783.2024.10617224)]
 - [2024] **REVOLUTIONIZING EDUCATION THROUGH AI: A COMPREHENSIVE REVIEW OF ENHANCING LEARNING EXPERIENCES** *International Journal of Applied Research in Social Sciences* [[paper](https://doi.org/10.51594/ijarss.v6i4.1011)]
 - [2024] **Automated Evaluation Techniques and AI-Enhanced Methods** *Advances in educational technologies and instructional design book series* [[paper](https://doi.org/10.4018/979-8-3693-2145-4.ch001)]
+- [2024] **AUTOMATED ANALYSIS AND GRADING OF PRIVACY POLICIES: AI-DRIVEN APPROACH FOR USER-CENTRIC DASHBOARD** *INTED proceedings* [[paper](https://dx.doi.org/10.21125/inted.2024.0715)]
 - [2024] **Beyond Traditional Assessment: Exploring the Impact of Large Language Models on Grading Practices** *Journal of Artificial Intelligence Machine Learning and Data Science* [[paper](https://doi.org/10.51219/jaimld/oluwole-fagbohun/19)]
 - [2024] **Integration of AI models for question generation and assessment: application of ChatGPT and Gemini in education** *Научни трудове на Съюза на учените – Пловдив. Серия Б: Естествени и хуманитарни науки* [[paper](https://cyberleninka.ru/article/n/integration-of-ai-models-for-question-generation-and-assessment-application-of-chatgpt-and-gemini-in-education)]
 
@@ -906,9 +974,11 @@
 
 ##### 2026
 
+- [2026] **Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs** [[paper](https://arxiv.org/abs/2612.02922)]
 - [2026] **Stack more levels: how to get general and human-like Mario playing** [[paper](https://arxiv.org/abs/2611.16175)]
 - [2026] **HOSE: Hierarchical Orthogonal Subspace Erasure for Concept Unlearning in Diffusion Models** [[paper](https://arxiv.org/abs/2611.30592)] [[code](https://github.com/sevenqiiu/HOSE)]
 - [2026] **ChatGPT in Pakistani Higher Education: Transforming Teaching, Learning, Assessment, Research, and Academic Ethics** *Pakistan Journal of Education* [[paper](https://doi.org/10.30971/pje.v42i2.3651)]
+- [2026] **Taomate-F1: Trajectory-Aware Streaming Audio-Visual Generation from First and Last Frames** [[paper](https://arxiv.org/abs/2611.38003)]
 - [2026] **Harmful Content Generation in Text-to-Image Models: Capabilities and Moderation Limitations** [[paper](https://arxiv.org/abs/2610.06503)]
 - [2026] **Agentic University: Collaborative Agents for Personalized Learning** [[paper](https://arxiv.org/abs/2610.40492)] [[code](https://github.com/AgenticOrgLab/AgenticUniversity.git)]
 - [2026] **MIRROR: From Imitation to Internalization in LLM Personalization** [[paper](https://arxiv.org/abs/2610.09795)]
@@ -933,14 +1003,21 @@
 - [2026] **Digital Media and Technology in Modern Arabic Language Learning: Transforming Education in the Digital Era** *International Journal of Post Axial Futuristic Teaching and Learning* [[paper](https://doi.org/10.59944/postaxial.v4i3.1782)]
 - [2026] **The Role of AI in Online Reviews** [[paper](https://arxiv.org/abs/2609.22198)]
 - [2026] **AI in K-12 Classrooms: A Structured Governance Framework for Cognitive Preservation** *Proceedings of Machine Learning Research* [[paper](https://proceedings.mlr.press/v339/jeon26a.html)]
+- [2026] **Reconstructing Persistent Worlds from Narratives for Narrative-Grounded Interactive Experiences** [[paper](https://arxiv.org/abs/2608.04037)]
+- [2026] **Innocent Panels, Hateful Stories: Evaluating and Detecting Hateful Intent in Multi-Turn Visual Story Generation** [[paper](https://arxiv.org/abs/2608.05210)]
 - [2026] **Investigating the use and impact of LLM-based AI tools on classroom practices.** *California Digital Library* [[paper](https://doi.org/10.48321/d1d267d3f0)]
 - [2026] **AI AWARENESS LEVEL, PERCEPTIONS, AND LITERACY NEEDS OF TEACHERS IN OYO STATE, NIGERIA.** *Helda - University of Helsinki Institutional Repository* [[paper](https://hdl.handle.net/10138/639253)]
+- [2026] **Agentic Metaverse Services: A New As-a-Service Paradigm** [[paper](https://arxiv.org/abs/2607.28242)]
+- [2026] **Representing and Generating Levels Over Time through Playtrace Reconstructive Partitioning** [[paper](https://arxiv.org/abs/2607.12097)]
+- [2026] **Generative Communications: Overview, Technologies, and Trends** [[paper](https://arxiv.org/abs/2607.09183)]
+- [2026] **SPEAR: A Simulator for Photorealistic Embodied AI Research** [[paper](https://arxiv.org/abs/2607.06701)]
 - [2026] **Disentangling Generative AI Architectures in Language Education: An Ablation Study on Lesson Plan Co-Creation** [[paper](https://osf.io/8yrfm)]
 - [2026] **Explainable AI in K–12 Curriculum Generation: A Systematic Review of Teacher Trust, Transparency, and Adoption Factors** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-26214-1_20)]
 - [2026] **THE USE OF ARTIFICIAL INTELLIGENCE IN DISTANCE EDUCATION: PRE-SERVICE ENGLISH AS A FOREIGN LANGUAGE TEACHERS’ PRACTICES AND CHALLENGES** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.1851)]
 - [2026] **Generative Artificial Intelligence in Islamic Religious Education: Opportunities, Ethical Challenges, and Pedagogical Transformation** *Al-Mukhlashin Jurnal Multidisiplin Ilmu* [[paper](https://ojs-al-jami.my.id/index.php/Al-Mukhlashin/article/view/40)]
 - [2026] **GAI FOR THE CLASSROOM: UNDERSTANDING TEACHER AND TEEN PERSPECTIVES ON GENERATIVE AI INTEGRATION THROUGH FOCUS GROUP INSIGHTS** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.2337)]
 - [2026] **A Triadic Human-Machine Collaborative Pedagogy: Integrating OBE, PBL, and AIGC for Adaptive Business Education** *International Conference on Artificial Intelligence and Future Education (AIFE)* [[paper](https://doi.org/10.1145/3848861.3848876)]
+- [2026] **A Survey on Foundations and Frontiers of Multimodal Agentic Frameworks: Techniques and Applications** *TMLR* [[paper](https://arxiv.org/abs/2608.20379)]
 - [2026] **The use of ai-powered applications for english language content generation: attitudes and practices of pre-service teachers** *IJERI International Journal of Educational Research and Innovation* [[paper](https://doi.org/10.46661/ijeri.12960)]
 - [2026] **ACADEMIC ETHICS OF USING NEURAL NETWORKS IN HIGHER PEDAGOGICAL EDUCATION** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20131544)]
 - [2026] **Pre-service Elementary Teachers’ Perceptions of Concept-Based Inquiry Lesson Design: Focusing on Chatbot-Assisted Activities** *Korean Journal of Teacher Education* [[paper](https://doi.org/10.14333/kjte.2026.42.3.26)]
@@ -1040,6 +1117,7 @@
 
 ##### 2026
 
+- [2026] **EFL professors’ continuance intention to use ChatGPT in Iraqi Kurdistan higher education** *Discover Artificial Intelligence* [[paper](https://doi.org/10.1007/s44163-026-02961-y)]
 - [2026] **AgentFaultBench: State-Verified Evaluation of Tool-Fault Recovery** [[paper](https://arxiv.org/abs/2611.20711)]
 - [2026] **A Pilot Study on Human-AI Collaborative Clinical Lesson Plan Generation: Optimizing Efficiency and Quality via Structured Prompting Framework (SPF) (Preprint)** [[paper](https://doi.org/10.2196/preprints.115928)]
 - [2026] **Run My AI Biz — AI Knowledge Package** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24212492)]
@@ -1048,6 +1126,9 @@
 - [2026] **Designing AI-Enhanced Instruction to Foster Critical Thinking: Insights from Secondary Teachers** *GiLE Journal of Skills Development* [[paper](https://gjsd.gile-edu.org/index.php/home/article/view/15-giacomazzi-cazzaniga-posca-borghi-scaravaggi-severgnini-bramb)]
 - [2026] **Impact of Generative AI Tools on the Creativity and Problem-solving Skills of Prospective Teachers** *Asian Journal of Education and Social Studies* [[paper](https://doi.org/10.9734/ajess/2026/v52i113508)]
 - [2026] **AI-enabled digital resources for biochemistry and molecular biology education: development and empirical assessment via teacher-student surveys** *BMC Medical Education* [[paper](https://doi.org/10.1186/s12909-026-10743-4)]
+- [2026] **Harnessing ChatGPT in microbiology: A brief review on a transformative tool for faculty in teaching, research, and innovation** *Journal of Education and Health Promotion* [[paper](https://doi.org/10.4103/jehp.jehp_655_25)]
+- [2026] **Gravis: Embodied-Native Pretraining for Generalizable World Action Models** [[paper](https://arxiv.org/abs/2611.40617)]
+- [2026] **Can Code Carry Artistic Style? Executable Programs as Transferable Art** [[paper](https://arxiv.org/abs/2611.38908)]
 - [2026] **ArSciKids: Arabic Curriculum-Aligned Datasets for Scientific Experiment and Multiple-Choice Question Generation in Primary Education** [[paper](https://arxiv.org/abs/2611.01191)]
 - [2026] **Foundations of Translation Pedagogy: For EFL University Students** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23095113)]
 - [2026] **Aegix Pulse: A Traceable Three-Stage Architecture for Personalized Content Generation and Context-Preserving Revision** [[paper](https://arxiv.org/abs/2609.07672)]
@@ -1063,10 +1144,21 @@
 - [2026] **An Analysis of Bioethics Education Content in the Korean High School Moral Education Curriculum: A Comparison of the 2015 and 2022 Revised Curricula** *Journal of Curriculum and Evaluation* [[paper](https://doi.org/10.29221/jce.2026.29.3.61)]
 - [2026] **Chemistry Teachers’ Self-Regulated Learning in AI-Supported Teaching: An Exploratory Qualitative Study** *TED University - AVESIS* [[paper](https://avesis.tedu.edu.tr/publication/details/e4aaf90c-9455-4f7b-b5dc-4050d6a2006b/oai)]
 - [2026] **ScholaForge** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21855396)]
+- [2026] **On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation** [[paper](https://arxiv.org/abs/2608.11002)] [[code](https://github.com/RISys-Lab/LingT2I)]
+- [2026] **Procedural Content Metageneration via Program Search and Continual Abstraction Discovery** [[paper](https://arxiv.org/abs/2608.17947)]
+- [2026] **CertVLA: Certified Defense against Physical Visual Attacks for Vision-Language-Action Models** [[paper](https://arxiv.org/abs/2608.20791)]
+- [2026] **FakeI2V-Bench: Benchmarking the Applicability of Image-level Deepfake Detectors for Deepfake Video Detection** *KDD 2026* [[paper](https://arxiv.org/abs/2608.03096)] [[code](https://github.com/CryptoAILab/FakeI2V-Bench)]
+- [2026] **ELBench: A Multi-Dimensional Benchmark for Education-Facing Large Language Models** [[paper](https://arxiv.org/abs/2608.09548)]
 - [2026] **AI-Driven Productivity in Education: Teachers' Perspectives on the Use of ChatGPT and Gamma for Instructional Support** *International Journal of Education, Research, and Innovation Perspectives* [[paper](https://ijerip.erio.org.ph/index.php/articles/article/view/1340)]
 - [2026] **AI-Generated Prompts and Classroom Activities in EFL Education: A Framework-Based Comparison of ChatGPT and DeepSeek** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-8460-3.ch003)]
 - [2026] **Artificial intelligence in Islamic religious education and high school teachers' perceptions of digital divides and prophetic ethics in Indonesia's global south** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-10118069/v1)]
 - [2026] **HIỆU QUẢ ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG SOẠN GIÁO ÁN VÀ THIẾT KẾ BÀI GIẢNG CỦA GIÁO VIÊN MẦM NON SAU TẬP HUẤN** *Journal of Education and Society* [[paper](https://doi.org/10.64410/yafh7268)]
+- [2026] **Hallo4D: Multi-Modal Hallucination Mitigation for Consistent Spatio-Temporal Generation** [[paper](https://arxiv.org/abs/2607.12752)]
+- [2026] **Evolutionary Wave Function Collapse** [[paper](https://arxiv.org/abs/2607.02082)]
+- [2026] **Large Language Models in Misinformation Ecosystems: Misuse, Defense, and Vulnerability** [[paper](https://arxiv.org/abs/2607.10402)]
+- [2026] **Oyster-II: Reinforcement Learning for Constructive Safety Alignment in Large Language Models** [[paper](https://arxiv.org/abs/2607.02914)]
+- [2026] **Fictional Worldbuilding: Multi-Agent LLM Collaboration with Hierarchical Context Compression and Iterative Review** [[paper](https://arxiv.org/abs/2607.09403)]
+- [2026] **Do Latent Channels Actually Communicate? A Causal Audit of Latent Multi-Agent LLM** [[paper](https://arxiv.org/abs/2607.26773)]
 - [2026] **Integration of AI Tools Into a Language Teacher Education Course for Taiwanese Undergraduates to Craft English Activities and Lesson Plans** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-8317-0.ch003)]
 - [2026] **Artificial intelligence functions in mathematics lesson planning: Perceived usefulness and limitations among Filipino preservice teachers** *Asian Journal for Mathematics Education* [[paper](https://doi.org/10.1177/27527263261454602)]
 - [2026] **A Study on the Impact of Generative AI on Teaching and Learning in Teacher Education Institutions** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21318721)]
@@ -1076,6 +1168,15 @@
 - [2026] **SOVEREIGN BY DESIGN: BUILDING A FACTUAL, OPEN-SOURCE AI CHATBOT FOR UNIVERSITY STUDENT ADVISORY SERVICES — LESSONS LEARNED** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.1394)]
 - [2026] **Pelatihan Pemanfaatan Artificial Intelligence (AI) Berbasis ChatGPT untuk Meningkatkan Kompetensi Digital Guru dan Tenaga Kependidikan di SMK Bina Bangsa Mandiri Bogor** *Jurnal Kemitraan Masyarakat* [[paper](https://doi.org/10.62383/jkm.v3i2.3362)]
 - [2026] **Redistributing Epistemic Labour: The Impact of Generative AI on Teachers' Instructional Decision-Making in Vietnamese High Schools** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20732549)]
+- [2026] **LessonBench-V1: A Benchmark Dataset for Evaluating AI Lesson Generation Agents** [[paper](https://arxiv.org/abs/2607.13041)]
+- [2026] **Agentic Retrieval and Reinforcement Learned Equation Chains: A Controlled Generation Framework for Complex and Novel Physics Word Problems** [[paper](https://arxiv.org/abs/2606.15591)]
+- [2026] **Navigating User Behavior toward Personalized Multimodal Generation** [[paper](https://arxiv.org/abs/2606.24196)] [[code](https://github.com/iLearn-Lab/NaviGen)]
+- [2026] **Co-occurring Associated REtained concepts in Diffusion Unlearning** *ICLR 2026. Code available at https* [[paper](https://arxiv.org/abs/2606.24192)]
+- [2026] **TailorMind: Towards Preference-Aligned Multimodal Content Generation** [[paper](https://arxiv.org/abs/2606.23643)] [[code](https://github.com/iLearn-Lab/TailorMind)]
+- [2026] **Data Provenance for Image Auto-Regressive Generation** *ICLR 2026* [[paper](https://arxiv.org/abs/2606.28386)]
+- [2026] **The Origins of Stochasticity: Comprehensive Investigations on Uncertainty Quantification for Large Language Models** [[paper](https://arxiv.org/abs/2606.22792)]
+- [2026] **Integrating Large Language Model Agents with Digital Twins for Industrial Autonomous Systems** [[paper](https://arxiv.org/abs/2606.20761)]
+- [2026] **CHILLGuard: Towards Fine-Grained Chinese LLM Safety Guardrail with Scalable Data Construction and Model-aware Preference Alignment** [[paper](https://arxiv.org/abs/2606.15396)] [[code](https://github.com/cswbyu/CHILLGuard)]
 - [2026] **Enhancing Sustainability Education through AI-Powered Experiential Learning** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-17190-0_16)]
 - [2026] **Understanding EFL teachers’ affective and cognitive responses to ChatGPT in higher education** *Humanities and Social Sciences Communications* [[paper](https://doi.org/10.1057/s41599-026-07360-3)]
 - [2026] **AI-Assisted Teaching Tools and Teacher Burden in K-12 Informatics: A Burden-Augmentation Synthesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20131512)]
@@ -1125,7 +1226,9 @@
 - [2024] **Educating the next generation of radiologists: a comparative report of ChatGPT and e-learning resources** *Diagnostic and Interventional Radiology* [[paper](https://doi.org/10.4274/dir.2023.232496)]
 - [2024] **Navigating the digital turn: recent books on technological integration in ELT** *ELT Journal* [[paper](https://doi.org/10.1093/elt/ccae014)]
 - [2024] **MEANINGFUL USE OF GENERATIVE AI IN VISUAL ARTS EDUCATION** *INTED proceedings* [[paper](https://dx.doi.org/10.21125/inted.2024.1148)]
+- [2024] **Presidential Address to the 2023 Annual Meeting of the Congress of Neurological Surgeons** *Neurosurgery* [[paper](https://dx.doi.org/10.1227/neu.0000000000002868)]
 - [2024] **The Impact of Artificial Intelligence on Instructional Design** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22963396)]
+- [2024] **Indian Psychiatric Society: Vision for future** *Indian Journal of Psychiatry* [[paper](https://doi.org/10.4103/indianjpsychiatry.indianjpsychiatry_16_24)]
 
 ##### 2023
 
@@ -1139,9 +1242,11 @@
 
 ##### 2026
 
+- [2026] **Teaching in the Mirror: Hermeneutic Phenomenology of Teacher Identity and Emotional Agency in AI-Mediated EFL Classrooms** *Ampersand* [[paper](https://doi.org/10.1016/j.amper.2026.100298)]
 - [2026] **The Intelligent Classroom: How AI and Data are Personalizing Global Education** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202611.0513.v1)]
 - [2026] **Advancing university teachers’ digital competence through AI pedagogy and emerging technologies for sustainable higher education in Paraguay** *Discover Education* [[paper](https://doi.org/10.1007/s44217-026-02441-6)]
 - [2026] **Lived Experiences of pre-service economics teachers with technology and AI integration at Olabisi Onabanjo University, Ogun State, Nigeria** *Asia Pacific Journal of Education and Society* [[paper](https://doi.org/10.20897/apjes/19909)]
+- [2026] **AI TECHNOLOGIES FOR STUDENT LEARNING SUPPORT IN PEDAGOGICAL DISCIPLINES** *Visnyk Taras Shevchenko National University of Kyiv Pedagogy* [[paper](https://doi.org/10.17721/2415-3699.2026.23.05)]
 - [2026] **From Design to Classroom Adoption: Teachers' Perspectives on AI‐powered Writing Analytics in Resource‐Constrained Contexts** *Journal of Computer Assisted Learning* [[paper](https://doi.org/10.1002/jcal.70362)]
 - [2026] **Digital stress among teachers due to AI integration in classroom settings** *International Journal of Engineering in Computer Science* [[paper](https://doi.org/10.33545/26633582.2026.v8.i4sb.87124)]
 - [2026] **When Engagement Does Not Translate Into Achievement: Multilevel Evidence From AI-Supported Higher Education in Vietnam** *SAGE Open* [[paper](https://doi.org/10.1177/21582440261503658)]
@@ -1227,6 +1332,7 @@
 
 ##### 2026
 
+- [2026] **Understanding Chinese Pre-Service Teachers’ Self-Efficacy in AI-Integrated Teaching: A Qualitative Study Contextualising Situated Expectancy-Value Theory** *The Asia-Pacific Education Researcher* [[paper](https://doi.org/10.1007/s40299-026-01152-8)]
 - [2026] **From AI use to AI appropriation: how EFL learners develop interaction trajectories in AI-mediated speaking practice** *Innovation in Language Learning and Teaching* [[paper](https://doi.org/10.1080/17501229.2026.2754272)]
 - [2026] **Health narratives and a Generative AI tutor in gamified algebra learning for preservice teachers** *Mathematics Education Research and Practice* [[paper](https://doi.org/10.63311/jksmed.2026.29.3.247)]
 - [2026] **Making Teacher-AI Complementarity Visible with Task-, Skill- and Knowledge Analysis** *Communications in computer and information science* [[paper](https://doi.org/10.1007/978-3-032-29791-4_35)]
@@ -1261,6 +1367,7 @@
 
 ##### 2026
 
+- [2026] **Teacher Readiness to Integrate Artificial Intelligence into Classroom Instruction in Bangladesh** *American Journal of Development Studies* [[paper](https://doi.org/10.54536/ajds.v4i2.9025)]
 - [2026] **AI and Classroom Assessment in Pre-service Teacher Education: A Bibliometric Analysis of Research Trends, Thematic Evolution, and Future Directions** *International Journal of Technology in Education and Science* [[paper](https://doi.org/10.46328/ijtes.8566)]
 - [2026] **AI-Facilitated Formative Feedback and Students’ Classroom Engagement: A Review of Pedagogical Integration, Learning Outcomes, and Teacher-Student Interaction Dynamics** *International journal of Technology in Education Science* [[paper](https://doi.org/10.46328/ijoftes.8596)]
 - [2026] **An explainable learning analytics approach for AI-supported early warning in higher education using frequent risk automata** *Discover Computing* [[paper](https://doi.org/10.1007/s10791-026-10844-0)]
@@ -1279,6 +1386,7 @@
 - [2026] **Preparing Teachers to Assess in the Age of Artificial Intelligence: A Critical Integrative Review and Framework for Assessment-AI Knowledge** *Educational Point* [[paper](https://doi.org/10.71176/edup/19619)]
 - [2026] **Exploring pedagogical transfer readiness and critical reflections on AI and digital tools among preservice EFL teachers** *Discover Education* [[paper](https://doi.org/10.1007/s44217-026-02344-6)]
 - [2026] **Towards a Mapping for AI-Based Eye-Tracking Analytics in Multimedia Learning** *Lecture notes in computer science* [[paper](https://doi.org/10.1007/978-3-032-37982-5_36)]
+- [2026] **Generative and Agentive AI Integration and Pedagogical Competence among ESL Teachers in Public and Private Colleges: A Comparative Survey** *Revista SEXTANTE* [[paper](https://doi.org/10.54606/rs.v34i1.180)]
 - [2026] **AI-Enhanced Authentic Assessment Framework for Progressive Classrooms: A Design-Based Research Approach** *Indonesian Journal on Learning and Advanced Education (IJOLAE)* [[paper](https://doi.org/10.23917/ijolae.v8i3.20361)]
 - [2026] **DESIGNING AN AI-DRIVEN ADAPTIVE INSTRUCTIONAL MODEL FOR LIFE SCIENCE CLASSROOMS: A LEARNING ANALYTICS– BASED ANALYSIS OF PERSONALIZATION, ENGAGEMENT, AND CONCEPTUAL UNDERSTANDING** *International journal of engineering science and advanced technology.* [[paper](https://doi.org/10.64771/ijesat.2026.v26.i9.3910)]
 - [2026] **Institutional support for responsible AI use in education** *Education and lifelong development research.* [[paper](https://doi.org/10.46690/elder.2026.03.01)]
@@ -1380,6 +1488,7 @@
 
 ##### 2026
 
+- [2026] **Learning Analytics in Mathematics: Modelling Assessment and Behavioural Predictors of Student Performance Using Random Forest** *Lecture notes on data engineering and communications technologies* [[paper](https://doi.org/10.1007/978-3-032-37880-4_16)]
 - [2026] **Preference vs. Performance: EEG-Based Classification of Learner Engagement in Multimodal Instruction** [[paper](https://arxiv.org/abs/2610.05178)]
 - [2026] **ReLEAF: A Socio-Technical Framework Bridging Custodians and Researchers for Trustworthy Data Sharing** [[paper](https://arxiv.org/abs/2610.02720)]
 - [2026] **HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation** [[paper](https://arxiv.org/abs/2610.19654)]
@@ -1390,8 +1499,12 @@
 - [2026] **Learning Analytics for Predicting Student Academic Success** *Mauve Journal De Leardu* [[paper](https://doi.org/10.37899/mjdl.v3i3.402)]
 - [2026] **A harmonized longitudinal dataset of engineering students for learning analytics and predictive modeling** *Data in Brief* [[paper](https://doi.org/10.1016/j.dib.2026.113320)]
 - [2026] **Predicting Student Exam Performance Using Explainable Regression Models: A Learning Analytics Study** *Journal of Systems Engineering and Information Technology (JOSEIT)* [[paper](https://doi.org/10.29207/joseit.v3i3.8471)]
+- [2026] **Beyond Compliance: A Proposed Framework for Ethical Governance of Student Data in Learning Analytics** [[paper](https://arxiv.org/abs/2608.03968)]
+- [2026] **From Precision Medicine to Precision Education: A Vision for AI-Powered Student Digital Twins, Preventive Student Success, and Career-Aligned Academic Pathways** [[paper](https://arxiv.org/abs/2608.06322)]
 - [2026] **Learning Analytics and Student Success: Predictive Models for Academic Performance** *Scriptora International Journal of Research and Innovation (SIJRI)* [[paper](https://doi.org/10.65579/sijri.2026.v2i7.05)]
+- [2026] **AI - Driven Adaptive Learning Ecosystems for Personalized Higher Education: Integration Learning Analytics, Cognitive Modeling and Predictive Student Performance Framework** *International Journal of Computer Information Systems and Industrial Management Applications* [[paper](https://doi.org/10.70917/ijcisim-2026-3442)]
 - [2026] **Learning Analytics in Islamic Religious Education: Predicting Students’ Learning Achievement through Educational Data Mining** *Ar-Rayyan Journal of Islamic Education* [[paper](https://doi.org/10.67899/ar.v3i1.225)]
+- [2026] **Text-Based Visualizations for Learning Analytics: Perspectives from STEM Education Researchers** [[paper](https://arxiv.org/abs/2606.18692)]
 - [2026] **Gamified Learning Analytics: Predicting Student Success in Blended Education Environments Through Machine Learning Classification Models** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-16791-0_21)]
 - [2026] **Predicting and explaining professionalism issues in medical students with time-to-event models: An exploratory longitudinal learning analytics study** *Computers and Education Artificial Intelligence* [[paper](https://doi.org/10.1016/j.caeai.2026.100600)]
 - [2026] **Leveraging Learning Analytics for Adaptive Pathways and Student Success** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-6182-6.ch013)]
@@ -1516,10 +1629,14 @@
 - [2026] **Learning Analytics for Predicting Student Performance in Online Learning Environments** *Journal of Research Innovation and Strategies for Education (RISE)* [[paper](https://doi.org/10.70148/rise.v3i4.11)]
 - [2026] **Predictive Analytics for Student Academic Performance Using Machine Learning** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24358443)]
 - [2026] **EduSentinel: Learning Analytics-Based Student Performance Monitoring System Using Machine Learning** *Control Instrumentation System Conference (CISCON)* [[paper](https://doi.org/10.1109/ciscon71603.2026.11709287)]
+- [2026] **Study-Strategy Clusters from EdNet Logs Track Engagement, Not Mastery** [[paper](https://arxiv.org/abs/2608.16963)]
+- [2026] **Distilling Black-Box Machine Learning into a Small, Self-Explaining Language Model for Learning Analytics** [[paper](https://arxiv.org/abs/2608.21165)]
+- [2026] **INSIDE the Student's Mind: Jointly Modeling Latent Reasoning and Action in LLM Student Simulators** [[paper](https://arxiv.org/abs/2608.10492)]
 - [2026] **A Hybrid Psychosocial–Learning Analytics Model for Understanding Academic Performance Among University Students** *Frontiers in Strategic Management* [[paper](https://irjernet.com/index.php/fsm/article/view/523/472)]
 - [2026] **Development of A Guided Inquiry Model Mathematics Learning Tool to Improve Students' Analytical Skills in Social Arithmetic** *International Journal of Current Science Research and Review* [[paper](https://doi.org/10.5281/zenodo.21237876)]
 - [2026] **AI-Driven Machine Learning Model for Predicting Social Engineering Vulnerability Among University Students Using Behavioral Analytics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22029254)]
 - [2026] **A Pilot Study on Machine Learning Models for Predicting Student Pass/Fail Outcomes Using LMS Activity Logs and Interactive Dashboard Analytics** *Indonesian Journal of Data and Science* [[paper](https://doi.org/10.56705/ijodas.v7i2.415)]
+- [2026] **XDSVM: A Machine Learning Classification Model for SMART Learning Analytics** *IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies* [[paper](https://doi.org/10.1109/aeect69724.2026.11657823)]
 - [2026] **Quantifying Student Engagement: A Mathematical Model of Gamification and Learning Analytics in Higher Education** *International Conference on Computer Systems and Technologies (CompSysTech)* [[paper](https://doi.org/10.1109/compsystech69798.2026.11683157)]
 - [2026] **Analysis of Learning Gaps and Students' Knowledge of English in Analytical Exposition Texts through the Discovery Learning Model** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21067076)]
 - [2026] **Learning Behavior Modeling and Effectiveness Evaluation of Sustainable Development Education for College Students Based on Deep Learning and Explainable Learning Analytics** *International Conference on Intelligent Education and Computer Technology (IECT)* [[paper](https://doi.org/10.1145/3845354.3845404)]
@@ -1535,6 +1652,7 @@
 - [2026] **Explainable Learning Analytics for AI-Driven E-Portfolio Systems: Integrating Parental Engagement and Longitudinal Student Trajectory Modelling** *Ingénierie des systèmes d information* [[paper](https://doi.org/10.18280/isi.310518)]
 - [2026] **Early Warning System for Student Dropout Risk Using Behavioral Analytics, Explainable AI, and Hybrid Machine Learning Models** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.82568)]
 - [2026] **Application of AI in Mentorship-Based Student Learning Progress Analytics** *Dandao Xuebao/Journal of Ballistics* [[paper](https://doi.org/10.52783/dxjb.v38.359)]
+- [2026] **AI-Predictive Analytic Model in Identifying Learning Gaps** *ICEENG International Conference for Innovations in Intelligent Computing and Cybersecurity (IICC)* [[paper](https://doi.org/10.1109/iicc69623.2026.11582097)]
 - [2026] **Development and Evaluation of a Learning Analytics-Based Personalized Learning Curriculum Model for Enhancing Student Engagement** *Journal of Education Innovation and Curriculum Development* [[paper](https://journals.iarn.or.id/index.php/educur/article/view/780)]
 - [2026] **The Effect of Investigation Through Cooperative Problem Solving (ITCPS) Learning Model on Students’ Activeness, Analytical Thinking Skills, and Science Learning Outcomes** *IJPTE International Journal of Pedagogy and Teacher Education* [[paper](https://doi.org/10.20961/ijpte.v10i1.99755)]
 - [2026] **Development of a Learning Analytics-Based Adaptive Curriculum Model to Support Personalized Learning** *Journal of Education Innovation and Curriculum Development* [[paper](https://journals.iarn.or.id/index.php/educur/article/view/781)]
@@ -1548,6 +1666,8 @@
 - [2026] **Real-Time Student Learning and Evaluation System Using Intelligent Analytics and Predictive Performance Modeling** *International Conference Big Data and Machine Learning* [[paper](https://doi.org/10.1109/icbdml68582.2026.11544509)]
 - [2026] **Dataset of Students for Learning Analytics with Gamification** *Data* [[paper](https://doi.org/10.3390/data11030044)]
 - [2026] **Learning Analytics for Student Performance and Early Detection of At-Risk** *International Journal of Advanced Computer Science and Applications* [[paper](https://doi.org/10.14569/ijacsa.2026.0170504)]
+- [2026] **Machine learning in higher education: Predictive analytics for student success and retention** *AIP conference proceedings* [[paper](https://doi.org/10.1063/5.0330919)]
+- [2026] **Differential modeling of learning-forgetting dynamics in learning analytics with a predictive approach** *LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)* [[paper](https://doi.org/10.18687/laccei2026.1.1.2308)]
 
 ##### 2025
 
@@ -1624,6 +1744,7 @@
 - [2024] **A Hybrid Deep Learning Model to Predict High-Risk Students in Virtual Learning Environments** *IEEE Access* [[paper](https://doi.org/10.1109/access.2024.3434644)]
 - [2024] **Creating a Conceptual Framework for AI-Powered STEM Education Analytics to Enhance Student Learning Outcomes** *Journal of Frontiers in Multidisciplinary Research* [[paper](https://doi.org/10.54660/.ijfmr.2024.5.1.157-167)]
 - [2024] **Examining Essential Factors on Student Performance and Satisfaction in Learning Business Analytics** *Information Systems Education Journal* [[paper](https://dx.doi.org/10.62273/jbvl2064)]
+- [2024] **Using learning analytics in higher education: Assessing students' learning experience in an actuarial science course** *STEM Education* [[paper](https://doi.org/10.3934/steme.2024010)]
 
 ##### 2023
 
@@ -1660,6 +1781,7 @@
 - [2026] **THE LEARNING ECOSYSTEM: EDUCATION, AI AND LIFELONG ADAPTATION** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennur3359)]
 - [2026] **Artificial Intelligence in Law: Innovation, Ethics, and the Future of Legal Practice** [[paper](https://doi.org/10.70593/978-93-7185-964-6)]
 - [2026] **Advancing Responsible Artificial Intelligence Ecosystems in African Higher Education Institutions: A Roadmap for Inclusive Growth and Sustainable Development** *Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering* [[paper](https://doi.org/10.1007/978-3-032-33957-7_31)]
+- [2026] **Trustworthy Artificial Intelligence in Psychiatric and Mental Health Nursing: A Scoping Review of Ethics, Governance, Explainability, Fairness, and Clinical Accountability** [[paper](https://osf.io/n8cve)]
 - [2026] **AI Ethics: A Bibliometric Analysis of AI Ethics in Business and Management** *Proceedings of the ... International Conference on Business Excellence* [[paper](https://doi.org/10.2478/picbe-2026-0262)]
 - [2026] **AI Ethics Curriculum in iSchools: A Content Analysis of Ethics Topics in AI-Related Courses** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21500119)]
 - [2026] **Trustworthy AI and Nursing Education** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-2811-7.ch006)]
@@ -1684,6 +1806,7 @@
 - [2026] **Ethics and governance in artificial intelligence: A review of responsible AI practices** *International Journal of Research in Finance and Management* [[paper](https://doi.org/10.33545/26175754.2026.v9.i5a.786)]
 - [2026] **Navigating the New Era of Human Capital: The Strategic Convergence of AI, HR Analytics, and Modern Management Education in a Post-Pandemic Economy** *Journal of Asia Entrepreneurship and Sustainability* [[paper](https://doi.org/10.66635/g08nn543)]
 - [2026] **The AI Paradox in Accounting and Business Studies** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003746157-8)]
+- [2026] **Ethical artificial intelligence in higher education under Israeli occupation: a contextual framework for Palestinian universities** *Ethics and Education* [[paper](https://doi.org/10.1080/17449642.2026.2681566)]
 - [2026] **Ethical Challenges and Responsibilities: The Impact of Generative AI on Teacher Ethics in Digital Education** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-9075638/v1)]
 - [2026] **Ethical snd Privacy Concerns in AI-Mediated Education: Toward a Human-Centered Pedagogy** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-8027-8.ch011)]
 - [2026] **Governance and Accountability Framework for Agentic AI in Personalized Education (GAF -AI -EDU)** *International Conference on Trends in Quantum Computing and Emerging Business Technologies (TQCEBT)* [[paper](https://doi.org/10.1109/tqcebt67648.2026.11681808)]
@@ -1722,6 +1845,9 @@
 - [2026] **Rethinking research ethics in the age of artificial intelligence: Towards a contextual, just, and accountable framework** *International Journal of Business Ecosystem and Strategy (2687-2293)* [[paper](https://doi.org/10.36096/ijbes.v7i6.1056)]
 - [2026] **Exploration of the Application of Artificial Intelligence in Mathematics Education** *International Conference on Image, Algorithms, and Artificial Intelligence (ICIAAI)* [[paper](https://doi.org/10.4108/eai.22-5-2026.2365154)]
 - [2026] **Artificial Intelligence in Education: Legal Perspectives of India** *Internet of Things and Artificial Intelligence Journal* [[paper](https://doi.org/10.31763/iota.v6i1.1048)]
+- [2026] **Lecture-Ready Slides & Exercises: Generative AI, Cybersecurity, and Ethics - Ray Islam, PhD | Wiley, 2025** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18150854)]
+- [2026] **Life-Gene: An AI-assisted Blood and Body Donation Management System with Human-governed Matching, Consent Management and Privacy Controls** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7740420)]
+- [2026] **Algorithms Need Ethics Too: A Hippocratic Approach to Artificial Intelligence Use in Healthcare** *Jordan journal of dentistry.* [[paper](https://doi.org/10.14525/jjd.v3i2.02)]
 
 ##### 2025
 
@@ -1768,6 +1894,7 @@
 - [2025] **Navigating the Ethical Frontier: Privacy, Bias, and Regulation in AI Development** *المجلة العربية للعلوم الإدارية.* [[paper](https://doi.org/10.34120/ajas.v31i3.1273)]
 - [2025] **ChatGPT hasn't come for us! (Yet?): 2025 Update on ethics and law in AI in education** *STARS (University of Central Florida)* [[paper](https://stars.library.ucf.edu/teachwithai/2025/friday/36)]
 - [2025] **Human Agency and AI** *Chapman & Hall/CRC eBooks* [[paper](https://doi.org/10.1201/9781003517115-9)]
+- [2025] **Editorial: Ethics in the Metaverse** *Frontiers in Virtual Reality* [[paper](https://doi.org/10.3389/frvir.2025.1576244)]
 - [2025] **Ethical Considerations for the Development and Deployment of AI in Rail** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003492146-17)]
 - [2025] **Ethical Considerations in the Application of Artificial Intelligence in Education** *International Journal of Education and Humanities* [[paper](https://doi.org/10.54097/78e6gr15)]
 - [2025] **Ethics and Equity in AI-Driven Education** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-0502-8.ch010)]
@@ -1811,7 +1938,12 @@
 ##### 2026
 
 - [2026] **Preparing Higher Education Leadership for AI-Supported Admissions: Ethics, Policy Formation, and Fair Decision Practices** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24228415)]
+- [2026] **Technical fairness and social legitimacy: a conceptual mapping of algorithmic fairness, procedural justice, and explainable AI** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-026-01342-6)]
+- [2026] **Bridging Fairness and Explainability in AI** *The Art and Ethics of Generative AI* [[paper](https://doi.org/10.1201/9781003713951-7)]
+- [2026] **From prediction to parity: a quantitative analysis of algorithmic fairness in higher education** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-025-00888-1)]
+- [2026] **A speculative realist typology of AI fairness: an Object-Oriented Onto-Ethics** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-026-00982-y)]
 - [2026] **Generative AI Governance in iSchools: A Cross-Institutional Analysis of UNESCO's AI Ethics Principles** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7299821)]
+- [2026] **Bias in Medical AI: Algorithmic Fairness and Ethics Challenges** [[paper](https://doi.org/10.22186/jyi.29.1.1.1)]
 
 ##### 2025
 
@@ -1823,7 +1955,18 @@
 
 ##### 2024
 
+- [2024] **Navigating fairness measures and trade-offs** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-023-00318-0)]
 - [2024] **ChatGPT in Education Between Advantages, Authority and Ethics: A Rapid Literature Review** *Studies in systems, decision and control* [[paper](https://doi.org/10.1007/978-3-031-71318-7_12)]
+- [2024] **Ethics in AI: Bias, Fairness, and Accountability** *resmilitaris* [[paper](https://doi.org/10.48047/resmil.v10i1.9)]
+
+##### 2023
+
+- [2023] **Rawlsian AI fairness loopholes** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-022-00226-9)]
+- [2023] **Fairness Score and process standardization: framework for fairness certification in artificial intelligence systems** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-022-00147-7)]
+
+##### 2022
+
+- [2022] **Using edge cases to disentangle fairness and solidarity in AI ethics** *AI and Ethics* [[paper](https://doi.org/10.1007/s43681-021-00090-z)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1846,9 +1989,12 @@
 
 ##### 2026
 
+- [2026] **Human-Centered AI in Vocational Education: A Prophetic Ethical Framework for Skills Development** *Thoughts Review* [[paper](https://doi.org/10.68024/p7896539)]
+- [2026] **Reorienting Civic Education in the Age of Artificial Intelligence: A Conceptual Framework for the AI-Aware Digital Citizen** *Indonesian Journal of Education Learning and Evaluation* [[paper](https://doi.org/10.63199/idjele.v2i1.116)]
 - [2026] **Supporting ethical engagement with AI in education: Evaluating the ethical coverage of the Scaffolded AI Literacy (SAIL) framework<!--a=1-->** *ASCILITE Publications* [[paper](https://doi.org/10.65106/apubs.2026.3164)]
 - [2026] **Beyond Bias: Teaching Ethical Reasoning and Governance Across the AI Lifecycle in the Information Systems Discipline** *CEUR Workshop Proceedings* [[paper](https://ceur-ws.org/Vol-4333/paper4.pdf)]
 - [2026] **Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems** *International Journal of Innovative Research in Technology* [[paper](https://doi.org/10.64643/ijirt211641)]
+- [2026] **Developing an AI Ethics Framework for Teacher Educators in Kano State** *IJOLEH International Journal of Education and Humanities* [[paper](https://doi.org/10.56314/ijoleh.v5i2.609)]
 - [2026] **"Auditable AI Ethics: Fairness and Illustrative Governance Scenarios"** *IEEE DataPort* [[paper](https://doi.org/10.21227/hr05-1220)]
 - [2026] **Bridging Capability and Conscience: A Pedagogical Framework for AI Literacy, Ethics, and Equity in Modern Education** *International journal for current research and techniques.* [[paper](https://doi.org/10.5281/zenodo.23614976)]
 - [2026] **Responsible Artificial Intelligence: Integrating Ethics, Cybersecurity and Sustainability for Trustworthy AI Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23971515)]
@@ -1865,6 +2011,7 @@
 - [2026] **The Ten Commandments of Computer Ethics in the Age of Artificial Intelligence** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-12201-8_27)]
 - [2026] **Balancing Innovation and Societal Impact Through Ethical AI** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-28097-8_28)]
 - [2026] **Editorial: Research ethics and integrity in the artificial intelligence era** *Frontiers in Research Metrics and Analytics* [[paper](https://doi.org/10.3389/frma.2026.1931866)]
+- [2026] **Ethical AI in Education: Balancing Automation with Human-Centered Learning** *International Journal of Computer Information Systems and Industrial Management Applications* [[paper](https://doi.org/10.70917/ijcisim-2026-5367)]
 - [2026] **Ethics, Privacy, and Global Law in AI-Powered Learning: Ensuring Trustworthy Educational Technologies** *Sustainable development goals series* [[paper](https://doi.org/10.1007/978-3-032-15433-0_8)]
 - [2026] **AI ethics in academia among higher education students’ perceptions and practices** *Discover Education* [[paper](https://doi.org/10.1007/s44217-026-01881-4)]
 - [2026] **The TUDOK Operator as a Proposed Operational Measurement Layer for the Rome Call for AI Ethics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21726400)]
@@ -1927,6 +2074,7 @@
 ##### 2024
 
 - [2024] **The Ethics of Using Artificial Intelligence (AI) in Learning in a Philosophical Perspective** *International Journal of Education, Information Technology, and Others* [[paper](https://jurnal.peneliti.net/index.php/IJEIT/article/view/10977)]
+- [2024] **HARNESSING ELECTRONIC PATIENT RECORDS FOR AI INNOVATION: BALANCING DATA PRIVACY AND DIAGNOSTIC ADVANCEMENT** *Journal of Khyber College of Dentistry* [[paper](https://doi.org/10.33279/jkcd.v14i4.843)]
 - [2024] **Shaping integrity: why generative artificial intelligence does not have to undermine education** *Frontiers in Artificial Intelligence* [[paper](https://arxiv.org/abs/2407.19088)]
 - [2024] **AI literacy for ethical use of chatbot: Will students accept AI ethics?** *Computers and Education Artificial Intelligence* [[paper](https://doi.org/10.1016/j.caeai.2024.100251)]
 - [2024] **Navigating the Ethical Terrain of AI-Generated Text Tools: A Review** *IEEE Access* [[paper](https://doi.org/10.1109/access.2024.3521945)]
@@ -1939,7 +2087,10 @@
 
 ##### 2026
 
+- [2026] **AI-Driven Vocational Education for the Future** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24714096)]
+- [2026] **From student experience to institutional AI policy: Evidence for human-centered AI governance in Philippine higher education** *Journal of Interdisciplinary Studies in Education* [[paper](https://doi.org/10.32674/24bt9x28)]
 - [2026] **Mapping the Evidence on AI Dependence, Self-Efficacy, and Academic Achievement in Higher Education: A Scoping Review (2015–2025)** *International Journal of Academic Research in Progressive Education and Development* [[paper](https://doi.org/10.6007/ijarped/v15-i4/29296)]
+- [2026] **AI-powered exercise and health apps among physical education and sport science students: Protocol for a scoping review and a cross-sectional survey** [[paper](https://doi.org/10.51224/sportrxiv.1168)]
 - [2026] **Digital Affective Literacy in Physical Education: A Comprehensive Review and an Exploratory Survey on Teachers' Perceptions of AI and Digital Technologies** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23807552)]
 - [2026] **Mapping generative AI in higher education teaching and learning: a scoping review** *International Journal of Educational Technology in Higher Education* [[paper](https://doi.org/10.1186/s41239-026-00630-9)]
 - [2026] **Generative AI and ChatGPT in Accounting Education : A Scoping Review** *Jurnal Accounting Information System (AIMS)* [[paper](https://doi.org/10.32627/aims.v9i2.2253)]
@@ -1959,11 +2110,13 @@
 - [2026] **ARTIFICIAL INTELLIGENCE IN HIGHER EDUCATION: A GLOBAL REVIEW OF AI-POWERED TEACHING AND LEARNING** *MUHANDISLIK VA IQTISODIYOT* [[paper](https://muhandislik-iqtisodiyot.uz/index.php/journal/article/view/3408)]
 - [2026] **AI in UK Medical Education: A Framework for Curriculum Reform** *JMIR Medical Education* [[paper](https://doi.org/10.2196/81953)]
 - [2026] **Generative AI as a Study Coach in First-Year ICT Education** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24144396)]
+- [2026] **Trust, Identity, and Security in the Metaverse: A Survey of AI and Blockchain Perspectives** *Atlantis Highlights in Intelligent Systems/Atlantis highlights in intelligent systems* [[paper](https://doi.org/10.2991/978-94-6239-693-7_87)]
 - [2026] **Generative AI in Accounting Education** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003746157-2)]
 - [2026] **The Impact of AI on the Quality of Learning and Teaching in Higher Education** *International Conference on Information Technology Based Higher Education and Training (ITHET)* [[paper](https://doi.org/10.1109/ithet69978.2026.11585171)]
 - [2026] **Replication Package: Generative AI in Requirements Engineering Education — Survey Data and Analysis Scripts** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20057914)]
 - [2026] **AI POWERED CHATBOTS IN EDUCATION - A SURVEY ON BENEFITS AND CHALLENGES** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19413131)]
 - [2026] **Policy and Strategic Responses to AI and Information Security in Education** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003666226-7)]
+- [2026] **Deepfake in the Era of Generative AI: A Survey on Methods, Risks, and Mitigation Strategies** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18922232)]
 - [2026] **Understanding AI Tool Adoption and Barriers for Higher Education Students with Disabilities: A Scoping Review and Case Study** *AIS Electronic Library (AISeL)* [[paper](https://aisel.aisnet.org/mwais2026/29)]
 - [2026] **Research on the “Three Education Integration” Primary School Education Model: Labor Education, STEM Education and AI Enlightenment Education** *Open Journal of Social Sciences* [[paper](https://doi.org/10.4236/jss.2026.145006)]
 - [2026] **AI and Digital Tool Use Among Pre-Registration Allied Health Students in Education: A Scoping Review** [[paper](https://osf.io/d9h68)]
@@ -2003,6 +2156,7 @@
 - [2025] **From Google Gemini to OpenAI Q* (Q-Star): A Survey on Reshaping the Generative Artificial Intelligence (AI) Research Landscape** *Technologies* [[paper](https://arxiv.org/abs/2312.10868)]
 - [2025] **A Survey and Framework for Education in the Metaverse** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3543496)]
 - [2025] **Islamic Educators’ Perceptions on Opportunities and Challenges of Embracing AI in Islamic Education** *Qatar National Library* [[paper](https://doi.org/10.57945/manara.hbku.30694241)]
+- [2025] **The impact of AI tools on students learning in higher education** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/365929)]
 
 ##### 2024
 
@@ -2025,6 +2179,7 @@
 - [2024] **A Survey on Responsible Generative AI: What to Generate and What Not** *arXiv* [[paper](https://arxiv.org/abs/2404.05783)]
 - [2024] **Exploring the Role of ChatGPT in Education: A Study on AI-Driven Instruction and Learning** *Asian Review of Social Sciences* [[paper](https://doi.org/10.70112/arss-2024.13.1.4237)]
 - [2024] **THE IMPACT OF ARTIFICIAL INTELLIGENCE (AI) CONTENT ON EDUCATION AND STUDENT LEARNING** *INTED proceedings* [[paper](https://dx.doi.org/10.21125/inted.2024.0160)]
+- [2024] **Intelligent Virtual Worlds: A Survey of the Role of AI in the Metaverse** *International Conference for Innovation in Technology (INOCON)* [[paper](https://doi.org/10.1109/inocon60754.2024.10511825)]
 - [2024] **Review of: "The Relationship Between AI Tools and Their Aspects in Higher Education"** *Qeios* [[paper](https://doi.org/10.32388/10wy2x)]
 - [2024] **The Generative AI Landscape in Education: Mapping the Terrain of Opportunities, Challenges, and Student Perception** *IEEE Access* [[paper](https://doi.org/10.1109/access.2024.3461874)]
 
@@ -2058,6 +2213,10 @@
 - [2024] **Overview of Artificial Intelligence in Education: A Literature Survey** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2024.v06i02.18487)]
 - [2024] **The key artificial intelligence technologies in early childhood education: a review** *Artificial Intelligence Review* [[paper](https://arxiv.org/abs/2401.05403)]
 
+##### 2022
+
+- [2022] **Analysis of perception, requirement for AI education and AI teaching efficacy for secondary pre-service teacher** *Korean Association For Learner-Centered Curriculum And Instruction* [[paper](https://doi.org/10.22251/jlcci.2022.22.22.1001)]
+
 [⬆ Back to top](#paper-list)
 
 #### Application
@@ -2077,12 +2236,16 @@
 
 ##### 2026
 
+- [2026] **AI-mediated vocabulary learning in tertiary education: a scoping review of technologies, pedagogical approaches, and research gaps** *Frontiers in Education* [[paper](https://doi.org/10.3389/feduc.2026.1913011)]
+- [2026] **Regulatory-Driven Institutional AI Integration Framework for Higher Education** *Education Sciences* [[paper](https://doi.org/10.3390/educsci16122046)]
+- [2026] **Recent Developments in AI-Powered Feedback Generation Systems for K-12 and Higher Education: A Scoping Review** *EdArXiv (OSF Preprints)* [[paper](https://doi.org/10.35542/osf.io/ngrh5)]
 - [2026] **AI Misuse in Education and Academic Integrity Risks: Scoping Review with ☸️SAIMSARA** *SAIMSARA Journal* [[paper](https://doi.org/10.62487/saimsara44361107)]
 - [2026] **Artificial intelligence in radiology education: from AI-supported learning to clinical innovation—a narrative review** *Frontiers in Medicine* [[paper](https://doi.org/10.3389/fmed.2026.2017131)]
 - [2026] **Generative AI Use Among Special Education Teachers in Rural Türkiye: A Descriptive Survey** *International Journal of Instructional Technology and Educational Studies* [[paper](https://doi.org/10.21608/ihites.2026.553637.1389)]
 - [2026] **Generative AI: A New Era in Education** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24224767)]
 - [2026] **A hybrid bibliometric and systematic review of generative AI in engineering education since the advent of ChatGPT** *Discover Education* [[paper](https://doi.org/10.1007/s44217-026-02401-0)]
 - [2026] **Supplementary Data for "A Comprehensive Survey on Generative AI for Educational Resource Generation"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23968196)]
+- [2026] **Scaling Mentoring in Engineering Education With AI Video Avatars** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24590363)]
 - [2026] **AI in Online Education.** *Journal of Advanced Research in Applied Artificial Intelligence and Neural Network* [[paper](https://doi.org/10.24321/3117.4787.202611)]
 - [2026] **AI in Chemistry Education: A Thematic Narrative Review of Opportunities, Limitations, and Equity Gaps (2020–2026)** *IJCER (International Journal of Chemistry Education Research)* [[paper](https://doi.org/10.20885/ijcer.vol10.iss2.art10)]
 - [2026] **Generative AI for Personalized Learning Platforms in Otolaryngology–Head and Neck Surgery Education: Scoping Review** *JMIR Medical Education* [[paper](https://doi.org/10.2196/91785)]
@@ -2112,11 +2275,13 @@
 - [2026] **OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education** [[paper](https://doi.org/10.66558/eisf.2026.1.3)]
 - [2026] **AI-DRIVEN SELF-PACED LEARNING FOR PERSONALIZED EDUCATION** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.1655)]
 - [2026] **Artificial Intelligence in Citizenship and Civic Education: A PRISMA 2020 Systematic Review of Digital Citizenship, AI Literacy and Democratic Engagement** *Asian Journal of Advanced Research and Reports* [[paper](https://doi.org/10.9734/ajarr/2026/v20i61393)]
+- [2026] **A Study on an AI-Assisted Dieline Structural Review Prototype for Package Design Education - Focusing on Structural Error Analysis and 3D Visualization -** *Journal of Cultural Product & Design* [[paper](https://doi.org/10.18555/kicpd.2026.85.015)]
 - [2026] **AI-Driven Assessment and Academic Integrity in Transnational Higher Education: A Review-Based Survey Framework for Practically Implementable Partnerships** *UK-China Teaching, Learning, and Educational Technology (TILE-TEC)* [[paper](https://doi.org/10.1109/tile-tec70450.2026.11682291)]
 - [2026] **Are Psychiatry Faculty Prepared to Guide AI Use? A National Survey** *Academic Psychiatry* [[paper](https://doi.org/10.1007/s40596-026-02352-6)]
 - [2026] **Exploiting isomorphisms: Model-based moral education in an era of ubiquitous AI** *Journal of Moral Education* [[paper](https://doi.org/10.1080/03057240.2026.2661052)]
 - [2026] **A Survey on AI Approaches to Student Feedback Analysis for Personalized Learning** *IEEE International Conference on Computing and Machine Intelligence (ICMI)* [[paper](https://doi.org/10.1109/icmi68585.2026.11539883)]
 - [2026] **A FRAMEWORK FOR CRITICAL AND RESPONSIBLE GENERATIVE AI INTEGRATION IN HIGHER EDUCATION** *INTED proceedings* [[paper](https://doi.org/10.21125/inted.2026.0366)]
+- [2026] **Emerging Trends of Generative AI in Healthcare: A Survey and Future Direction** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/irev9i9-1715132)]
 - [2026] **Development and Initial Validation of the Comprehensive AI Integration Readiness Survey (CAIIRS)** *International Journal of Teaching and Learning in Higher Education* [[paper](https://doi.org/10.7771/1812-9129.1064)]
 - [2026] **Enhancing English Language Education: A Review of the Efficacy of AI-Driven Interactive Activity Design** *Pakistan Social Sciences Review* [[paper](https://doi.org/10.35484/pssr.2026(10-i)04)]
 - [2026] **AI-Driven Education Systems: A Review of Applications, Explainable AI, and Generative Models** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18384855)]
@@ -2148,6 +2313,7 @@
 - [2025] **Working Toward Advanced Architectural Education: Developing an AI-Based Model to Improve Emotional Intelligence in Education** *Buildings* [[paper](https://doi.org/10.3390/buildings15030356)]
 - [2025] **Role of Generative AI and Deep Learning in Higher Education** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5193128)]
 - [2025] **Who is Responsible? The Data, Models, Users or Regulations? A Comprehensive Survey on Responsible Generative AI for a Sustainable Future** *arXiv* [[paper](https://arxiv.org/abs/2502.08650)]
+- [2025] **WHEN AI MEETS EFL: A NEW CHAPTER IN LANGUAGE EDUCATION** *IRASA International Scientific Conference Science, Education, Technology and Innovation (SETI)* [[paper](https://doi.org/10.62982/seti07.nalu.24)]
 
 ##### 2024
 

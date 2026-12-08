@@ -220,70 +220,71 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**1731 papers** across **8 categories**.  
-Sources: **arXiv** 126 (7%).  
+**1888 papers** across **8 categories**.  
+Sources: **arXiv** 204 (11%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| assessment | **295** | 175 | ████████████ |
-| ethics | **250** | 160 | ██████████░░ |
-| adaptive-learning | **219** | 135 | █████████░░░ |
-| learning-analytics | **207** | 97 | ████████░░░░ |
-| intelligent-tutoring | **203** | 122 | ████████░░░░ |
-| teacher-support | **190** | 152 | ████████░░░░ |
-| survey | **185** | 96 | ████████░░░░ |
-| content-generation | **182** | 122 | ███████░░░░░ |
+| assessment | **312** | 173 | ████████████ |
+| ethics | **271** | 168 | ██████████░░ |
+| adaptive-learning | **249** | 155 | ██████████░░ |
+| intelligent-tutoring | **224** | 135 | █████████░░░ |
+| learning-analytics | **220** | 104 | ████████░░░░ |
+| content-generation | **217** | 153 | ████████░░░░ |
+| survey | **200** | 105 | ████████░░░░ |
+| teacher-support | **195** | 154 | ████████░░░░ |
 
 ### By year
 
 | Year | Papers | |
 |------|--------|-|
-| 2023 | 12 | █░░░░░░░░░░░ |
-| 2024 | 238 | ███░░░░░░░░░ |
-| 2025 | 552 | ███████░░░░░ |
-| 2026 | 929 | ████████████ |
+| 2022 | 2 | █░░░░░░░░░░░ |
+| 2023 | 14 | █░░░░░░░░░░░ |
+| 2024 | 248 | ███░░░░░░░░░ |
+| 2025 | 562 | ██████░░░░░░ |
+| 2026 | 1062 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Teacher Support | 190 | 12.7/mo | 80% | 504 |
-| Content Generation | 182 | 10.2/mo | 67% | 227 |
-| Intelligent Tutoring | 203 | 10.2/mo | 60% | 195 |
-| Ethics | 250 | 13.3/mo | 64% | 177 |
-| Adaptive Learning | 219 | 11.2/mo | 62% | 163 |
-| Assessment | 295 | 14.6/mo | 59% | 140 |
-| Survey | 185 | 8.0/mo | 52% | 133 |
-| Learning Analytics | 207 | 8.1/mo | 47% | 126 |
+| Teacher Support | 195 | 12.8/mo | 79% | 476 |
+| Content Generation | 217 | 12.8/mo | 70% | 289 |
+| Intelligent Tutoring | 224 | 11.2/mo | 60% | 197 |
+| Adaptive Learning | 249 | 12.9/mo | 62% | 174 |
+| Ethics | 271 | 14.0/mo | 62% | 164 |
+| Survey | 200 | 8.8/mo | 52% | 151 |
+| Learning Analytics | 220 | 8.7/mo | 47% | 144 |
+| Assessment | 312 | 14.4/mo | 55% | 117 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| benchmark | 30 | 1.23 |
-| evaluation | 290 | 1.2 |
-| framework | 436 | 1.15 |
-| human | 319 | 1.1 |
-| scalable | 96 | 1.08 |
-| analysis | 332 | 1.04 |
-| dataset | 85 | 1.03 |
-| system | 649 | 1.02 |
+| benchmark | 54 | 1.39 |
+| evaluation | 314 | 1.17 |
+| framework | 471 | 1.14 |
+| human | 344 | 1.08 |
+| dataset | 104 | 1.07 |
+| analysis | 351 | 1.04 |
+| autonomous | 27 | 1.03 |
+| model | 566 | 1.02 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 110 |
-| Advances in computational intelligence and robotics book series | 58 |
-| SSRN Electronic Journal | 25 |
+| Zenodo (CERN European Organization for Nuclear Research) | 118 |
+| Advances in computational intelligence and robotics book series | 59 |
+| SSRN Electronic Journal | 26 |
 | Lecture notes in networks and systems | 22 |
 | Lecture notes in computer science | 19 |
+| arXiv | 19 |
 | Communications in computer and information science | 19 |
 | Springer eBooks | 17 |
-| arXiv | 17 |
-| EDULEARN proceedings | 15 |
+| EDULEARN proceedings | 17 |
 | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | 14 |
 
 ### Research gaps (thinnest cells)
@@ -296,7 +297,7 @@ Sources: **arXiv** 126 (7%).
 | `learning-analytics/theory` | 3 |
 | `survey/application` | 3 |
 
-*Generated 2026-11 by `scripts/standard_stats.py`.*
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
