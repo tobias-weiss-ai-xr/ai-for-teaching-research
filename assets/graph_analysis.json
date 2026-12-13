@@ -3,178 +3,178 @@
   {
    "id": "adaptive-learning",
    "name": "Adaptive & Personalized Learning",
-   "count": 249,
+   "count": 247,
    "trajectory": {
     "2023": 2,
     "2024": 21,
-    "2025": 79,
+    "2025": 77,
     "2026": 147
    },
    "momentum": {
     "id": "adaptive-learning",
     "name": "Adaptive Learning",
-    "total": 249,
+    "total": 247,
     "recent": 155,
-    "prior": 73,
-    "growth_pct": 112.3,
-    "recent_share": 0.622,
+    "prior": 71,
+    "growth_pct": 118.3,
+    "recent_share": 0.628,
     "papers_per_month": 12.9,
-    "score": 174.5
+    "score": 181.1
    }
   },
   {
    "id": "assessment",
    "name": "Assessment & Automated Feedback",
-   "count": 312,
+   "count": 311,
    "trajectory": {
     "2023": 2,
     "2024": 43,
-    "2025": 113,
+    "2025": 112,
     "2026": 154
    },
    "momentum": {
     "id": "assessment",
     "name": "Assessment",
-    "total": 312,
+    "total": 311,
     "recent": 173,
-    "prior": 107,
-    "growth_pct": 61.7,
-    "recent_share": 0.554,
+    "prior": 106,
+    "growth_pct": 63.2,
+    "recent_share": 0.556,
     "papers_per_month": 14.4,
-    "score": 117.1
+    "score": 118.8
    }
   },
   {
    "id": "content-generation",
    "name": "Content Generation & Lesson Planning",
-   "count": 217,
+   "count": 216,
    "trajectory": {
     "2023": 1,
     "2024": 15,
-    "2025": 54,
+    "2025": 53,
     "2026": 147
    },
    "momentum": {
     "id": "content-generation",
     "name": "Content Generation",
-    "total": 217,
+    "total": 216,
     "recent": 153,
-    "prior": 48,
-    "growth_pct": 218.8,
-    "recent_share": 0.705,
+    "prior": 47,
+    "growth_pct": 225.5,
+    "recent_share": 0.708,
     "papers_per_month": 12.8,
-    "score": 289.3
+    "score": 296.3
    }
   },
   {
    "id": "ethics",
    "name": "Ethics, Fairness & Privacy",
-   "count": 271,
+   "count": 269,
    "trajectory": {
     "2022": 1,
     "2023": 2,
     "2024": 21,
-    "2025": 100,
-    "2026": 147
+    "2025": 99,
+    "2026": 146
    },
    "momentum": {
     "id": "ethics",
     "name": "Ethics",
-    "total": 271,
-    "recent": 168,
-    "prior": 83,
-    "growth_pct": 102.4,
-    "recent_share": 0.62,
-    "papers_per_month": 14.0,
-    "score": 164.4
+    "total": 269,
+    "recent": 167,
+    "prior": 82,
+    "growth_pct": 103.7,
+    "recent_share": 0.621,
+    "papers_per_month": 13.9,
+    "score": 165.8
    }
   },
   {
    "id": "intelligent-tutoring",
    "name": "Intelligent Tutoring Systems",
-   "count": 224,
+   "count": 223,
    "trajectory": {
     "2024": 34,
-    "2025": 63,
+    "2025": 62,
     "2026": 127
    },
    "momentum": {
     "id": "intelligent-tutoring",
     "name": "Intelligent Tutoring",
-    "total": 224,
+    "total": 223,
     "recent": 135,
-    "prior": 57,
-    "growth_pct": 136.8,
-    "recent_share": 0.603,
+    "prior": 56,
+    "growth_pct": 141.1,
+    "recent_share": 0.605,
     "papers_per_month": 11.2,
-    "score": 197.1
+    "score": 201.6
    }
   },
   {
    "id": "learning-analytics",
    "name": "Learning Analytics & Student Modeling",
-   "count": 220,
+   "count": 219,
    "trajectory": {
     "2023": 4,
     "2024": 62,
     "2025": 57,
-    "2026": 97
+    "2026": 96
    },
    "momentum": {
     "id": "learning-analytics",
     "name": "Learning Analytics",
-    "total": 220,
-    "recent": 104,
+    "total": 219,
+    "recent": 103,
     "prior": 53,
-    "growth_pct": 96.2,
-    "recent_share": 0.473,
-    "papers_per_month": 8.7,
-    "score": 143.5
+    "growth_pct": 94.3,
+    "recent_share": 0.47,
+    "papers_per_month": 8.6,
+    "score": 141.3
    }
   },
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 200,
+   "count": 199,
    "trajectory": {
     "2022": 1,
     "2023": 1,
-    "2024": 44,
+    "2024": 43,
     "2025": 58,
     "2026": 96
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 200,
+    "total": 199,
     "recent": 105,
     "prior": 53,
     "growth_pct": 98.1,
-    "recent_share": 0.525,
+    "recent_share": 0.528,
     "papers_per_month": 8.8,
-    "score": 150.6
+    "score": 150.9
    }
   },
   {
    "id": "teacher-support",
    "name": "Teacher Support & Classroom Analytics",
-   "count": 195,
+   "count": 194,
    "trajectory": {
     "2023": 2,
     "2024": 8,
-    "2025": 38,
+    "2025": 37,
     "2026": 147
    },
    "momentum": {
     "id": "teacher-support",
     "name": "Teacher Support",
-    "total": 195,
+    "total": 194,
     "recent": 154,
-    "prior": 31,
-    "growth_pct": 396.8,
-    "recent_share": 0.79,
+    "prior": 30,
+    "growth_pct": 413.3,
+    "recent_share": 0.794,
     "papers_per_month": 12.8,
-    "score": 475.8
+    "score": 492.7
    }
   }
  ],
@@ -187,12 +187,12 @@
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 953
+   "count": 950
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 827
+   "count": 820
   },
   {
    "id": "theory",
@@ -729,11 +729,6 @@
   [
    "2024-05",
    "survey",
-   "method"
-  ],
-  [
-   "2024-05",
-   "survey",
    "theory"
   ],
   [
@@ -2093,21 +2088,6 @@
   ],
   [
    "2025-03",
-   "adaptive-learning",
-   "method"
-  ],
-  [
-   "2025-03",
-   "adaptive-learning",
-   "method"
-  ],
-  [
-   "2025-03",
-   "assessment",
-   "evaluation"
-  ],
-  [
-   "2025-03",
    "assessment",
    "evaluation"
   ],
@@ -2208,17 +2188,7 @@
   ],
   [
    "2025-03",
-   "intelligent-tutoring",
-   "method"
-  ],
-  [
-   "2025-03",
    "survey",
-   "evaluation"
-  ],
-  [
-   "2025-03",
-   "teacher-support",
    "evaluation"
   ],
   [
@@ -2968,11 +2938,6 @@
   ],
   [
    "2025-07",
-   "ethics",
-   "method"
-  ],
-  [
-   "2025-07",
    "intelligent-tutoring",
    "evaluation"
   ],
@@ -3528,11 +3493,6 @@
   ],
   [
    "2025-10",
-   "content-generation",
-   "method"
-  ],
-  [
-   "2025-10",
    "ethics",
    "evaluation"
   ],
@@ -8859,11 +8819,6 @@
   [
    "2026-10",
    "ethics",
-   "evaluation"
-  ],
-  [
-   "2026-10",
-   "ethics",
    "method"
   ],
   [
@@ -8990,11 +8945,6 @@
    "2026-10",
    "learning-analytics",
    "evaluation"
-  ],
-  [
-   "2026-10",
-   "learning-analytics",
-   "method"
   ],
   [
    "2026-10",
@@ -9709,106 +9659,106 @@
    "keyword": "benchmark",
    "recent": 54,
    "total": 64,
-   "burst_score": 1.39,
-   "recent_share": 0.0471
+   "burst_score": 1.38,
+   "recent_share": 0.0472
   },
   {
    "keyword": "evaluation",
-   "recent": 314,
-   "total": 442,
+   "recent": 313,
+   "total": 440,
    "burst_score": 1.17,
-   "recent_share": 0.2738
+   "recent_share": 0.2734
   },
   {
    "keyword": "framework",
-   "recent": 471,
-   "total": 679,
+   "recent": 469,
+   "total": 674,
    "burst_score": 1.14,
-   "recent_share": 0.4106
+   "recent_share": 0.4096
   },
   {
    "keyword": "human",
-   "recent": 344,
-   "total": 523,
-   "burst_score": 1.08,
-   "recent_share": 0.2999
+   "recent": 343,
+   "total": 518,
+   "burst_score": 1.09,
+   "recent_share": 0.2996
   },
   {
    "keyword": "dataset",
    "recent": 104,
    "total": 160,
    "burst_score": 1.07,
-   "recent_share": 0.0907
+   "recent_share": 0.0908
   },
   {
    "keyword": "analysis",
-   "recent": 351,
-   "total": 557,
-   "burst_score": 1.04,
-   "recent_share": 0.306
+   "recent": 350,
+   "total": 555,
+   "burst_score": 1.03,
+   "recent_share": 0.3057
   },
   {
    "keyword": "autonomous",
    "recent": 27,
    "total": 43,
    "burst_score": 1.03,
-   "recent_share": 0.0235
-  },
-  {
-   "keyword": "model",
-   "recent": 566,
-   "total": 917,
-   "burst_score": 1.02,
-   "recent_share": 0.4935
+   "recent_share": 0.0236
   },
   {
    "keyword": "system",
-   "recent": 690,
-   "total": 1129,
+   "recent": 688,
+   "total": 1121,
    "burst_score": 1.01,
-   "recent_share": 0.6016
+   "recent_share": 0.6009
+  },
+  {
+   "keyword": "model",
+   "recent": 564,
+   "total": 912,
+   "burst_score": 1.01,
+   "recent_share": 0.4926
   },
   {
    "keyword": "scalable",
    "recent": 92,
    "total": 155,
-   "burst_score": 0.98,
-   "recent_share": 0.0802
-  },
-  {
-   "keyword": "learning",
-   "recent": 807,
-   "total": 1379,
-   "burst_score": 0.96,
-   "recent_share": 0.7036
-  },
-  {
-   "keyword": "review",
-   "recent": 284,
-   "total": 489,
-   "burst_score": 0.96,
-   "recent_share": 0.2476
+   "burst_score": 0.97,
+   "recent_share": 0.0803
   },
   {
    "keyword": "novel",
    "recent": 46,
-   "total": 79,
+   "total": 78,
+   "burst_score": 0.97,
+   "recent_share": 0.0402
+  },
+  {
+   "keyword": "learning",
+   "recent": 805,
+   "total": 1369,
    "burst_score": 0.96,
-   "recent_share": 0.0401
+   "recent_share": 0.7031
   },
   {
    "keyword": "method",
    "recent": 357,
-   "total": 621,
+   "total": 619,
    "burst_score": 0.95,
-   "recent_share": 0.3112
+   "recent_share": 0.3118
+  },
+  {
+   "keyword": "review",
+   "recent": 284,
+   "total": 488,
+   "burst_score": 0.95,
+   "recent_share": 0.248
   },
   {
    "keyword": "survey",
    "recent": 178,
-   "total": 314,
-   "burst_score": 0.93,
-   "recent_share": 0.1552
+   "total": 312,
+   "burst_score": 0.94,
+   "recent_share": 0.1555
   }
  ]
 }
