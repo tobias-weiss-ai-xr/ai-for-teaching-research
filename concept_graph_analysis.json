@@ -1,0 +1,589 @@
+{
+  "stats": {
+    "nodes": 35,
+    "edges": 345,
+    "components": 1,
+    "communities": 1,
+    "modularity": -556.5468
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "term": "privacy",
+      "kind": "curated",
+      "df": 464,
+      "degree": 33,
+      "weighted_degree": 1941,
+      "degree_centrality": 0.9706,
+      "pagerank": 0.093248,
+      "betweenness": 34.5498,
+      "clustering": 0.589
+    },
+    {
+      "id": 0,
+      "term": "engagement",
+      "kind": "curated",
+      "df": 484,
+      "degree": 33,
+      "weighted_degree": 1623,
+      "degree_centrality": 0.9706,
+      "pagerank": 0.086089,
+      "betweenness": 34.5498,
+      "clustering": 0.589
+    },
+    {
+      "id": 2,
+      "term": "bias",
+      "kind": "curated",
+      "df": 352,
+      "degree": 32,
+      "weighted_degree": 1486,
+      "degree_centrality": 0.9412,
+      "pagerank": 0.072013,
+      "betweenness": 21.8832,
+      "clustering": 0.623
+    },
+    {
+      "id": 3,
+      "term": "personalized learning",
+      "kind": "curated",
+      "df": 325,
+      "degree": 30,
+      "weighted_degree": 1172,
+      "degree_centrality": 0.8824,
+      "pagerank": 0.060709,
+      "betweenness": 14.6058,
+      "clustering": 0.6759
+    },
+    {
+      "id": 4,
+      "term": "adaptive learning",
+      "kind": "curated",
+      "df": 317,
+      "degree": 31,
+      "weighted_degree": 1118,
+      "degree_centrality": 0.9118,
+      "pagerank": 0.058332,
+      "betweenness": 19.0229,
+      "clustering": 0.6452
+    },
+    {
+      "id": 5,
+      "term": "ethics",
+      "kind": "curated",
+      "df": 313,
+      "degree": 27,
+      "weighted_degree": 1230,
+      "degree_centrality": 0.7941,
+      "pagerank": 0.057461,
+      "betweenness": 8.7831,
+      "clustering": 0.7436
+    },
+    {
+      "id": 8,
+      "term": "fairness",
+      "kind": "curated",
+      "df": 293,
+      "degree": 25,
+      "weighted_degree": 1206,
+      "degree_centrality": 0.7353,
+      "pagerank": 0.056438,
+      "betweenness": 6.5428,
+      "clustering": 0.7767
+    },
+    {
+      "id": 7,
+      "term": "intelligent tutoring",
+      "kind": "curated",
+      "df": 295,
+      "degree": 31,
+      "weighted_degree": 994,
+      "degree_centrality": 0.9118,
+      "pagerank": 0.052981,
+      "betweenness": 17.2736,
+      "clustering": 0.6516
+    },
+    {
+      "id": 9,
+      "term": "Ethics, Fairness & Privacy",
+      "kind": "taxonomy",
+      "df": 269,
+      "degree": 17,
+      "weighted_degree": 1060,
+      "degree_centrality": 0.5,
+      "pagerank": 0.048727,
+      "betweenness": 0.58,
+      "clustering": 0.9338
+    },
+    {
+      "id": 10,
+      "term": "learning analytics",
+      "kind": "curated",
+      "df": 253,
+      "degree": 31,
+      "weighted_degree": 755,
+      "degree_centrality": 0.9118,
+      "pagerank": 0.043166,
+      "betweenness": 17.2736,
+      "clustering": 0.6516
+    },
+    {
+      "id": 6,
+      "term": "Assessment & Automated Feedback",
+      "kind": "taxonomy",
+      "df": 311,
+      "degree": 21,
+      "weighted_degree": 606,
+      "degree_centrality": 0.6176,
+      "pagerank": 0.035064,
+      "betweenness": 5.5367,
+      "clustering": 0.7619
+    },
+    {
+      "id": 12,
+      "term": "Intelligent Tutoring Systems",
+      "kind": "taxonomy",
+      "df": 223,
+      "degree": 20,
+      "weighted_degree": 487,
+      "degree_centrality": 0.5882,
+      "pagerank": 0.028339,
+      "betweenness": 3.6524,
+      "clustering": 0.7895
+    },
+    {
+      "id": 11,
+      "term": "Adaptive & Personalized Learning",
+      "kind": "taxonomy",
+      "df": 247,
+      "degree": 18,
+      "weighted_degree": 493,
+      "degree_centrality": 0.5294,
+      "pagerank": 0.027096,
+      "betweenness": 1.6303,
+      "clustering": 0.8693
+    },
+    {
+      "id": 17,
+      "term": "automated grading",
+      "kind": "curated",
+      "df": 133,
+      "degree": 20,
+      "weighted_degree": 408,
+      "degree_centrality": 0.5882,
+      "pagerank": 0.024435,
+      "betweenness": 4.5287,
+      "clustering": 0.7789
+    },
+    {
+      "id": 16,
+      "term": "Teacher Support & Classroom Analytics",
+      "kind": "taxonomy",
+      "df": 194,
+      "degree": 20,
+      "weighted_degree": 341,
+      "degree_centrality": 0.5882,
+      "pagerank": 0.023198,
+      "betweenness": 7.8743,
+      "clustering": 0.7684
+    },
+    {
+      "id": 14,
+      "term": "Content Generation & Lesson Planning",
+      "kind": "taxonomy",
+      "df": 216,
+      "degree": 15,
+      "weighted_degree": 356,
+      "degree_centrality": 0.4412,
+      "pagerank": 0.02255,
+      "betweenness": 0.4909,
+      "clustering": 0.9429
+    },
+    {
+      "id": 13,
+      "term": "Learning Analytics & Student Modeling",
+      "kind": "taxonomy",
+      "df": 219,
+      "degree": 15,
+      "weighted_degree": 302,
+      "degree_centrality": 0.4412,
+      "pagerank": 0.022272,
+      "betweenness": 33.4545,
+      "clustering": 0.819
+    },
+    {
+      "id": 20,
+      "term": "motivation",
+      "kind": "curated",
+      "df": 95,
+      "degree": 24,
+      "weighted_degree": 345,
+      "degree_centrality": 0.7059,
+      "pagerank": 0.020736,
+      "betweenness": 4.9399,
+      "clustering": 0.8043
+    },
+    {
+      "id": 18,
+      "term": "content generation",
+      "kind": "curated",
+      "df": 113,
+      "degree": 22,
+      "weighted_degree": 309,
+      "degree_centrality": 0.6471,
+      "pagerank": 0.019833,
+      "betweenness": 3.1241,
+      "clustering": 0.8268
+    },
+    {
+      "id": 19,
+      "term": "lesson planning",
+      "kind": "curated",
+      "df": 97,
+      "degree": 17,
+      "weighted_degree": 258,
+      "degree_centrality": 0.5,
+      "pagerank": 0.01754,
+      "betweenness": 1.1941,
+      "clustering": 0.8897
+    },
+    {
+      "id": 21,
+      "term": "explainability",
+      "kind": "curated",
+      "df": 62,
+      "degree": 24,
+      "weighted_degree": 278,
+      "degree_centrality": 0.7059,
+      "pagerank": 0.016678,
+      "betweenness": 5.5724,
+      "clustering": 0.7935
+    },
+    {
+      "id": 23,
+      "term": "formative assessment",
+      "kind": "curated",
+      "df": 50,
+      "degree": 27,
+      "weighted_degree": 185,
+      "degree_centrality": 0.7941,
+      "pagerank": 0.014521,
+      "betweenness": 12.3621,
+      "clustering": 0.7009
+    },
+    {
+      "id": 15,
+      "term": "Surveys & Reviews",
+      "kind": "taxonomy",
+      "df": 199,
+      "degree": 15,
+      "weighted_degree": 200,
+      "degree_centrality": 0.4412,
+      "pagerank": 0.013327,
+      "betweenness": 0.6123,
+      "clustering": 0.9238
+    },
+    {
+      "id": 22,
+      "term": "automated feedback",
+      "kind": "curated",
+      "df": 61,
+      "degree": 21,
+      "weighted_degree": 179,
+      "degree_centrality": 0.6176,
+      "pagerank": 0.012902,
+      "betweenness": 2.6839,
+      "clustering": 0.8381
+    },
+    {
+      "id": 24,
+      "term": "scaffolding",
+      "kind": "curated",
+      "df": 37,
+      "degree": 23,
+      "weighted_degree": 118,
+      "degree_centrality": 0.6765,
+      "pagerank": 0.010171,
+      "betweenness": 3.9606,
+      "clustering": 0.83
+    },
+    {
+      "id": 25,
+      "term": "AI tutor",
+      "kind": "curated",
+      "df": 34,
+      "degree": 15,
+      "weighted_degree": 93,
+      "degree_centrality": 0.4412,
+      "pagerank": 0.008701,
+      "betweenness": 0.5869,
+      "clustering": 0.9143
+    },
+    {
+      "id": 27,
+      "term": "educational AI",
+      "kind": "curated",
+      "df": 18,
+      "degree": 16,
+      "weighted_degree": 83,
+      "degree_centrality": 0.4706,
+      "pagerank": 0.007921,
+      "betweenness": 0.645,
+      "clustering": 0.9167
+    },
+    {
+      "id": 26,
+      "term": "knowledge tracing",
+      "kind": "curated",
+      "df": 23,
+      "degree": 11,
+      "weighted_degree": 65,
+      "degree_centrality": 0.3235,
+      "pagerank": 0.007326,
+      "betweenness": 0.3413,
+      "clustering": 0.9455
+    },
+    {
+      "id": 28,
+      "term": "teacher support",
+      "kind": "curated",
+      "df": 12,
+      "degree": 12,
+      "weighted_degree": 43,
+      "degree_centrality": 0.3529,
+      "pagerank": 0.006421,
+      "betweenness": 0.2676,
+      "clustering": 0.9394
+    },
+    {
+      "id": 29,
+      "term": "human-AI collaboration",
+      "kind": "curated",
+      "df": 12,
+      "degree": 13,
+      "weighted_degree": 36,
+      "degree_centrality": 0.3824,
+      "pagerank": 0.00604,
+      "betweenness": 0.4217,
+      "clustering": 0.9231
+    },
+    {
+      "id": 30,
+      "term": "feedback loop",
+      "kind": "curated",
+      "df": 9,
+      "degree": 10,
+      "weighted_degree": 34,
+      "degree_centrality": 0.2941,
+      "pagerank": 0.005897,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 31,
+      "term": "mastery learning",
+      "kind": "curated",
+      "df": 7,
+      "degree": 10,
+      "weighted_degree": 24,
+      "degree_centrality": 0.2941,
+      "pagerank": 0.005403,
+      "betweenness": 0.0556,
+      "clustering": 0.9778
+    },
+    {
+      "id": 32,
+      "term": "summative assessment",
+      "kind": "curated",
+      "df": 6,
+      "degree": 7,
+      "weighted_degree": 20,
+      "degree_centrality": 0.2059,
+      "pagerank": 0.005261,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 33,
+      "term": "classroom analytics",
+      "kind": "curated",
+      "df": 5,
+      "degree": 3,
+      "weighted_degree": 10,
+      "degree_centrality": 0.0882,
+      "pagerank": 0.004792,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 34,
+      "term": "student model",
+      "kind": "curated",
+      "df": 2,
+      "degree": 1,
+      "weighted_degree": 2,
+      "degree_centrality": 0.0294,
+      "pagerank": 0.004411,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    }
+  ],
+  "communities": [
+    {
+      "size": 35,
+      "members": [
+        "AI tutor",
+        "Adaptive & Personalized Learning",
+        "Assessment & Automated Feedback",
+        "Content Generation & Lesson Planning",
+        "Ethics, Fairness & Privacy",
+        "Intelligent Tutoring Systems",
+        "Learning Analytics & Student Modeling",
+        "Surveys & Reviews",
+        "Teacher Support & Classroom Analytics",
+        "adaptive learning",
+        "automated feedback",
+        "automated grading",
+        "bias",
+        "classroom analytics",
+        "content generation",
+        "educational AI",
+        "engagement",
+        "ethics",
+        "explainability",
+        "fairness",
+        "feedback loop",
+        "formative assessment",
+        "human-AI collaboration",
+        "intelligent tutoring",
+        "knowledge tracing",
+        "learning analytics",
+        "lesson planning",
+        "mastery learning",
+        "motivation",
+        "personalized learning",
+        "privacy",
+        "scaffolding",
+        "student model",
+        "summative assessment",
+        "teacher support"
+      ]
+    }
+  ],
+  "top_hubs": [
+    "privacy",
+    "engagement",
+    "bias",
+    "personalized learning",
+    "adaptive learning",
+    "ethics",
+    "fairness",
+    "intelligent tutoring",
+    "Ethics, Fairness & Privacy",
+    "learning analytics"
+  ],
+  "bridge_nodes": [
+    "privacy",
+    "engagement",
+    "Learning Analytics & Student Modeling",
+    "bias",
+    "adaptive learning",
+    "intelligent tutoring",
+    "learning analytics",
+    "personalized learning",
+    "formative assessment",
+    "ethics"
+  ],
+  "bridge_edges": [
+    {
+      "source": "Learning Analytics & Student Modeling",
+      "target": "student model",
+      "weight": 2,
+      "edge_betweenness": 34.0
+    },
+    {
+      "source": "engagement",
+      "target": "classroom analytics",
+      "weight": 3,
+      "edge_betweenness": 13.6667
+    },
+    {
+      "source": "privacy",
+      "target": "classroom analytics",
+      "weight": 2,
+      "edge_betweenness": 13.6667
+    },
+    {
+      "source": "Teacher Support & Classroom Analytics",
+      "target": "classroom analytics",
+      "weight": 5,
+      "edge_betweenness": 6.6667
+    },
+    {
+      "source": "engagement",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 71,
+      "edge_betweenness": 6.5919
+    },
+    {
+      "source": "privacy",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 12,
+      "edge_betweenness": 6.5919
+    },
+    {
+      "source": "engagement",
+      "target": "summative assessment",
+      "weight": 2,
+      "edge_betweenness": 6.1095
+    },
+    {
+      "source": "privacy",
+      "target": "summative assessment",
+      "weight": 2,
+      "edge_betweenness": 6.1095
+    },
+    {
+      "source": "bias",
+      "target": "summative assessment",
+      "weight": 2,
+      "edge_betweenness": 5.6095
+    },
+    {
+      "source": "bias",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 8,
+      "edge_betweenness": 5.5919
+    },
+    {
+      "source": "adaptive learning",
+      "target": "summative assessment",
+      "weight": 2,
+      "edge_betweenness": 5.4095
+    },
+    {
+      "source": "adaptive learning",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 18,
+      "edge_betweenness": 5.3419
+    },
+    {
+      "source": "learning analytics",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 129,
+      "edge_betweenness": 5.1919
+    },
+    {
+      "source": "intelligent tutoring",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 5,
+      "edge_betweenness": 5.1919
+    },
+    {
+      "source": "personalized learning",
+      "target": "Learning Analytics & Student Modeling",
+      "weight": 23,
+      "edge_betweenness": 4.9419
+    }
+  ]
+}

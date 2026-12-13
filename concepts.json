@@ -1,0 +1,654 @@
+{
+  "count": 35,
+  "concepts": [
+    {
+      "term": "engagement",
+      "kind": "curated",
+      "seed": true,
+      "df": 484,
+      "match": {
+        "type": "text",
+        "forms": [
+          "engagement"
+        ]
+      },
+      "papers": 484,
+      "top_cells": [
+        "learning-analytics/evaluation",
+        "adaptive-learning/evaluation",
+        "teacher-support/evaluation",
+        "intelligent-tutoring/evaluation"
+      ]
+    },
+    {
+      "term": "privacy",
+      "kind": "curated",
+      "seed": true,
+      "df": 464,
+      "match": {
+        "type": "text",
+        "forms": [
+          "privacy"
+        ]
+      },
+      "papers": 464,
+      "top_cells": [
+        "ethics/method",
+        "ethics/evaluation",
+        "assessment/evaluation",
+        "assessment/method"
+      ]
+    },
+    {
+      "term": "bias",
+      "kind": "curated",
+      "seed": true,
+      "df": 352,
+      "match": {
+        "type": "text",
+        "forms": [
+          "bias"
+        ]
+      },
+      "papers": 352,
+      "top_cells": [
+        "ethics/method",
+        "assessment/evaluation",
+        "ethics/evaluation",
+        "assessment/method"
+      ]
+    },
+    {
+      "term": "personalized learning",
+      "kind": "curated",
+      "seed": true,
+      "df": 325,
+      "match": {
+        "type": "text",
+        "forms": [
+          "personalized learning"
+        ]
+      },
+      "papers": 325,
+      "top_cells": [
+        "adaptive-learning/method",
+        "adaptive-learning/evaluation",
+        "intelligent-tutoring/method",
+        "assessment/evaluation"
+      ]
+    },
+    {
+      "term": "adaptive learning",
+      "kind": "curated",
+      "seed": true,
+      "df": 317,
+      "match": {
+        "type": "text",
+        "forms": [
+          "adaptive learning"
+        ]
+      },
+      "papers": 317,
+      "top_cells": [
+        "adaptive-learning/evaluation",
+        "adaptive-learning/method",
+        "intelligent-tutoring/evaluation",
+        "intelligent-tutoring/method"
+      ]
+    },
+    {
+      "term": "ethics",
+      "kind": "curated",
+      "seed": true,
+      "df": 313,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ethics"
+        ]
+      },
+      "papers": 313,
+      "top_cells": [
+        "ethics/method",
+        "ethics/evaluation",
+        "survey/method",
+        "ethics/theory"
+      ]
+    },
+    {
+      "term": "Assessment & Automated Feedback",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 311,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "assessment"
+      },
+      "top_cells": [
+        "assessment/evaluation",
+        "assessment/method",
+        "assessment/application",
+        "assessment/theory"
+      ],
+      "papers": 311
+    },
+    {
+      "term": "intelligent tutoring",
+      "kind": "curated",
+      "seed": true,
+      "df": 295,
+      "match": {
+        "type": "text",
+        "forms": [
+          "intelligent tutoring"
+        ]
+      },
+      "papers": 295,
+      "top_cells": [
+        "intelligent-tutoring/method",
+        "intelligent-tutoring/evaluation",
+        "assessment/method",
+        "adaptive-learning/method"
+      ]
+    },
+    {
+      "term": "fairness",
+      "kind": "curated",
+      "seed": true,
+      "df": 293,
+      "match": {
+        "type": "text",
+        "forms": [
+          "fairness"
+        ]
+      },
+      "papers": 293,
+      "top_cells": [
+        "ethics/method",
+        "ethics/evaluation",
+        "assessment/evaluation",
+        "ethics/theory"
+      ]
+    },
+    {
+      "term": "Ethics, Fairness & Privacy",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 269,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "ethics"
+      },
+      "top_cells": [
+        "ethics/method",
+        "ethics/evaluation",
+        "ethics/theory",
+        "ethics/application"
+      ],
+      "papers": 269
+    },
+    {
+      "term": "learning analytics",
+      "kind": "curated",
+      "seed": true,
+      "df": 253,
+      "match": {
+        "type": "text",
+        "forms": [
+          "learning analytics"
+        ]
+      },
+      "papers": 253,
+      "top_cells": [
+        "learning-analytics/evaluation",
+        "learning-analytics/method",
+        "teacher-support/evaluation",
+        "teacher-support/method"
+      ]
+    },
+    {
+      "term": "Adaptive & Personalized Learning",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 247,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "adaptive-learning"
+      },
+      "top_cells": [
+        "adaptive-learning/evaluation",
+        "adaptive-learning/method",
+        "adaptive-learning/application",
+        "adaptive-learning/theory"
+      ],
+      "papers": 247
+    },
+    {
+      "term": "Intelligent Tutoring Systems",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 223,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "intelligent-tutoring"
+      },
+      "top_cells": [
+        "intelligent-tutoring/evaluation",
+        "intelligent-tutoring/method",
+        "intelligent-tutoring/application"
+      ],
+      "papers": 223
+    },
+    {
+      "term": "Learning Analytics & Student Modeling",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 219,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "learning-analytics"
+      },
+      "top_cells": [
+        "learning-analytics/evaluation",
+        "learning-analytics/method",
+        "learning-analytics/application",
+        "learning-analytics/theory"
+      ],
+      "papers": 219
+    },
+    {
+      "term": "Content Generation & Lesson Planning",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 216,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "content-generation"
+      },
+      "top_cells": [
+        "content-generation/evaluation",
+        "content-generation/method",
+        "content-generation/theory",
+        "content-generation/application"
+      ],
+      "papers": 216
+    },
+    {
+      "term": "Surveys & Reviews",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 199,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "survey"
+      },
+      "top_cells": [
+        "survey/evaluation",
+        "survey/method",
+        "survey/theory",
+        "survey/application"
+      ],
+      "papers": 199
+    },
+    {
+      "term": "Teacher Support & Classroom Analytics",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 194,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "teacher-support"
+      },
+      "top_cells": [
+        "teacher-support/evaluation",
+        "teacher-support/method",
+        "teacher-support/application",
+        "teacher-support/theory"
+      ],
+      "papers": 194
+    },
+    {
+      "term": "automated grading",
+      "kind": "curated",
+      "seed": true,
+      "df": 133,
+      "match": {
+        "type": "text",
+        "forms": [
+          "automated grading"
+        ]
+      },
+      "papers": 133,
+      "top_cells": [
+        "assessment/evaluation",
+        "assessment/method",
+        "teacher-support/evaluation",
+        "ethics/method"
+      ]
+    },
+    {
+      "term": "content generation",
+      "kind": "curated",
+      "seed": true,
+      "df": 113,
+      "match": {
+        "type": "text",
+        "forms": [
+          "content generation"
+        ]
+      },
+      "papers": 113,
+      "top_cells": [
+        "content-generation/method",
+        "content-generation/evaluation",
+        "intelligent-tutoring/evaluation",
+        "ethics/method"
+      ]
+    },
+    {
+      "term": "lesson planning",
+      "kind": "curated",
+      "seed": true,
+      "df": 97,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lesson planning"
+        ]
+      },
+      "papers": 97,
+      "top_cells": [
+        "content-generation/method",
+        "content-generation/evaluation",
+        "teacher-support/evaluation",
+        "content-generation/theory"
+      ]
+    },
+    {
+      "term": "motivation",
+      "kind": "curated",
+      "seed": true,
+      "df": 95,
+      "match": {
+        "type": "text",
+        "forms": [
+          "motivation"
+        ]
+      },
+      "papers": 95,
+      "top_cells": [
+        "adaptive-learning/evaluation",
+        "adaptive-learning/method",
+        "learning-analytics/evaluation",
+        "intelligent-tutoring/evaluation"
+      ]
+    },
+    {
+      "term": "explainability",
+      "kind": "curated",
+      "seed": true,
+      "df": 62,
+      "match": {
+        "type": "text",
+        "forms": [
+          "explainability"
+        ]
+      },
+      "papers": 62,
+      "top_cells": [
+        "ethics/method",
+        "ethics/evaluation",
+        "assessment/evaluation",
+        "adaptive-learning/evaluation"
+      ]
+    },
+    {
+      "term": "automated feedback",
+      "kind": "curated",
+      "seed": true,
+      "df": 61,
+      "match": {
+        "type": "text",
+        "forms": [
+          "automated feedback"
+        ]
+      },
+      "papers": 61,
+      "top_cells": [
+        "assessment/evaluation",
+        "assessment/method",
+        "teacher-support/evaluation",
+        "ethics/evaluation"
+      ]
+    },
+    {
+      "term": "formative assessment",
+      "kind": "curated",
+      "seed": true,
+      "df": 50,
+      "match": {
+        "type": "text",
+        "forms": [
+          "formative assessment"
+        ]
+      },
+      "papers": 50,
+      "top_cells": [
+        "assessment/evaluation",
+        "assessment/method",
+        "teacher-support/method",
+        "content-generation/evaluation"
+      ]
+    },
+    {
+      "term": "scaffolding",
+      "kind": "curated",
+      "seed": true,
+      "df": 37,
+      "match": {
+        "type": "text",
+        "forms": [
+          "scaffolding"
+        ]
+      },
+      "papers": 37,
+      "top_cells": [
+        "teacher-support/evaluation",
+        "assessment/evaluation",
+        "content-generation/method",
+        "intelligent-tutoring/method"
+      ]
+    },
+    {
+      "term": "AI tutor",
+      "kind": "curated",
+      "seed": true,
+      "df": 34,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ai tutor"
+        ]
+      },
+      "papers": 34,
+      "top_cells": [
+        "intelligent-tutoring/evaluation",
+        "intelligent-tutoring/method",
+        "adaptive-learning/evaluation",
+        "intelligent-tutoring/application"
+      ]
+    },
+    {
+      "term": "knowledge tracing",
+      "kind": "curated",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "knowledge tracing"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "intelligent-tutoring/evaluation",
+        "adaptive-learning/evaluation",
+        "adaptive-learning/method",
+        "intelligent-tutoring/method"
+      ]
+    },
+    {
+      "term": "educational AI",
+      "kind": "curated",
+      "seed": true,
+      "df": 18,
+      "match": {
+        "type": "text",
+        "forms": [
+          "educational ai"
+        ]
+      },
+      "papers": 18,
+      "top_cells": [
+        "ethics/method",
+        "intelligent-tutoring/method",
+        "adaptive-learning/evaluation",
+        "assessment/method"
+      ]
+    },
+    {
+      "term": "teacher support",
+      "kind": "curated",
+      "seed": true,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "teacher support"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "teacher-support/method",
+        "teacher-support/evaluation",
+        "content-generation/method",
+        "ethics/method"
+      ]
+    },
+    {
+      "term": "human-AI collaboration",
+      "kind": "curated",
+      "seed": true,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "human-ai collaboration"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "intelligent-tutoring/evaluation",
+        "teacher-support/method",
+        "teacher-support/evaluation",
+        "content-generation/method"
+      ]
+    },
+    {
+      "term": "feedback loop",
+      "kind": "curated",
+      "seed": true,
+      "df": 9,
+      "match": {
+        "type": "text",
+        "forms": [
+          "feedback loop"
+        ]
+      },
+      "papers": 9,
+      "top_cells": [
+        "assessment/evaluation",
+        "intelligent-tutoring/evaluation",
+        "assessment/method",
+        "content-generation/method"
+      ]
+    },
+    {
+      "term": "mastery learning",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mastery learning"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "assessment/evaluation",
+        "intelligent-tutoring/method",
+        "intelligent-tutoring/evaluation",
+        "content-generation/evaluation"
+      ]
+    },
+    {
+      "term": "summative assessment",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "summative assessment"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "assessment/method",
+        "assessment/evaluation"
+      ]
+    },
+    {
+      "term": "classroom analytics",
+      "kind": "curated",
+      "seed": true,
+      "df": 5,
+      "match": {
+        "type": "text",
+        "forms": [
+          "classroom analytics"
+        ]
+      },
+      "papers": 5,
+      "top_cells": [
+        "teacher-support/evaluation",
+        "teacher-support/method"
+      ]
+    },
+    {
+      "term": "student model",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "student model"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "learning-analytics/method"
+      ]
+    }
+  ]
+}
