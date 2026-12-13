@@ -1,0 +1,598 @@
+{
+  "metadata": {
+    "total_papers": 1878,
+    "generated_date": "2026-12",
+    "taxonomy": {
+      "categories": 8,
+      "subcategories": 4,
+      "total_cells": 32,
+      "filled_cells": 31,
+      "saturation": 96.9,
+      "empty_cells": 1
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "adaptive-learning": 247,
+    "assessment": 311,
+    "content-generation": 216,
+    "ethics": 269,
+    "intelligent-tutoring": 223,
+    "learning-analytics": 219,
+    "survey": 199,
+    "teacher-support": 194
+  },
+  "by_subcategory": {
+    "application": 47,
+    "evaluation": 950,
+    "method": 820,
+    "theory": 61
+  },
+  "by_year": {
+    "2022": 2,
+    "2023": 14,
+    "2024": 247,
+    "2025": 555,
+    "2026": 1060
+  },
+  "by_cell": {
+    "assessment/evaluation": 206,
+    "ethics/method": 164,
+    "learning-analytics/evaluation": 130,
+    "adaptive-learning/evaluation": 121,
+    "intelligent-tutoring/evaluation": 112,
+    "intelligent-tutoring/method": 108,
+    "content-generation/evaluation": 107,
+    "adaptive-learning/method": 104,
+    "content-generation/method": 102,
+    "teacher-support/evaluation": 102,
+    "assessment/method": 99,
+    "survey/evaluation": 90,
+    "survey/method": 88,
+    "ethics/evaluation": 82,
+    "learning-analytics/method": 81,
+    "teacher-support/method": 74,
+    "ethics/theory": 18,
+    "survey/theory": 18,
+    "adaptive-learning/application": 14,
+    "teacher-support/application": 11,
+    "adaptive-learning/theory": 8,
+    "teacher-support/theory": 7,
+    "content-generation/theory": 5,
+    "learning-analytics/application": 5,
+    "ethics/application": 5,
+    "assessment/application": 4,
+    "intelligent-tutoring/application": 3,
+    "learning-analytics/theory": 3,
+    "survey/application": 3,
+    "content-generation/application": 2,
+    "assessment/theory": 2
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "benchmark",
+      "papers": 54
+    },
+    {
+      "keyword": "evaluation",
+      "papers": 313
+    },
+    {
+      "keyword": "framework",
+      "papers": 469
+    },
+    {
+      "keyword": "human",
+      "papers": 343
+    },
+    {
+      "keyword": "dataset",
+      "papers": 104
+    },
+    {
+      "keyword": "analysis",
+      "papers": 350
+    },
+    {
+      "keyword": "autonomous",
+      "papers": 27
+    },
+    {
+      "keyword": "system",
+      "papers": 688
+    },
+    {
+      "keyword": "model",
+      "papers": 564
+    },
+    {
+      "keyword": "scalable",
+      "papers": 92
+    }
+  ],
+  "momentum": [
+    {
+      "id": "teacher-support",
+      "name": "Teacher Support",
+      "total": 194,
+      "recent": 154,
+      "prior": 30,
+      "growth_pct": 413.3,
+      "recent_share": 0.794,
+      "papers_per_month": 12.8,
+      "score": 492.7
+    },
+    {
+      "id": "content-generation",
+      "name": "Content Generation",
+      "total": 216,
+      "recent": 153,
+      "prior": 47,
+      "growth_pct": 225.5,
+      "recent_share": 0.708,
+      "papers_per_month": 12.8,
+      "score": 296.3
+    },
+    {
+      "id": "intelligent-tutoring",
+      "name": "Intelligent Tutoring",
+      "total": 223,
+      "recent": 135,
+      "prior": 56,
+      "growth_pct": 141.1,
+      "recent_share": 0.605,
+      "papers_per_month": 11.2,
+      "score": 201.6
+    },
+    {
+      "id": "adaptive-learning",
+      "name": "Adaptive Learning",
+      "total": 247,
+      "recent": 155,
+      "prior": 71,
+      "growth_pct": 118.3,
+      "recent_share": 0.628,
+      "papers_per_month": 12.9,
+      "score": 181.1
+    },
+    {
+      "id": "ethics",
+      "name": "Ethics",
+      "total": 269,
+      "recent": 167,
+      "prior": 82,
+      "growth_pct": 103.7,
+      "recent_share": 0.621,
+      "papers_per_month": 13.9,
+      "score": 165.8
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 199,
+      "recent": 105,
+      "prior": 53,
+      "growth_pct": 98.1,
+      "recent_share": 0.528,
+      "papers_per_month": 8.8,
+      "score": 150.9
+    },
+    {
+      "id": "learning-analytics",
+      "name": "Learning Analytics",
+      "total": 219,
+      "recent": 103,
+      "prior": 53,
+      "growth_pct": 94.3,
+      "recent_share": 0.47,
+      "papers_per_month": 8.6,
+      "score": 141.3
+    },
+    {
+      "id": "assessment",
+      "name": "Assessment",
+      "total": 311,
+      "recent": 173,
+      "prior": 106,
+      "growth_pct": 63.2,
+      "recent_share": 0.556,
+      "papers_per_month": 14.4,
+      "score": 118.8
+    }
+  ],
+  "category_trajectory": {
+    "adaptive-learning": {
+      "2023": 2,
+      "2024": 21,
+      "2025": 77,
+      "2026": 147
+    },
+    "assessment": {
+      "2023": 2,
+      "2024": 43,
+      "2025": 112,
+      "2026": 154
+    },
+    "content-generation": {
+      "2023": 1,
+      "2024": 15,
+      "2025": 53,
+      "2026": 147
+    },
+    "ethics": {
+      "2022": 1,
+      "2023": 2,
+      "2024": 21,
+      "2025": 99,
+      "2026": 146
+    },
+    "intelligent-tutoring": {
+      "2024": 34,
+      "2025": 62,
+      "2026": 127
+    },
+    "learning-analytics": {
+      "2023": 4,
+      "2024": 62,
+      "2025": 57,
+      "2026": 96
+    },
+    "survey": {
+      "2022": 1,
+      "2023": 1,
+      "2024": 43,
+      "2025": 58,
+      "2026": 96
+    },
+    "teacher-support": {
+      "2023": 2,
+      "2024": 8,
+      "2025": 37,
+      "2026": 147
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "benchmark",
+      "recent": 54,
+      "total": 64,
+      "burst_score": 1.38,
+      "recent_share": 0.0472
+    },
+    {
+      "keyword": "evaluation",
+      "recent": 313,
+      "total": 440,
+      "burst_score": 1.17,
+      "recent_share": 0.2734
+    },
+    {
+      "keyword": "framework",
+      "recent": 469,
+      "total": 674,
+      "burst_score": 1.14,
+      "recent_share": 0.4096
+    },
+    {
+      "keyword": "human",
+      "recent": 343,
+      "total": 518,
+      "burst_score": 1.09,
+      "recent_share": 0.2996
+    },
+    {
+      "keyword": "dataset",
+      "recent": 104,
+      "total": 160,
+      "burst_score": 1.07,
+      "recent_share": 0.0908
+    },
+    {
+      "keyword": "analysis",
+      "recent": 350,
+      "total": 555,
+      "burst_score": 1.03,
+      "recent_share": 0.3057
+    },
+    {
+      "keyword": "autonomous",
+      "recent": 27,
+      "total": 43,
+      "burst_score": 1.03,
+      "recent_share": 0.0236
+    },
+    {
+      "keyword": "system",
+      "recent": 688,
+      "total": 1121,
+      "burst_score": 1.01,
+      "recent_share": 0.6009
+    },
+    {
+      "keyword": "model",
+      "recent": 564,
+      "total": 912,
+      "burst_score": 1.01,
+      "recent_share": 0.4926
+    },
+    {
+      "keyword": "scalable",
+      "recent": 92,
+      "total": 155,
+      "burst_score": 0.97,
+      "recent_share": 0.0803
+    },
+    {
+      "keyword": "novel",
+      "recent": 46,
+      "total": 78,
+      "burst_score": 0.97,
+      "recent_share": 0.0402
+    },
+    {
+      "keyword": "learning",
+      "recent": 805,
+      "total": 1369,
+      "burst_score": 0.96,
+      "recent_share": 0.7031
+    },
+    {
+      "keyword": "method",
+      "recent": 357,
+      "total": 619,
+      "burst_score": 0.95,
+      "recent_share": 0.3118
+    },
+    {
+      "keyword": "review",
+      "recent": 284,
+      "total": 488,
+      "burst_score": 0.95,
+      "recent_share": 0.248
+    },
+    {
+      "keyword": "survey",
+      "recent": 178,
+      "total": 312,
+      "burst_score": 0.94,
+      "recent_share": 0.1555
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 204,
+    "doi": 1511,
+    "other": 163
+  },
+  "venues": [
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 118
+    },
+    {
+      "name": "Advances in computational intelligence and robotics book series",
+      "papers": 59
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 26
+    },
+    {
+      "name": "Lecture notes in networks and systems",
+      "papers": 22
+    },
+    {
+      "name": "Lecture notes in computer science",
+      "papers": 19
+    },
+    {
+      "name": "arXiv",
+      "papers": 19
+    },
+    {
+      "name": "Communications in computer and information science",
+      "papers": 19
+    },
+    {
+      "name": "Springer eBooks",
+      "papers": 17
+    },
+    {
+      "name": "EDULEARN proceedings",
+      "papers": 17
+    },
+    {
+      "name": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+      "papers": 14
+    },
+    {
+      "name": "Discover Education",
+      "papers": 13
+    },
+    {
+      "name": "CRC Press eBooks",
+      "papers": 13
+    },
+    {
+      "name": "International Journal for Research in Applied Science and Engineering Technology",
+      "papers": 12
+    },
+    {
+      "name": "Research Square",
+      "papers": 11
+    },
+    {
+      "name": "Frontiers in Education",
+      "papers": 11
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "content-generation/application",
+        "papers": 2
+      },
+      {
+        "cell": "assessment/theory",
+        "papers": 2
+      },
+      {
+        "cell": "intelligent-tutoring/application",
+        "papers": 3
+      },
+      {
+        "cell": "learning-analytics/theory",
+        "papers": 3
+      },
+      {
+        "cell": "survey/application",
+        "papers": 3
+      },
+      {
+        "cell": "assessment/application",
+        "papers": 4
+      },
+      {
+        "cell": "content-generation/theory",
+        "papers": 5
+      },
+      {
+        "cell": "learning-analytics/application",
+        "papers": 5
+      },
+      {
+        "cell": "ethics/application",
+        "papers": 5
+      },
+      {
+        "cell": "teacher-support/theory",
+        "papers": 7
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "teacher-support/theory",
+        "total": 7,
+        "recent": 7,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "intelligent-tutoring/application",
+        "total": 3,
+        "recent": 3,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "learning-analytics/theory",
+        "total": 3,
+        "recent": 3,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "adaptive-learning/theory",
+        "total": 8,
+        "recent": 7,
+        "recent_share": 0.88
+      },
+      {
+        "cell": "teacher-support/application",
+        "total": 11,
+        "recent": 9,
+        "recent_share": 0.82
+      },
+      {
+        "cell": "content-generation/theory",
+        "total": 5,
+        "recent": 4,
+        "recent_share": 0.8
+      },
+      {
+        "cell": "assessment/application",
+        "total": 4,
+        "recent": 3,
+        "recent_share": 0.75
+      },
+      {
+        "cell": "adaptive-learning/application",
+        "total": 14,
+        "recent": 8,
+        "recent_share": 0.57
+      },
+      {
+        "cell": "ethics/theory",
+        "total": 18,
+        "recent": 9,
+        "recent_share": 0.5
+      },
+      {
+        "cell": "survey/theory",
+        "total": 18,
+        "recent": 6,
+        "recent_share": 0.33
+      }
+    ]
+  },
+  "top_authors": [
+    {
+      "name": "Adiyono Adiyono",
+      "papers": 5
+    },
+    {
+      "name": "Juan Pablo López Goyez",
+      "papers": 4
+    },
+    {
+      "name": "Jionghao Lin",
+      "papers": 3
+    },
+    {
+      "name": "Julian Togelius",
+      "papers": 3
+    },
+    {
+      "name": "Haoran Bai",
+      "papers": 3
+    },
+    {
+      "name": "Alfonso González‐Briones",
+      "papers": 3
+    },
+    {
+      "name": "Conrad Borchers",
+      "papers": 3
+    },
+    {
+      "name": "Mourad Abed",
+      "papers": 3
+    },
+    {
+      "name": "S. C. Vetrivel",
+      "papers": 3
+    },
+    {
+      "name": "V. P. Arun",
+      "papers": 3
+    },
+    {
+      "name": "Zohaib Hassan Sain",
+      "papers": 3
+    },
+    {
+      "name": "Shamya Karumbaiah",
+      "papers": 3
+    },
+    {
+      "name": "Hesham Abdel Karim Aldamen",
+      "papers": 3
+    },
+    {
+      "name": "Mohamad Almashour",
+      "papers": 3
+    },
+    {
+      "name": "Ajit Kumar Singh",
+      "papers": 3
+    }
+  ]
+}
