@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-17  
-**Corpus:** 1,878 papers across 8 categories
+**Generated:** 2026-12-18  
+**Corpus:** 1,934 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Assessment & Automated Feedback | 311 |
-| 2 | Ethics, Fairness & Privacy | 269 |
-| 3 | Adaptive & Personalized Learning | 247 |
-| 4 | Intelligent Tutoring Systems | 223 |
-| 5 | Learning Analytics & Student Modeling | 219 |
-| 6 | Content Generation & Lesson Planning | 216 |
-| 7 | Surveys & Reviews | 199 |
-| 8 | Teacher Support & Classroom Analytics | 194 |
+| 1 | Assessment & Automated Feedback | 320 |
+| 2 | Ethics, Fairness & Privacy | 280 |
+| 3 | Adaptive & Personalized Learning | 254 |
+| 4 | Learning Analytics & Student Modeling | 228 |
+| 5 | Intelligent Tutoring Systems | 225 |
+| 6 | Content Generation & Lesson Planning | 221 |
+| 7 | Surveys & Reviews | 205 |
+| 8 | Teacher Support & Classroom Analytics | 201 |
 
 **Time span:** 2022–2026 (median year 2024)
-**Dominant aspects:** Evaluation (950), Method (820), Theory (61)
+**Dominant aspects:** Evaluation (983), Method (842), Theory (62)
 
 ---
 
@@ -29,14 +29,14 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Teacher Support | 194 | 154 | 30 | +413% | 79% | 12.8 |
-| Content Generation | 216 | 153 | 47 | +226% | 71% | 12.8 |
-| Intelligent Tutoring | 223 | 135 | 56 | +141% | 60% | 11.2 |
-| Adaptive Learning | 247 | 155 | 71 | +118% | 63% | 12.9 |
-| Ethics | 269 | 167 | 82 | +104% | 62% | 13.9 |
-| Survey | 199 | 105 | 53 | +98% | 53% | 8.8 |
-| Learning Analytics | 219 | 103 | 53 | +94% | 47% | 8.6 |
-| Assessment | 311 | 173 | 106 | +63% | 56% | 14.4 |
+| Teacher Support | 201 | 160 | 31 | +416% | 80% | 13.3 |
+| Content Generation | 221 | 157 | 48 | +227% | 71% | 13.1 |
+| Intelligent Tutoring | 225 | 136 | 57 | +139% | 60% | 11.3 |
+| Adaptive Learning | 254 | 160 | 73 | +119% | 63% | 13.3 |
+| Ethics | 280 | 177 | 83 | +113% | 63% | 14.8 |
+| Survey | 205 | 109 | 54 | +102% | 53% | 9.1 |
+| Learning Analytics | 228 | 110 | 54 | +104% | 48% | 9.2 |
+| Assessment | 320 | 180 | 108 | +67% | 56% | 15.0 |
 
 ---
 
@@ -60,43 +60,55 @@
 
 ### Assessment & Automated Feedback (`assessment`)
 
-**Corpus size:** 311 papers
+**Corpus size:** 320 papers
 
 **Recent papers:**
 
+- [2026-12] AI-Enhanced Intelligent Feedback Systems in Higher Education: A Framework for Adaptive Assessme — https://doi.org/10.4018/979-8-2600-5780-3.ch001
+- [2026-12] A Multi-Modal Semantic Similarity Approach for Automated Assessment — https://doi.org/10.5281/zenodo.25050398
 - [2026-11] Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the  — https://arxiv.org/abs/2611.07072
-- [2026-11] An evidence-traceable benchmark of clinical reasoning in large language models — https://arxiv.org/abs/2611.13562
-- [2026-11] AI in Smart Education Systems – An Overview — https://doi.org/10.1201/9788743814573-19
 
 ---
 
 ### Ethics, Fairness & Privacy (`ethics`)
 
-**Corpus size:** 269 papers
+**Corpus size:** 280 papers
 
 **Recent papers:**
 
 - [2026-12] Human-Centered AI in Vocational Education: A Prophetic Ethical Framework for Skills Development — https://doi.org/10.68024/p7896539
 - [2026-12] Reorienting Civic Education in the Age of Artificial Intelligence: A Conceptual Framework for t — https://doi.org/10.63199/idjele.v2i1.116
-- [2026-11] Preparing Higher Education Leadership for AI-Supported Admissions: Ethics, Policy Formation, an — https://doi.org/10.5281/zenodo.24228415
+- [2026-12] Ethics, Equity, and Inclusion in AI-Powered STEM Education — https://doi.org/10.4018/979-8-2600-5697-4.ch008
 
 ---
 
 ### Adaptive & Personalized Learning (`adaptive-learning`)
 
-**Corpus size:** 247 papers
+**Corpus size:** 254 papers
 
 **Recent papers:**
 
 - [2026-12] AI-Based Personalized Learning Tutor Using Retrieval-Augmented Generation and Adaptive Assessme — https://doi.org/10.17148/ijarcce.2026.151231
-- [2026-11] Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits — https://arxiv.org/abs/2611.04307
-- [2026-11] CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing — https://arxiv.org/abs/2611.03744
+- [2026-12] An AI-Driven Adaptive Learning Framework for Personalized Examination Preparation — https://doi.org/10.5281/zenodo.24969955
+- [2026-12] An AI-Based Adaptive Learning Framework for Personalized Education in Higher Education — https://doaj.org/article/d91cf199a7124557abad30b155c6455d
+
+---
+
+### Learning Analytics & Student Modeling (`learning-analytics`)
+
+**Corpus size:** 228 papers
+
+**Recent papers:**
+
+- [2026-12] Learning Analytics in Mathematics: Modelling Assessment and Behavioural Predictors of Student P — https://doi.org/10.1007/978-3-032-37880-4_16
+- [2026-12] A Mobile Teacher-Student Interaction System with Descriptive Learning Analytics — https://doi.org/10.70267/ic-ccet.2026.25.210218
+- [2026-11] Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark Observational Anal — https://arxiv.org/abs/2611.27005
 
 ---
 
 ### Intelligent Tutoring Systems (`intelligent-tutoring`)
 
-**Corpus size:** 223 papers
+**Corpus size:** 225 papers
 
 **Recent papers:**
 
@@ -106,33 +118,21 @@
 
 ---
 
-### Learning Analytics & Student Modeling (`learning-analytics`)
-
-**Corpus size:** 219 papers
-
-**Recent papers:**
-
-- [2026-12] Learning Analytics in Mathematics: Modelling Assessment and Behavioural Predictors of Student P — https://doi.org/10.1007/978-3-032-37880-4_16
-- [2026-11] Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark Observational Anal — https://arxiv.org/abs/2611.27005
-- [2026-11] A Learning Analytics System for Dynamic Evaluation of Student Learning Processes via Multi-Sour — https://doi.org/10.3233/faia261325
-
----
-
 ### Content Generation & Lesson Planning (`content-generation`)
 
-**Corpus size:** 216 papers
+**Corpus size:** 221 papers
 
 **Recent papers:**
 
 - [2026-12] EFL professors’ continuance intention to use ChatGPT in Iraqi Kurdistan higher education — https://doi.org/10.1007/s44163-026-02961-y
 - [2026-12] Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge — https://arxiv.org/abs/2612.02922
-- [2026-11] Stack more levels: how to get general and human-like Mario playing — https://arxiv.org/abs/2611.16175
+- [2026-12] AI Tools for Faculty: A Hands-on Guide to Teaching, Learning, Evaluation, Administration and Le — https://doi.org/10.5281/zenodo.25294842
 
 ---
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 199 papers
+**Corpus size:** 205 papers
 
 **Recent papers:**
 
@@ -144,13 +144,13 @@
 
 ### Teacher Support & Classroom Analytics (`teacher-support`)
 
-**Corpus size:** 194 papers
+**Corpus size:** 201 papers
 
 **Recent papers:**
 
 - [2026-12] Teacher Readiness to Integrate Artificial Intelligence into Classroom Instruction in Bangladesh — https://doi.org/10.54536/ajds.v4i2.9025
 - [2026-12] Teaching in the Mirror: Hermeneutic Phenomenology of Teacher Identity and Emotional Agency in A — https://doi.org/10.1016/j.amper.2026.100298
-- [2026-11] AI and Classroom Assessment in Pre-service Teacher Education: A Bibliometric Analysis of Resear — https://doi.org/10.46328/ijtes.8566
+- [2026-12] Learning to Teach AI by Teaching AI: A Self-Study of a University Teacher Educator's AI-TPACK D — https://doi.org/10.57760/sciencedb.01e2p
 
 ---
 

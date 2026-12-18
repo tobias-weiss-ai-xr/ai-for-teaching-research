@@ -3,178 +3,178 @@
   {
    "id": "adaptive-learning",
    "name": "Adaptive & Personalized Learning",
-   "count": 247,
+   "count": 254,
    "trajectory": {
     "2023": 2,
     "2024": 21,
-    "2025": 77,
-    "2026": 147
+    "2025": 79,
+    "2026": 152
    },
    "momentum": {
     "id": "adaptive-learning",
     "name": "Adaptive Learning",
-    "total": 247,
-    "recent": 155,
-    "prior": 71,
-    "growth_pct": 118.3,
-    "recent_share": 0.628,
-    "papers_per_month": 12.9,
-    "score": 181.1
+    "total": 254,
+    "recent": 160,
+    "prior": 73,
+    "growth_pct": 119.2,
+    "recent_share": 0.63,
+    "papers_per_month": 13.3,
+    "score": 182.2
    }
   },
   {
    "id": "assessment",
    "name": "Assessment & Automated Feedback",
-   "count": 311,
+   "count": 320,
    "trajectory": {
     "2023": 2,
-    "2024": 43,
-    "2025": 112,
-    "2026": 154
+    "2024": 44,
+    "2025": 113,
+    "2026": 161
    },
    "momentum": {
     "id": "assessment",
     "name": "Assessment",
-    "total": 311,
-    "recent": 173,
-    "prior": 106,
-    "growth_pct": 63.2,
-    "recent_share": 0.556,
-    "papers_per_month": 14.4,
-    "score": 118.8
+    "total": 320,
+    "recent": 180,
+    "prior": 108,
+    "growth_pct": 66.7,
+    "recent_share": 0.562,
+    "papers_per_month": 15.0,
+    "score": 122.9
    }
   },
   {
    "id": "content-generation",
    "name": "Content Generation & Lesson Planning",
-   "count": 216,
+   "count": 221,
    "trajectory": {
     "2023": 1,
     "2024": 15,
-    "2025": 53,
-    "2026": 147
+    "2025": 54,
+    "2026": 151
    },
    "momentum": {
     "id": "content-generation",
     "name": "Content Generation",
-    "total": 216,
-    "recent": 153,
-    "prior": 47,
-    "growth_pct": 225.5,
-    "recent_share": 0.708,
-    "papers_per_month": 12.8,
-    "score": 296.3
+    "total": 221,
+    "recent": 157,
+    "prior": 48,
+    "growth_pct": 227.1,
+    "recent_share": 0.71,
+    "papers_per_month": 13.1,
+    "score": 298.1
    }
   },
   {
    "id": "ethics",
    "name": "Ethics, Fairness & Privacy",
-   "count": 269,
+   "count": 280,
    "trajectory": {
     "2022": 1,
     "2023": 2,
     "2024": 21,
-    "2025": 99,
-    "2026": 146
+    "2025": 100,
+    "2026": 156
    },
    "momentum": {
     "id": "ethics",
     "name": "Ethics",
-    "total": 269,
-    "recent": 167,
-    "prior": 82,
-    "growth_pct": 103.7,
-    "recent_share": 0.621,
-    "papers_per_month": 13.9,
-    "score": 165.8
+    "total": 280,
+    "recent": 177,
+    "prior": 83,
+    "growth_pct": 113.3,
+    "recent_share": 0.632,
+    "papers_per_month": 14.8,
+    "score": 176.5
    }
   },
   {
    "id": "intelligent-tutoring",
    "name": "Intelligent Tutoring Systems",
-   "count": 223,
+   "count": 225,
    "trajectory": {
     "2024": 34,
-    "2025": 62,
-    "2026": 127
+    "2025": 63,
+    "2026": 128
    },
    "momentum": {
     "id": "intelligent-tutoring",
     "name": "Intelligent Tutoring",
-    "total": 223,
-    "recent": 135,
-    "prior": 56,
-    "growth_pct": 141.1,
-    "recent_share": 0.605,
-    "papers_per_month": 11.2,
-    "score": 201.6
+    "total": 225,
+    "recent": 136,
+    "prior": 57,
+    "growth_pct": 138.6,
+    "recent_share": 0.604,
+    "papers_per_month": 11.3,
+    "score": 199.0
    }
   },
   {
    "id": "learning-analytics",
    "name": "Learning Analytics & Student Modeling",
-   "count": 219,
+   "count": 228,
    "trajectory": {
     "2023": 4,
-    "2024": 62,
+    "2024": 64,
     "2025": 57,
-    "2026": 96
+    "2026": 103
    },
    "momentum": {
     "id": "learning-analytics",
     "name": "Learning Analytics",
-    "total": 219,
-    "recent": 103,
-    "prior": 53,
-    "growth_pct": 94.3,
-    "recent_share": 0.47,
-    "papers_per_month": 8.6,
-    "score": 141.3
+    "total": 228,
+    "recent": 110,
+    "prior": 54,
+    "growth_pct": 103.7,
+    "recent_share": 0.482,
+    "papers_per_month": 9.2,
+    "score": 151.9
    }
   },
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 199,
+   "count": 205,
    "trajectory": {
     "2022": 1,
     "2023": 1,
-    "2024": 43,
-    "2025": 58,
-    "2026": 96
+    "2024": 44,
+    "2025": 59,
+    "2026": 100
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 199,
-    "recent": 105,
-    "prior": 53,
-    "growth_pct": 98.1,
-    "recent_share": 0.528,
-    "papers_per_month": 8.8,
-    "score": 150.9
+    "total": 205,
+    "recent": 109,
+    "prior": 54,
+    "growth_pct": 101.9,
+    "recent_share": 0.532,
+    "papers_per_month": 9.1,
+    "score": 155.1
    }
   },
   {
    "id": "teacher-support",
    "name": "Teacher Support & Classroom Analytics",
-   "count": 194,
+   "count": 201,
    "trajectory": {
     "2023": 2,
     "2024": 8,
-    "2025": 37,
-    "2026": 147
+    "2025": 38,
+    "2026": 153
    },
    "momentum": {
     "id": "teacher-support",
     "name": "Teacher Support",
-    "total": 194,
-    "recent": 154,
-    "prior": 30,
-    "growth_pct": 413.3,
-    "recent_share": 0.794,
-    "papers_per_month": 12.8,
-    "score": 492.7
+    "total": 201,
+    "recent": 160,
+    "prior": 31,
+    "growth_pct": 416.1,
+    "recent_share": 0.796,
+    "papers_per_month": 13.3,
+    "score": 495.7
    }
   }
  ],
@@ -187,17 +187,17 @@
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 950
+   "count": 983
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 820
+   "count": 842
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 61
+   "count": 62
   }
  ],
  "timeline": [
@@ -509,6 +509,11 @@
   [
    "2024-03",
    "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2024-03",
+   "learning-analytics",
    "method"
   ],
   [
@@ -729,6 +734,11 @@
   [
    "2024-05",
    "survey",
+   "method"
+  ],
+  [
+   "2024-05",
+   "survey",
    "theory"
   ],
   [
@@ -1449,6 +1459,11 @@
   [
    "2024-12",
    "assessment",
+   "method"
+  ],
+  [
+   "2024-12",
+   "assessment",
    "theory"
   ],
   [
@@ -1494,6 +1509,11 @@
   [
    "2024-12",
    "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2024-12",
+   "learning-analytics",
    "method"
   ],
   [
@@ -1953,8 +1973,8 @@
   ],
   [
    "2025-01",
-   "teacher-support",
-   "application"
+   "survey",
+   "method"
   ],
   [
    "2025-01",
@@ -1964,7 +1984,7 @@
   [
    "2025-01",
    "teacher-support",
-   "evaluation"
+   "application"
   ],
   [
    "2025-01",
@@ -1974,7 +1994,7 @@
   [
    "2025-01",
    "teacher-support",
-   "method"
+   "evaluation"
   ],
   [
    "2025-01",
@@ -1987,6 +2007,11 @@
    "method"
   ],
   [
+   "2025-01",
+   "teacher-support",
+   "method"
+  ],
+  [
    "2025-02",
    "adaptive-learning",
    "method"
@@ -2088,6 +2113,21 @@
   ],
   [
    "2025-03",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2025-03",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2025-03",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2025-03",
    "assessment",
    "evaluation"
   ],
@@ -2188,6 +2228,11 @@
   ],
   [
    "2025-03",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2025-03",
    "survey",
    "evaluation"
   ],
@@ -2199,6 +2244,11 @@
   [
    "2025-03",
    "teacher-support",
+   "evaluation"
+  ],
+  [
+   "2025-03",
+   "teacher-support",
    "method"
   ],
   [
@@ -2938,6 +2988,11 @@
   ],
   [
    "2025-07",
+   "ethics",
+   "method"
+  ],
+  [
+   "2025-07",
    "intelligent-tutoring",
    "evaluation"
   ],
@@ -2965,16 +3020,6 @@
    "2025-07",
    "learning-analytics",
    "application"
-  ],
-  [
-   "2025-07",
-   "learning-analytics",
-   "evaluation"
-  ],
-  [
-   "2025-07",
-   "learning-analytics",
-   "evaluation"
   ],
   [
    "2025-07",
@@ -2989,6 +3034,16 @@
   [
    "2025-07",
    "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2025-07",
+   "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2025-07",
+   "learning-analytics",
    "method"
   ],
   [
@@ -3493,28 +3548,23 @@
   ],
   [
    "2025-10",
-   "ethics",
-   "evaluation"
-  ],
-  [
-   "2025-10",
-   "ethics",
-   "evaluation"
-  ],
-  [
-   "2025-10",
-   "ethics",
-   "evaluation"
-  ],
-  [
-   "2025-10",
-   "ethics",
+   "content-generation",
    "method"
   ],
   [
    "2025-10",
    "ethics",
-   "method"
+   "evaluation"
+  ],
+  [
+   "2025-10",
+   "ethics",
+   "evaluation"
+  ],
+  [
+   "2025-10",
+   "ethics",
+   "evaluation"
   ],
   [
    "2025-10",
@@ -3549,6 +3599,16 @@
   [
    "2025-10",
    "ethics",
+   "method"
+  ],
+  [
+   "2025-10",
+   "ethics",
+   "method"
+  ],
+  [
+   "2025-10",
+   "ethics",
    "theory"
   ],
   [
@@ -4454,6 +4514,11 @@
   [
    "2026-01",
    "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-01",
+   "assessment",
    "method"
   ],
   [
@@ -4765,6 +4830,11 @@
    "2026-01",
    "intelligent-tutoring",
    "method"
+  ],
+  [
+   "2026-01",
+   "learning-analytics",
+   "evaluation"
   ],
   [
    "2026-01",
@@ -5259,6 +5329,11 @@
   [
    "2026-02",
    "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2026-02",
+   "learning-analytics",
    "method"
   ],
   [
@@ -5413,6 +5488,11 @@
   ],
   [
    "2026-03",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-03",
    "content-generation",
    "evaluation"
   ],
@@ -6019,7 +6099,7 @@
   [
    "2026-04",
    "teacher-support",
-   "method"
+   "evaluation"
   ],
   [
    "2026-04",
@@ -6047,6 +6127,11 @@
    "method"
   ],
   [
+   "2026-04",
+   "teacher-support",
+   "method"
+  ],
+  [
    "2026-05",
    "adaptive-learning",
    "evaluation"
@@ -6770,6 +6855,11 @@
    "2026-06",
    "content-generation",
    "method"
+  ],
+  [
+   "2026-06",
+   "ethics",
+   "evaluation"
   ],
   [
    "2026-06",
@@ -7634,6 +7724,11 @@
   [
    "2026-08",
    "adaptive-learning",
+   "evaluation"
+  ],
+  [
+   "2026-08",
+   "adaptive-learning",
    "method"
   ],
   [
@@ -8534,6 +8629,11 @@
   [
    "2026-09",
    "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "learning-analytics",
    "method"
   ],
   [
@@ -8734,6 +8834,11 @@
   [
    "2026-10",
    "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-10",
+   "assessment",
    "method"
   ],
   [
@@ -8800,6 +8905,11 @@
    "2026-10",
    "content-generation",
    "method"
+  ],
+  [
+   "2026-10",
+   "ethics",
+   "evaluation"
   ],
   [
    "2026-10",
@@ -8949,6 +9059,21 @@
   [
    "2026-10",
    "learning-analytics",
+   "evaluation"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-analytics",
    "method"
   ],
   [
@@ -9234,7 +9359,12 @@
   [
    "2026-11",
    "assessment",
-   "method"
+   "evaluation"
+  ],
+  [
+   "2026-11",
+   "assessment",
+   "evaluation"
   ],
   [
    "2026-11",
@@ -9250,6 +9380,21 @@
    "2026-11",
    "assessment",
    "method"
+  ],
+  [
+   "2026-11",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-11",
+   "content-generation",
+   "evaluation"
+  ],
+  [
+   "2026-11",
+   "content-generation",
+   "evaluation"
   ],
   [
    "2026-11",
@@ -9350,6 +9495,21 @@
    "2026-11",
    "ethics",
    "evaluation"
+  ],
+  [
+   "2026-11",
+   "ethics",
+   "evaluation"
+  ],
+  [
+   "2026-11",
+   "ethics",
+   "evaluation"
+  ],
+  [
+   "2026-11",
+   "ethics",
+   "method"
   ],
   [
    "2026-11",
@@ -9394,7 +9554,7 @@
   [
    "2026-11",
    "intelligent-tutoring",
-   "method"
+   "evaluation"
   ],
   [
    "2026-11",
@@ -9408,6 +9568,11 @@
   ],
   [
    "2026-11",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2026-11",
    "learning-analytics",
    "evaluation"
   ],
@@ -9465,6 +9630,11 @@
    "2026-11",
    "survey",
    "method"
+  ],
+  [
+   "2026-11",
+   "teacher-support",
+   "evaluation"
   ],
   [
    "2026-11",
@@ -9523,8 +9693,48 @@
   ],
   [
    "2026-12",
+   "adaptive-learning",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "adaptive-learning",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "adaptive-learning",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "adaptive-learning",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-12",
    "content-generation",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "content-generation",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "content-generation",
+   "method"
   ],
   [
    "2026-12",
@@ -9543,6 +9753,31 @@
   ],
   [
    "2026-12",
+   "ethics",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "ethics",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ethics",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ethics",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ethics",
+   "method"
+  ],
+  [
+   "2026-12",
    "intelligent-tutoring",
    "evaluation"
   ],
@@ -9550,6 +9785,11 @@
    "2026-12",
    "intelligent-tutoring",
    "method"
+  ],
+  [
+   "2026-12",
+   "learning-analytics",
+   "evaluation"
   ],
   [
    "2026-12",
@@ -9574,6 +9814,16 @@
   [
    "2026-12",
    "survey",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "survey",
    "method"
   ],
   [
@@ -9583,8 +9833,38 @@
   ],
   [
    "2026-12",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-12",
    "teacher-support",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "teacher-support",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "teacher-support",
+   "method"
+  ],
+  [
+   "2026-12",
+   "teacher-support",
+   "method"
+  ],
+  [
+   "2026-12",
+   "teacher-support",
+   "method"
   ],
   [
    "2026-12",
@@ -9595,11 +9875,11 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 118
+   "papers": 124
   },
   {
    "name": "Advances in computational intelligence and robotics book series",
-   "papers": 59
+   "papers": 63
   },
   {
    "name": "SSRN Electronic Journal",
@@ -9657,108 +9937,108 @@
  "keyword_bursts": [
   {
    "keyword": "benchmark",
-   "recent": 54,
-   "total": 64,
+   "recent": 55,
+   "total": 65,
    "burst_score": 1.38,
-   "recent_share": 0.0472
+   "recent_share": 0.0463
   },
   {
    "keyword": "evaluation",
-   "recent": 313,
-   "total": 440,
+   "recent": 333,
+   "total": 461,
    "burst_score": 1.17,
-   "recent_share": 0.2734
+   "recent_share": 0.2801
   },
   {
    "keyword": "framework",
-   "recent": 469,
-   "total": 674,
+   "recent": 495,
+   "total": 704,
    "burst_score": 1.14,
-   "recent_share": 0.4096
+   "recent_share": 0.4163
   },
   {
    "keyword": "human",
-   "recent": 343,
-   "total": 518,
-   "burst_score": 1.09,
-   "recent_share": 0.2996
+   "recent": 360,
+   "total": 540,
+   "burst_score": 1.08,
+   "recent_share": 0.3028
   },
   {
    "keyword": "dataset",
-   "recent": 104,
-   "total": 160,
+   "recent": 109,
+   "total": 165,
    "burst_score": 1.07,
-   "recent_share": 0.0908
-  },
-  {
-   "keyword": "analysis",
-   "recent": 350,
-   "total": 555,
-   "burst_score": 1.03,
-   "recent_share": 0.3057
+   "recent_share": 0.0917
   },
   {
    "keyword": "autonomous",
-   "recent": 27,
-   "total": 43,
-   "burst_score": 1.03,
-   "recent_share": 0.0236
+   "recent": 28,
+   "total": 44,
+   "burst_score": 1.04,
+   "recent_share": 0.0235
   },
   {
-   "keyword": "system",
-   "recent": 688,
-   "total": 1121,
-   "burst_score": 1.01,
-   "recent_share": 0.6009
+   "keyword": "analysis",
+   "recent": 362,
+   "total": 569,
+   "burst_score": 1.03,
+   "recent_share": 0.3045
   },
   {
    "keyword": "model",
-   "recent": 564,
-   "total": 912,
+   "recent": 589,
+   "total": 942,
+   "burst_score": 1.02,
+   "recent_share": 0.4954
+  },
+  {
+   "keyword": "system",
+   "recent": 717,
+   "total": 1157,
    "burst_score": 1.01,
-   "recent_share": 0.4926
+   "recent_share": 0.603
   },
   {
    "keyword": "scalable",
-   "recent": 92,
-   "total": 155,
+   "recent": 96,
+   "total": 159,
+   "burst_score": 0.98,
+   "recent_share": 0.0807
+  },
+  {
+   "keyword": "learning",
+   "recent": 840,
+   "total": 1415,
    "burst_score": 0.97,
-   "recent_share": 0.0803
+   "recent_share": 0.7065
+  },
+  {
+   "keyword": "review",
+   "recent": 297,
+   "total": 503,
+   "burst_score": 0.96,
+   "recent_share": 0.2498
   },
   {
    "keyword": "novel",
    "recent": 46,
-   "total": 78,
-   "burst_score": 0.97,
-   "recent_share": 0.0402
-  },
-  {
-   "keyword": "learning",
-   "recent": 805,
-   "total": 1369,
-   "burst_score": 0.96,
-   "recent_share": 0.7031
+   "total": 79,
+   "burst_score": 0.95,
+   "recent_share": 0.0387
   },
   {
    "keyword": "method",
-   "recent": 357,
-   "total": 619,
-   "burst_score": 0.95,
-   "recent_share": 0.3118
-  },
-  {
-   "keyword": "review",
-   "recent": 284,
-   "total": 488,
-   "burst_score": 0.95,
-   "recent_share": 0.248
+   "recent": 367,
+   "total": 632,
+   "burst_score": 0.94,
+   "recent_share": 0.3087
   },
   {
    "keyword": "survey",
-   "recent": 178,
-   "total": 312,
-   "burst_score": 0.94,
-   "recent_share": 0.1555
+   "recent": 184,
+   "total": 321,
+   "burst_score": 0.93,
+   "recent_share": 0.1548
   }
  ]
 }
