@@ -220,18 +220,18 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**1933 papers** across **8 categories**.  
+**1929 papers** across **8 categories**.  
 Sources: **arXiv** 204 (11%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| assessment | **324** | 184 | ████████████ |
+| assessment | **323** | 184 | ████████████ |
 | ethics | **278** | 176 | ██████████░░ |
-| adaptive-learning | **254** | 160 | █████████░░░ |
+| adaptive-learning | **252** | 160 | █████████░░░ |
 | learning-analytics | **227** | 109 | ████████░░░░ |
-| intelligent-tutoring | **226** | 137 | ████████░░░░ |
+| intelligent-tutoring | **225** | 137 | ████████░░░░ |
 | content-generation | **220** | 157 | ████████░░░░ |
 | survey | **204** | 109 | ████████░░░░ |
 | teacher-support | **200** | 160 | ███████░░░░░ |
@@ -243,7 +243,7 @@ Sources: **arXiv** 204 (11%).
 | 2022 | 2 | █░░░░░░░░░░░ |
 | 2023 | 14 | █░░░░░░░░░░░ |
 | 2024 | 250 | ███░░░░░░░░░ |
-| 2025 | 560 | ██████░░░░░░ |
+| 2025 | 556 | ██████░░░░░░ |
 | 2026 | 1107 | ████████████ |
 
 ### Momentum (hottest categories)
@@ -252,12 +252,12 @@ Sources: **arXiv** 204 (11%).
 |----------|-------|------|--------|-------|
 | Teacher Support | 200 | 13.3/mo | 80% | 513 |
 | Content Generation | 220 | 13.1/mo | 71% | 305 |
-| Intelligent Tutoring | 226 | 11.4/mo | 61% | 201 |
-| Adaptive Learning | 254 | 13.3/mo | 63% | 182 |
+| Intelligent Tutoring | 225 | 11.4/mo | 61% | 206 |
+| Adaptive Learning | 252 | 13.3/mo | 64% | 189 |
 | Ethics | 278 | 14.7/mo | 63% | 178 |
 | Survey | 204 | 9.1/mo | 53% | 155 |
 | Learning Analytics | 227 | 9.1/mo | 48% | 150 |
-| Assessment | 324 | 15.3/mo | 57% | 127 |
+| Assessment | 323 | 15.3/mo | 57% | 129 |
 
 ### Trending keywords
 
@@ -268,7 +268,7 @@ Sources: **arXiv** 204 (11%).
 | framework | 495 | 1.14 |
 | human | 361 | 1.09 |
 | dataset | 109 | 1.07 |
-| analysis | 364 | 1.04 |
+| analysis | 364 | 1.03 |
 | autonomous | 28 | 1.03 |
 | model | 589 | 1.02 |
 

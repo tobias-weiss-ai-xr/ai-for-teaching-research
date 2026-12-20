@@ -1,27 +1,27 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-20  
-**Window:** since 2025-12 — 1192 of 1933 papers
+**Window:** since 2025-12 — 1192 of 1929 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
 | benchmark | 55 | 65 | 1.4× |
-| evaluation | 335 | 463 | 1.2× |
-| framework | 495 | 702 | 1.1× |
-| human | 361 | 539 | 1.1× |
+| evaluation | 335 | 462 | 1.2× |
+| framework | 495 | 701 | 1.1× |
+| human | 361 | 537 | 1.1× |
 | dataset | 109 | 165 | 1.1× |
-| learning | 842 | 1413 | 1.0× |
-| system | 720 | 1157 | 1.0× |
-| model | 589 | 940 | 1.0× |
+| learning | 842 | 1409 | 1.0× |
+| system | 720 | 1154 | 1.0× |
+| model | 589 | 939 | 1.0× |
 | analysis | 364 | 570 | 1.0× |
 | review | 300 | 505 | 1.0× |
 | scalable | 96 | 159 | 1.0× |
 | novel | 46 | 78 | 1.0× |
 | autonomous | 28 | 44 | 1.0× |
 | method | 368 | 631 | 0.9× |
-| tool | 353 | 617 | 0.9× |
+| tool | 353 | 616 | 0.9× |
 
 ## 📈 Fastest-Growing Cells
 

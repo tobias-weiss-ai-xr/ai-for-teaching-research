@@ -20689,54 +20689,6 @@
   "venue": "International Conference on Learning Analytics and Knowledge (LAK)"
  },
  {
-  "title": "AI and Intelligent Tutoring Systems: A New Paradigm for Student-Centered Learning",
-  "date": "2025-03",
-  "url": "https://researchcorridor.org/article/view/258",
-  "category": "intelligent-tutoring",
-  "subcategory": "method",
-  "authors": [
-   "Muhammad Ali"
-  ],
-  "abstract": "Artificial Intelligence (AI) has revolutionized education by introducing Intelligent Tutoring Systems (ITS), which personalize learning experiences based on students' unique needs and cognitive abilities. These systems leverage machine learning, natural language processing, and adaptive algorithms to provide real-time feedback, customized learning paths, and interactive engagement. Unlike traditional educational models, ITS fosters a student-centered approach, enabling learners to progress at their own pace while receiving tailored guidance. The integration of AI-driven ITS enhances student motivation, improves knowledge retention, and supports diverse learning styles. By analyzing student interactions, ITS can predict learning difficulties, suggest remedial actions, and optimize curriculum delivery. Furthermore, AI-powered tutors can bridge educational gaps in underprivileged regions by providing access to quality learning resources. However, challenges such as ethical concerns, data privacy, and the need for continuous algorithm refinement must be addressed to ensure equitable and effective implementation. Recent studies highlight the efficacy of AI in education, emphasizing its role in promoting engagement and academic performance. For instance, research suggests that students using ITS show significant improvement in problem-solving skills and conceptual understanding (Anderson et al., 2021). Additionally, AI has proven instrumental in language learning, where adaptive learning platforms facilitate personalized feedback and error correction (Johnson & Li, 2022). While ITS holds immense potential, future research must focus on refining AI-driven pedagogical strategies and ensuring inclusivity in AI-assisted education.",
-  "venue": "AI EDIFY Journal"
- },
- {
-  "title": "AI-Powered Adaptive Learning: Revolutionizing Personalized Education",
-  "date": "2025-03",
-  "url": "https://researchcorridor.org/article/view/242",
-  "category": "adaptive-learning",
-  "subcategory": "method",
-  "authors": [
-   "Shujaat Naseeb khan"
-  ],
-  "abstract": "AbstractArtificial Intelligence (AI) has transformed the educational landscape by introducing adaptive learning systems that tailor instruction to individual learner needs. AI-powered adaptive learning leverages machine learning algorithms, natural language processing, and data analytics to create personalized learning experiences. These systems continuously assess student performance, identify knowledge gaps, and adjust content delivery to optimize learning outcomes. By providing real-time feedback, AI enhances engagement, fosters motivation, and supports differentiated instruction, making education more inclusive and effective. Moreover, AI-driven analytics enable educators to design evidence-based pedagogical strategies, improving student retention and performance. The integration of AI in education also facilitates self-paced learning, allowing students to progress at their own speed while receiving targeted interventions. AI-powered chatbots, intelligent tutoring systems, and virtual mentors further enrich the learning environment by providing immediate assistance and guidance. However, challenges such as data privacy, algorithmic bias, and the digital divide must be addressed to ensure ethical implementation and equitable access. Future advancements in AI will continue to refine adaptive learning technologies, enhancing their predictive capabilities and scalability. As AI reshapes personalized education, it holds the potential to revolutionize traditional learning paradigms, making education more student-centered, efficient, and impactful.",
-  "venue": "AI EDIFY Journal"
- },
- {
-  "title": "Personalized Learning through AI: Opportunities and Challenges in Adaptive Educational Technologies",
-  "date": "2025-03",
-  "url": "https://researchcorridor.org/article/view/245",
-  "category": "adaptive-learning",
-  "subcategory": "method",
-  "authors": [
-   "Ahmed Raza"
-  ],
-  "abstract": "The rapid advancement of Artificial Intelligence (AI) has transformed the educational landscape, enabling personalized learning experiences that cater to individual student needs. Adaptive educational technologies powered by AI leverage data-driven insights to modify instructional content, pace, and assessment based on learner performance. This study explores the opportunities and challenges associated with AI-driven personalized learning, highlighting its role in fostering student engagement, improving learning outcomes, and addressing diverse learning styles (Holmes et al., 2021). The research examines AI’s ability to provide real-time feedback, automate assessments, and facilitate differentiated instruction, thereby enhancing the overall learning experience. However, the implementation of AI in personalized learning is not without challenges. Issues such as data privacy, algorithmic bias, digital divide, and the potential over-reliance on AI-based education pose significant concerns (Williamson & Eynon, 2020). Additionally, while AI-powered learning platforms excel in providing individualized learning paths, the absence of human interaction and emotional intelligence may limit the holistic development of students (Selwyn, 2019). This study emphasizes the need for a balanced approach, integrating AI-driven personalization with human-led pedagogical strategies to ensure ethical, inclusive, and effective education. By analyzing case studies and recent advancements in AI-based education, the study aims to provide recommendations for optimizing AI’s role in personalized learning while mitigating associated risks.",
-  "venue": "AI EDIFY Journal"
- },
- {
-  "title": "AI-Powered Assessment and Feedback: Enhancing Student Engagement and Performance",
-  "date": "2025-03",
-  "url": "https://researchcorridor.org/article/view/251",
-  "category": "assessment",
-  "subcategory": "evaluation",
-  "authors": [
-   "Fahad Sheikh"
-  ],
-  "abstract": "The integration of artificial intelligence (AI) in education has transformed traditional assessment and feedback mechanisms, leading to more personalized and efficient learning experiences. AI-powered assessment tools leverage machine learning and natural language processing to automate grading, provide real-time feedback, and tailor learning pathways based on student performance. These technologies enhance student engagement by offering immediate, actionable insights that promote self-regulated learning and motivation (Luckin, 2018). Additionally, AI-driven feedback systems reduce the administrative burden on educators, allowing them to focus on instructional strategies and individualized support (Holmes et al., 2021). However, while AI-powered assessments offer numerous advantages, they also raise challenges related to data privacy, algorithmic bias, and the depersonalization of learning experiences (Selwyn, 2022). Ethical concerns regarding the fairness and transparency of AI algorithms necessitate the development of responsible AI frameworks to ensure equitable learning opportunities for all students (Williamson & Eynon, 2020). Furthermore, the effectiveness of AI-based feedback depends on its alignment with pedagogical best practices, emphasizing the need for teacher involvement in designing and interpreting AI-generated insights (Zhai, 2022). This study explores the role of AI in enhancing student engagement and performance through automated assessment and feedback. It examines the benefits, challenges, and future directions of AI-driven evaluation systems in education. The findings contribute to the ongoing discourse on the collaborative integration of AI in pedagogy, ensuring that technology serves as a supportive tool rather than a replacement for human educators. By adopting a balanced, human-AI hybrid approach, educational institutions can harness the potential of AI while preserving the essential elements of teacher-student interaction and critical thinking.",
-  "venue": "AI EDIFY Journal"
- },
- {
   "title": "Transforming Education With AI-Driven Intelligent Tutoring Systems",
   "date": "2025-02",
   "url": "https://doi.org/10.4018/979-8-3693-8292-9.ch011",
