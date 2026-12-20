@@ -66,6 +66,7 @@
 - [2026] **Pengaruh Pembelajaran AI Berbasis Intelligent Tutoring System (ITS) terhadap Peningkatan Kemampuan Menulis Karya Ilmiah Siswa Kelas XI SMA Yayasan Pendidikan Pancasila** *Educational Journal* [[paper](https://indojurnal.com/index.php/edu/article/view/5037)]
 - [2026] **ثقافة الذكاء الاصطناعي من وجهة نظر معلمي الرياضيات بالمرحلة الثانوية كمؤشر تنبؤي لجودة توظيف أنظمة التدريس الذكية في منهج الرياضيات المصري AI Literacy from the Perspective of Secondary Mathematics Teachers as a Predictive Indicator of the Quality of Intelligent Tutoring Systems Integration into the Egyptian Mathematics Curriculum** *Al-Mağallah Al-ՙilmiyyaẗ Li ʿulūm Al-Tarbiyyaẗ Al-Nawʿiyyaẗ* [[paper](https://doi.org/10.21608/sjsep.2026.531186)]
 - [2026] **Your LLM is an Incompetent AI Tutoring System** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22975178)]
+- [2026] **An AI-Empowered Intelligent Tutoring System for Electromagnetics Education Aided by Virtual Reality** [[paper](https://doi.org/10.1109/aces-china71081.2026.11825973)]
 - [2026] **AI in Smart Education and Intelligent Tutoring Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21620770)]
 - [2026] **Leveraging Intelligent Tutoring Systems and AI Analytics for Personalized Classroom Management and Student Engagement** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-28594-2_21)]
 - [2026] **Review on Explainable AI–Driven Intelligent Tutoring System for Hyper-Personalized Lifelong Learning** *International Journal of Computer Applications* [[paper](https://doi.org/10.5120/ijcad9695f624bf9)]
@@ -127,6 +128,7 @@
 - [2025] **BRIDGING THE SKILLS GAP IN ONLINE STEM EDUCATION WITH INTELLIGENT TUTORING SYSTEMS IN THE AGE OF AI** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2025.2668)]
 - [2025] **Reform of “Ship Awareness Internship” Course Based on AI Intelligent Tutoring System in the Context of Engineering Certification** *EAI/Springer Innovations in Communication and Computing* [[paper](https://doi.org/10.1007/978-3-031-85225-1_18)]
 - [2025] **AI in Education: Personalized Learning and Intelligent Tutoring Systems** *European Journal of Computer Science and Information Technology* [[paper](https://doi.org/10.37745/ejcsit.2013/vol13n321527)]
+- [2025] **AI and Intelligent Tutoring Systems: A New Paradigm for Student-Centered Learning** *AI EDIFY Journal* [[paper](https://researchcorridor.org/article/view/258)]
 - [2025] **Transforming Education With AI-Driven Intelligent Tutoring Systems** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3693-8292-9.ch011)]
 - [2025] **AI-Driven Classroom Management With Intelligent Tutoring Systems** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3693-8292-9.ch012)]
 - [2025] **AI-based intelligent tutoring system for the cognitive development** *AIP conference proceedings* [[paper](https://doi.org/10.1063/5.0275883)]
@@ -392,6 +394,8 @@
 - [2025] **AI-DRIVEN PERSONALIZED LEARNING: TRANSFORMING EDUCATION THROUGH ADAPTIVE TECHNOLOGY** *INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS* [[paper](https://doi.org/10.34218/ijitmis_16_02_080)]
 - [2025] **AI-Powered Adaptive Learning: Personalizing Education for Improved Student Outcomes** *European Economic Letters (EEL)* [[paper](https://eelet.org.uk/index.php/journal/article/view/2684)]
 - [2025] **Enhancing Foreign Language Learning through AI-Powered Personalization: A Qualitative Inquiry into Adaptive Learning Systems** *Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research* [[paper](https://doi.org/10.2991/978-2-38476-364-1_66)]
+- [2025] **AI-Powered Adaptive Learning: Revolutionizing Personalized Education** *AI EDIFY Journal* [[paper](https://researchcorridor.org/article/view/242)]
+- [2025] **Personalized Learning through AI: Opportunities and Challenges in Adaptive Educational Technologies** *AI EDIFY Journal* [[paper](https://researchcorridor.org/article/view/245)]
 - [2025] **Adaptive Learning with AI: How Bots Personalize Foreign Language Education** *Luminis Applied Science and Engineering* [[paper](https://doi.org/10.69760/lumin.20250001002)]
 - [2025] **The Role of AI in Personalized Learning: Enhancing Education through Adaptive Systems** *International Hybrid Conference of Faculty of Science, Federal University Gusau* [[paper](https://doi.org/10.57233/ihcfs.056)]
 - [2025] **Generative AI for Personalized E-Learning: A Conversational and Adaptive Framework for Language Acquisition** *Lecture notes in information systems and organisation* [[paper](https://doi.org/10.1007/978-3-032-06725-8_36)]
@@ -615,6 +619,7 @@
 ##### 2026
 
 - [2026] **AI-Enhanced Intelligent Feedback Systems in Higher Education: A Framework for Adaptive Assessment and Personalised Learning** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-5780-3.ch001)]
+- [2026] **Generative AI in teaching and learning in higher education: A systematic review** *Journal of Interdisciplinary Research in Artificial Intelligence and Society* [[paper](https://doi.org/10.20897/jirais/20148)]
 - [2026] **Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk** [[paper](https://arxiv.org/abs/2611.07072)]
 - [2026] **AI in Smart Education Systems – An Overview** *River Publishers eBooks* [[paper](https://doi.org/10.1201/9788743814573-19)]
 - [2026] **Rethinking AI in education: governance, curriculum, and sustainable transformation** *Interactive Technology and Smart Education* [[paper](https://doi.org/10.1108/itse-09-2026-402)]
@@ -759,6 +764,7 @@
 ##### 2026
 
 - [2026] **A Multi-Modal Semantic Similarity Approach for Automated Assessment** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25050398)]
+- [2026] **A Hybrid AI-Driven Automated Assessment Framework for Mitigating Academic Workload and Improving Grading Efficiency in Nigerian Higher Education** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25391112)]
 - [2026] **AI-Driven Adaptive Learning and Exam Intelligence Platform: A Methodological Framework for Automated Assessment, Performance Prediction, and Personalized Tutoring** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.85709)]
 - [2026] **Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation** *arXiv* [[paper](https://arxiv.org/abs/2611.35608)]
 - [2026] **AI-ASSISTED FEEDBACK FOR FORMATIVE ASSESSMENT IN HIGHER EDUCATION – DESIGNING FOR FLEXIBILITY, INCLUSION AND EUROPEAN AI ACT COMPLIANCE** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2026.0486)]
@@ -800,6 +806,7 @@
 - [2026] **NITHYA NRUTHYA: A Hybrid AI-Based System for Bharatanatyam Pose Evaluation and Feedback** [[paper](https://doi.org/10.1109/icwite70404.2026.11764816)]
 - [2026] **Effects of LLM-Generated Automated Feedback on Learning Outcomes in Higher Education: A Protocol for a Systematic Review and Meta-Analysis with Comparator-Specific Estimates and Robustness Analyses** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/8s4qe)]
 - [2026] **Beyond Score Prediction: LLM-Based Essay Scoring and Feedback Generation via Reinforcement Learning with Rubric Rewards** [[paper](https://arxiv.org/abs/2607.19219)] [[code](https://github.com/hellomuyi/RLAES)]
+- [2026] **AI Agent for Automated Assignment Evaluation in Google Classroom: Enhancing Scalability and Fairness** [[paper](https://doi.org/10.1109/iecs69817.2026.11824122)]
 - [2026] **An AI-supported automated feedback system for programming education in engineering courses** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24450695)]
 - [2026] **"AICourse360-10X: Fully AI-Designed, AI-Delivered, AI-Assessed, and AI-Feedback Course Dataset"** *IEEE DataPort* [[paper](https://doi.org/10.21227/z3h5-vb41)]
 - [2026] **Use of large language models for providing automated feedback in medical imaging education: a systematic review** *Frontiers in Medicine* [[paper](https://doi.org/10.3389/fmed.2026.1803921)]
@@ -863,6 +870,7 @@
 - [2026] **Leveraging Agentic AI for Enhancing Multiple Assessments on Hands-On Learning** *Learning and analytics in intelligent systems* [[paper](https://doi.org/10.1007/978-3-032-09058-4_1)]
 - [2026] **Artificially Intelligent (AI) Techniques in Student Assessment: Insight and Future Directions** *Journal of Pioneering Medical Science* [[paper](https://doi.org/10.47310/jpms2025141206)]
 - [2026] **Ecosystem of research-backed Moodle plugins for AI-based assessment** [[paper](https://doi.org/10.14293/ffl27.000050.v1)]
+- [2026] **Artificial Intelligence in STEM Education: Assessment, Feedback, and Ethical Challenges—A Systematic Review** *AI-Enhanced Learning* [[paper](https://doi.org/10.70725/953757tjxzux)]
 
 ##### 2025
 
@@ -936,6 +944,7 @@
 - [2025] **Comparative Study of LLMs in Assessment Evaluation and Affective Feedback Generation** *International Conference on Computational Intelligence and Communication Technologies (CCICT)* [[paper](https://doi.org/10.1109/ccict65753.2025.00105)]
 - [2025] **AI-powered teaching assistants: Enhancing educator efficiency with NLP-based automated feedback systems** *International Journal of Science and Research Archive* [[paper](https://doi.org/10.30574/ijsra.2025.14.3.0603)]
 - [2025] **Automated Subjective Answer Evaluation using GenAI and NLP by Enhancing Accuracy, Fairness, and Feedback in Education** *International Conference on Intelligent Computing and Control Systems (ICICCS)* [[paper](https://doi.org/10.1109/iciccs65191.2025.10985525)]
+- [2025] **AI-Powered Assessment and Feedback: Enhancing Student Engagement and Performance** *AI EDIFY Journal* [[paper](https://researchcorridor.org/article/view/251)]
 - [2025] **PyEvalAI: AI-assisted evaluation of Jupyter Notebooks for immediate personalized feedback** *arXiv* [[paper](https://arxiv.org/abs/2502.18425)]
 - [2025] **AI-driven automated grading systems for mechanical engineering education** *AIP conference proceedings* [[paper](https://doi.org/10.1063/5.0258029)]
 - [2025] **How Accurate is AI in Education? A Critical Examination of AI in School Education** *JOURNAL OF OPEN SOURCE DEVELOPMENTS* [[paper](https://doi.org/10.37591/joosd.v12i03.232609)]

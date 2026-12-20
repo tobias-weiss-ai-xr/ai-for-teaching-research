@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 1,924 papers across 8 categories
+**Generated:** 2026-12-20  
+**Corpus:** 1,933 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Assessment & Automated Feedback | 319 |
+| 1 | Assessment & Automated Feedback | 324 |
 | 2 | Ethics, Fairness & Privacy | 278 |
-| 3 | Adaptive & Personalized Learning | 252 |
+| 3 | Adaptive & Personalized Learning | 254 |
 | 4 | Learning Analytics & Student Modeling | 227 |
-| 5 | Intelligent Tutoring Systems | 224 |
+| 5 | Intelligent Tutoring Systems | 226 |
 | 6 | Content Generation & Lesson Planning | 220 |
 | 7 | Surveys & Reviews | 204 |
 | 8 | Teacher Support & Classroom Analytics | 200 |
 
 **Time span:** 2022–2026 (median year 2024)
-**Dominant aspects:** Evaluation (980), Method (835), Theory (62)
+**Dominant aspects:** Evaluation (984), Method (840), Theory (62)
 
 ---
 
@@ -31,12 +31,12 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Teacher Support | 200 | 160 | 30 | +433% | 80% | 13.3 |
 | Content Generation | 220 | 157 | 47 | +234% | 71% | 13.1 |
-| Intelligent Tutoring | 224 | 136 | 56 | +143% | 61% | 11.3 |
-| Adaptive Learning | 252 | 160 | 71 | +125% | 64% | 13.3 |
+| Intelligent Tutoring | 226 | 137 | 57 | +140% | 61% | 11.4 |
+| Adaptive Learning | 254 | 160 | 73 | +119% | 63% | 13.3 |
 | Ethics | 278 | 176 | 82 | +115% | 63% | 14.7 |
 | Survey | 204 | 109 | 54 | +102% | 53% | 9.1 |
 | Learning Analytics | 227 | 109 | 54 | +102% | 48% | 9.1 |
-| Assessment | 319 | 180 | 107 | +68% | 56% | 15.0 |
+| Assessment | 324 | 184 | 108 | +70% | 57% | 15.3 |
 
 ---
 
@@ -60,13 +60,13 @@
 
 ### Assessment & Automated Feedback (`assessment`)
 
-**Corpus size:** 319 papers
+**Corpus size:** 324 papers
 
 **Recent papers:**
 
 - [2026-12] AI-Enhanced Intelligent Feedback Systems in Higher Education: A Framework for Adaptive Assessme — https://doi.org/10.4018/979-8-2600-5780-3.ch001
 - [2026-12] A Multi-Modal Semantic Similarity Approach for Automated Assessment — https://doi.org/10.5281/zenodo.25050398
-- [2026-11] Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the  — https://arxiv.org/abs/2611.07072
+- [2026-12] A Hybrid AI-Driven Automated Assessment Framework for Mitigating Academic Workload and Improvin — https://doi.org/10.5281/zenodo.25391112
 
 ---
 
@@ -84,7 +84,7 @@
 
 ### Adaptive & Personalized Learning (`adaptive-learning`)
 
-**Corpus size:** 252 papers
+**Corpus size:** 254 papers
 
 **Recent papers:**
 
@@ -108,7 +108,7 @@
 
 ### Intelligent Tutoring Systems (`intelligent-tutoring`)
 
-**Corpus size:** 224 papers
+**Corpus size:** 226 papers
 
 **Recent papers:**
 

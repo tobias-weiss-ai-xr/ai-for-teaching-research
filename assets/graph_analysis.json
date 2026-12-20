@@ -3,45 +3,45 @@
   {
    "id": "adaptive-learning",
    "name": "Adaptive & Personalized Learning",
-   "count": 252,
+   "count": 254,
    "trajectory": {
     "2023": 2,
     "2024": 21,
-    "2025": 77,
+    "2025": 79,
     "2026": 152
    },
    "momentum": {
     "id": "adaptive-learning",
     "name": "Adaptive Learning",
-    "total": 252,
+    "total": 254,
     "recent": 160,
-    "prior": 71,
-    "growth_pct": 125.4,
-    "recent_share": 0.635,
+    "prior": 73,
+    "growth_pct": 119.2,
+    "recent_share": 0.63,
     "papers_per_month": 13.3,
-    "score": 188.9
+    "score": 182.2
    }
   },
   {
    "id": "assessment",
    "name": "Assessment & Automated Feedback",
-   "count": 319,
+   "count": 324,
    "trajectory": {
     "2023": 2,
     "2024": 44,
-    "2025": 112,
-    "2026": 161
+    "2025": 113,
+    "2026": 165
    },
    "momentum": {
     "id": "assessment",
     "name": "Assessment",
-    "total": 319,
-    "recent": 180,
-    "prior": 107,
-    "growth_pct": 68.2,
-    "recent_share": 0.564,
-    "papers_per_month": 15.0,
-    "score": 124.6
+    "total": 324,
+    "recent": 184,
+    "prior": 108,
+    "growth_pct": 70.4,
+    "recent_share": 0.568,
+    "papers_per_month": 15.3,
+    "score": 127.2
    }
   },
   {
@@ -92,22 +92,22 @@
   {
    "id": "intelligent-tutoring",
    "name": "Intelligent Tutoring Systems",
-   "count": 224,
+   "count": 226,
    "trajectory": {
     "2024": 34,
-    "2025": 62,
-    "2026": 128
+    "2025": 63,
+    "2026": 129
    },
    "momentum": {
     "id": "intelligent-tutoring",
     "name": "Intelligent Tutoring",
-    "total": 224,
-    "recent": 136,
-    "prior": 56,
-    "growth_pct": 142.9,
-    "recent_share": 0.607,
-    "papers_per_month": 11.3,
-    "score": 203.6
+    "total": 226,
+    "recent": 137,
+    "prior": 57,
+    "growth_pct": 140.4,
+    "recent_share": 0.606,
+    "papers_per_month": 11.4,
+    "score": 201.0
    }
   },
   {
@@ -187,12 +187,12 @@
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 980
+   "count": 984
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 835
+   "count": 840
   },
   {
    "id": "theory",
@@ -2108,6 +2108,21 @@
   ],
   [
    "2025-03",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2025-03",
+   "adaptive-learning",
+   "method"
+  ],
+  [
+   "2025-03",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2025-03",
    "assessment",
    "evaluation"
   ],
@@ -2208,6 +2223,11 @@
   ],
   [
    "2025-03",
+   "intelligent-tutoring",
+   "method"
+  ],
+  [
+   "2025-03",
    "survey",
    "evaluation"
   ],
@@ -4479,6 +4499,11 @@
   [
    "2026-01",
    "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-01",
+   "assessment",
    "method"
   ],
   [
@@ -7229,6 +7254,11 @@
   [
    "2026-07",
    "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-07",
+   "assessment",
    "method"
   ],
   [
@@ -8000,6 +8030,11 @@
    "2026-08",
    "intelligent-tutoring",
    "evaluation"
+  ],
+  [
+   "2026-08",
+   "intelligent-tutoring",
+   "method"
   ],
   [
    "2026-08",
@@ -9665,6 +9700,16 @@
    "2026-12",
    "assessment",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "method"
   ],
   [
    "2026-12",
@@ -9825,7 +9870,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 124
+   "papers": 125
   },
   {
    "name": "Advances in computational intelligence and robotics book series",
@@ -9890,105 +9935,105 @@
    "recent": 55,
    "total": 65,
    "burst_score": 1.37,
-   "recent_share": 0.0463
+   "recent_share": 0.0461
   },
   {
    "keyword": "evaluation",
-   "recent": 332,
-   "total": 459,
+   "recent": 335,
+   "total": 463,
    "burst_score": 1.17,
-   "recent_share": 0.2797
+   "recent_share": 0.281
   },
   {
    "keyword": "framework",
-   "recent": 493,
-   "total": 699,
+   "recent": 495,
+   "total": 702,
    "burst_score": 1.14,
    "recent_share": 0.4153
   },
   {
    "keyword": "human",
-   "recent": 359,
-   "total": 535,
+   "recent": 361,
+   "total": 539,
    "burst_score": 1.09,
-   "recent_share": 0.3024
+   "recent_share": 0.3029
   },
   {
    "keyword": "dataset",
    "recent": 109,
    "total": 165,
    "burst_score": 1.07,
-   "recent_share": 0.0918
+   "recent_share": 0.0914
   },
   {
    "keyword": "analysis",
-   "recent": 361,
-   "total": 567,
-   "burst_score": 1.03,
-   "recent_share": 0.3041
+   "recent": 364,
+   "total": 570,
+   "burst_score": 1.04,
+   "recent_share": 0.3054
   },
   {
    "keyword": "autonomous",
    "recent": 28,
    "total": 44,
    "burst_score": 1.03,
-   "recent_share": 0.0236
+   "recent_share": 0.0235
   },
   {
    "keyword": "model",
-   "recent": 587,
-   "total": 937,
+   "recent": 589,
+   "total": 940,
    "burst_score": 1.02,
-   "recent_share": 0.4945
+   "recent_share": 0.4941
   },
   {
    "keyword": "system",
-   "recent": 715,
-   "total": 1149,
+   "recent": 720,
+   "total": 1157,
    "burst_score": 1.01,
-   "recent_share": 0.6024
+   "recent_share": 0.604
   },
   {
    "keyword": "scalable",
    "recent": 96,
    "total": 159,
    "burst_score": 0.98,
-   "recent_share": 0.0809
+   "recent_share": 0.0805
   },
   {
    "keyword": "learning",
-   "recent": 838,
-   "total": 1405,
+   "recent": 842,
+   "total": 1413,
    "burst_score": 0.97,
-   "recent_share": 0.706
+   "recent_share": 0.7064
   },
   {
    "keyword": "review",
-   "recent": 297,
-   "total": 502,
+   "recent": 300,
+   "total": 505,
    "burst_score": 0.96,
-   "recent_share": 0.2502
+   "recent_share": 0.2517
   },
   {
    "keyword": "novel",
    "recent": 46,
    "total": 78,
    "burst_score": 0.96,
-   "recent_share": 0.0388
+   "recent_share": 0.0386
   },
   {
    "keyword": "method",
-   "recent": 367,
-   "total": 630,
-   "burst_score": 0.94,
-   "recent_share": 0.3092
+   "recent": 368,
+   "total": 631,
+   "burst_score": 0.95,
+   "recent_share": 0.3087
   },
   {
-   "keyword": "tool",
-   "recent": 351,
-   "total": 614,
-   "burst_score": 0.93,
-   "recent_share": 0.2957
+   "keyword": "survey",
+   "recent": 184,
+   "total": 319,
+   "burst_score": 0.94,
+   "recent_share": 0.1544
   }
  ]
 }

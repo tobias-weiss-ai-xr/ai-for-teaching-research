@@ -25894,6 +25894,120 @@
       ],
       "abstract": "This scoping review investigates the emergence, pedagogical uses, empirical evidence base, and governance challenges of Generative Artificial Intelligence (GenAI) and Large Language Models (LLMs) in Moroccan higher education between 2022 and 2026. Since the public release of ChatGPT in late 2022, scholarly interest in GenAI across Moroccan universities has accelerated rapidly, particularly from 2024 onward. However, this emerging literature remains fragmented across language-education journals, technical conference proceedings, and edited volumes, and displays marked heterogeneity in methodological rigor. Existing syntheses have focused primarily on predictive machine learning across educational levels, broad African bibliometric trends, or governance frameworks anchored largely in Global North literature. Consequently, there is currently no transversal evidence map examining what is empirically known about GenAI adoption and impact specifically within Moroccan higher education institutions. Guided by the Joanna Briggs Institute (JBI) methodology for scoping reviews and reported in accordance with the PRISMA-ScR guidelines, the purpose of this project is to systematically map the extent, nature, and robustness of research on GenAI and LLMs (e.g., ChatGPT, Gemini, Copilot, Claude, and LLM-based chatbots) involving higher education students, faculty, and administrators in Morocco. A comprehensive, multilingual search (English, French, and Arabic) will be conducted across international databases (Scopus, Web of Science, ERIC), regional portals (Cairn.info, IMIST), and targeted grey literature, supplemented by citation tracking. Screening will follow a transparent two-stage process in Rayyan with independent dual-reviewer calibration, and included studies will be charted across 12 structured variables, with a central focus on classifying the type of evidence (distinguishing self-reported perception and acceptance surveys from qualitative inquiries, technical prototypes, conceptual analyses, and experimental or quasi-experimental studies measuring objective learning outcomes). Expected outcomes include: (1) the first comprehensive evidence map and temporal, institutional, and disciplinary profile of GenAI research in Moroccan higher education; (2) an empirical diagnosis of the balance between perception-based findings and causal evidence on academic performance, writing, and teaching practices; (3) a synthesis of key ethical, linguistic, equity, and academic integrity tensions documented in the Moroccan context; and (4) an evidence-informed research agenda and practical recommendations to support Moroccan universities, faculty development programs, and national higher education digital transformation initiatives.",
       "venue": "Open Science Framework"
+    },
+    {
+      "title": "AI and Intelligent Tutoring Systems: A New Paradigm for Student-Centered Learning",
+      "date": "2025-03",
+      "url": "https://researchcorridor.org/article/view/258",
+      "category": "intelligent-tutoring",
+      "subcategory": "method",
+      "authors": [
+        "Muhammad Ali"
+      ],
+      "abstract": "Artificial Intelligence (AI) has revolutionized education by introducing Intelligent Tutoring Systems (ITS), which personalize learning experiences based on students' unique needs and cognitive abilities. These systems leverage machine learning, natural language processing, and adaptive algorithms to provide real-time feedback, customized learning paths, and interactive engagement. Unlike traditional educational models, ITS fosters a student-centered approach, enabling learners to progress at their own pace while receiving tailored guidance. The integration of AI-driven ITS enhances student motivation, improves knowledge retention, and supports diverse learning styles. By analyzing student interactions, ITS can predict learning difficulties, suggest remedial actions, and optimize curriculum delivery. Furthermore, AI-powered tutors can bridge educational gaps in underprivileged regions by providing access to quality learning resources. However, challenges such as ethical concerns, data privacy, and the need for continuous algorithm refinement must be addressed to ensure equitable and effective implementation. Recent studies highlight the efficacy of AI in education, emphasizing its role in promoting engagement and academic performance. For instance, research suggests that students using ITS show significant improvement in problem-solving skills and conceptual understanding (Anderson et al., 2021). Additionally, AI has proven instrumental in language learning, where adaptive learning platforms facilitate personalized feedback and error correction (Johnson & Li, 2022). While ITS holds immense potential, future research must focus on refining AI-driven pedagogical strategies and ensuring inclusivity in AI-assisted education.",
+      "venue": "AI EDIFY Journal"
+    },
+    {
+      "title": "An AI-Empowered Intelligent Tutoring System for Electromagnetics Education Aided by Virtual Reality",
+      "date": "2026-08",
+      "url": "https://doi.org/10.1109/aces-china71081.2026.11825973",
+      "category": "intelligent-tutoring",
+      "subcategory": "method",
+      "authors": [
+        "Jiahui Li",
+        "Yiwen Fang",
+        "Si Li"
+      ],
+      "abstract": "",
+      "venue": ""
+    },
+    {
+      "title": "AI-Powered Adaptive Learning: Revolutionizing Personalized Education",
+      "date": "2025-03",
+      "url": "https://researchcorridor.org/article/view/242",
+      "category": "adaptive-learning",
+      "subcategory": "method",
+      "authors": [
+        "Shujaat Naseeb khan"
+      ],
+      "abstract": "AbstractArtificial Intelligence (AI) has transformed the educational landscape by introducing adaptive learning systems that tailor instruction to individual learner needs. AI-powered adaptive learning leverages machine learning algorithms, natural language processing, and data analytics to create personalized learning experiences. These systems continuously assess student performance, identify knowledge gaps, and adjust content delivery to optimize learning outcomes. By providing real-time feedback, AI enhances engagement, fosters motivation, and supports differentiated instruction, making education more inclusive and effective. Moreover, AI-driven analytics enable educators to design evidence-based pedagogical strategies, improving student retention and performance. The integration of AI in education also facilitates self-paced learning, allowing students to progress at their own speed while receiving targeted interventions. AI-powered chatbots, intelligent tutoring systems, and virtual mentors further enrich the learning environment by providing immediate assistance and guidance. However, challenges such as data privacy, algorithmic bias, and the digital divide must be addressed to ensure ethical implementation and equitable access. Future advancements in AI will continue to refine adaptive learning technologies, enhancing their predictive capabilities and scalability. As AI reshapes personalized education, it holds the potential to revolutionize traditional learning paradigms, making education more student-centered, efficient, and impactful.",
+      "venue": "AI EDIFY Journal"
+    },
+    {
+      "title": "Personalized Learning through AI: Opportunities and Challenges in Adaptive Educational Technologies",
+      "date": "2025-03",
+      "url": "https://researchcorridor.org/article/view/245",
+      "category": "adaptive-learning",
+      "subcategory": "method",
+      "authors": [
+        "Ahmed Raza"
+      ],
+      "abstract": "The rapid advancement of Artificial Intelligence (AI) has transformed the educational landscape, enabling personalized learning experiences that cater to individual student needs. Adaptive educational technologies powered by AI leverage data-driven insights to modify instructional content, pace, and assessment based on learner performance. This study explores the opportunities and challenges associated with AI-driven personalized learning, highlighting its role in fostering student engagement, improving learning outcomes, and addressing diverse learning styles (Holmes et al., 2021). The research examines AI’s ability to provide real-time feedback, automate assessments, and facilitate differentiated instruction, thereby enhancing the overall learning experience. However, the implementation of AI in personalized learning is not without challenges. Issues such as data privacy, algorithmic bias, digital divide, and the potential over-reliance on AI-based education pose significant concerns (Williamson & Eynon, 2020). Additionally, while AI-powered learning platforms excel in providing individualized learning paths, the absence of human interaction and emotional intelligence may limit the holistic development of students (Selwyn, 2019). This study emphasizes the need for a balanced approach, integrating AI-driven personalization with human-led pedagogical strategies to ensure ethical, inclusive, and effective education. By analyzing case studies and recent advancements in AI-based education, the study aims to provide recommendations for optimizing AI’s role in personalized learning while mitigating associated risks.",
+      "venue": "AI EDIFY Journal"
+    },
+    {
+      "title": "A Hybrid AI-Driven Automated Assessment Framework for Mitigating Academic Workload and Improving Grading Efficiency in Nigerian Higher Education",
+      "date": "2026-12",
+      "url": "https://doi.org/10.5281/zenodo.25391112",
+      "category": "assessment",
+      "subcategory": "evaluation",
+      "authors": [
+        "Raphael Olufemi Akinyede",
+        "Sadura Patricia Akinrinwa",
+        "Adedamola Iyioluwa Akinyede"
+      ],
+      "abstract": "The sudden rise in student enrollment in Nigerian Universities has contributed significantly to the increase in the quantity of assessment carried out by university teachers, hence increasing administrative burdens, delays in grading, and inconsistency in assessment procedures. The purpose of this paper is to evaluate the possibilities that exist within automated assessment systems in overcoming the above-stated issues using the Federal University of Technology Akure (FUTA) as a study case. The proposed study adopts a design-based conceptual research approach, whereby a systematic review of literature will be conducted together with the creation of an architectural framework as well as the creation of a mathematical model of automated assessment in higher education. The framework includes elements of machine-learning-based scoring, cloud computing analysis, edge caching, bias monitoring and audit, and governance measures that can help facilitate effective assessment procedures. Moreover, a mathematical model has been formulated to capture the processes involved in automated theoretical assessments. This model covers various stages from data processing and semantical interpretation, through predictive modeling and testing and evaluation, to providing feedback on predictions, which will ECAT 2026 – 1st International Conference on Emerging Computing Applications and Technologies ECAT 2026 | School of Computing, Federal University of Technology, Akure, Nigeria 795 contribute to improving models. The new framework aims at enhancing scoring efficiency, effectiveness, scalability, and institutional decision-making in an equitable, open, and transparent manner. It was also found that implementation barriers to AI-assisted assessment include lack of proper policy frameworks, algorithmic bias, lack of proper infrastructure, internet reliability issues, and insufficient knowledge about automated assessment tools among academics.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "title": "AI-Powered Assessment and Feedback: Enhancing Student Engagement and Performance",
+      "date": "2025-03",
+      "url": "https://researchcorridor.org/article/view/251",
+      "category": "assessment",
+      "subcategory": "evaluation",
+      "authors": [
+        "Fahad Sheikh"
+      ],
+      "abstract": "The integration of artificial intelligence (AI) in education has transformed traditional assessment and feedback mechanisms, leading to more personalized and efficient learning experiences. AI-powered assessment tools leverage machine learning and natural language processing to automate grading, provide real-time feedback, and tailor learning pathways based on student performance. These technologies enhance student engagement by offering immediate, actionable insights that promote self-regulated learning and motivation (Luckin, 2018). Additionally, AI-driven feedback systems reduce the administrative burden on educators, allowing them to focus on instructional strategies and individualized support (Holmes et al., 2021). However, while AI-powered assessments offer numerous advantages, they also raise challenges related to data privacy, algorithmic bias, and the depersonalization of learning experiences (Selwyn, 2022). Ethical concerns regarding the fairness and transparency of AI algorithms necessitate the development of responsible AI frameworks to ensure equitable learning opportunities for all students (Williamson & Eynon, 2020). Furthermore, the effectiveness of AI-based feedback depends on its alignment with pedagogical best practices, emphasizing the need for teacher involvement in designing and interpreting AI-generated insights (Zhai, 2022). This study explores the role of AI in enhancing student engagement and performance through automated assessment and feedback. It examines the benefits, challenges, and future directions of AI-driven evaluation systems in education. The findings contribute to the ongoing discourse on the collaborative integration of AI in pedagogy, ensuring that technology serves as a supportive tool rather than a replacement for human educators. By adopting a balanced, human-AI hybrid approach, educational institutions can harness the potential of AI while preserving the essential elements of teacher-student interaction and critical thinking.",
+      "venue": "AI EDIFY Journal"
+    },
+    {
+      "title": "AI Agent for Automated Assignment Evaluation in Google Classroom: Enhancing Scalability and Fairness",
+      "date": "2026-07",
+      "url": "https://doi.org/10.1109/iecs69817.2026.11824122",
+      "category": "assessment",
+      "subcategory": "evaluation",
+      "authors": [
+        "Shreya Raj Gupta",
+        "Ankit",
+        "Garima Jain"
+      ],
+      "abstract": "Manual evaluation of student assignments is a time-consuming and resource-intensive process that often leads to inconsistencies in grading and difficulties in scaling assessment activities in modern digital learning environments. To address these challenges, this paper presents Gradia, an AI-driven automated assignment evaluation system integrated with Google Classroom. The proposed system leverages a multi-agent architecture to streamline the end-to-end grading workflow. Assignment instructions are automatically extracted from teacher-uploaded documents and processed to generate evaluation criteria. Student submissions are then analyzed using Large Language Models (LLMs), which assess responses based on the extracted guidelines and provide detailed, structured feedback along with scores. The generated evaluation results are stored in a persistent grading database, enabling efficient record management and future analysis. The system facilitates fair and consistent assessment of education, and capable of expansion. By doing grading tasks automatically Gradia greatly saves teachers’ time and effort without compromising on the quality of teaching and learning. We tested Gradia using various assignments to compare its grading results with those of others from human teachers. Gradia is compatible with Google Classroom, so that the teachers can use it easily without any additional effort. Design of the system is carried out to help with scalability in assessment. Gradia significantly reduces the amount of work teachers have to do. The results show a decrease in grading time. The integration with Google Classroom can be used within the existing educational workflow. Gradia improves efficiency and enhances feedback quality.",
+      "venue": ""
+    },
+    {
+      "title": "Artificial Intelligence in STEM Education: Assessment, Feedback, and Ethical Challenges—A Systematic Review",
+      "date": "2026-01",
+      "url": "https://doi.org/10.70725/953757tjxzux",
+      "category": "assessment",
+      "subcategory": "evaluation",
+      "authors": [
+        "Bashir Muhammad Ahmad"
+      ],
+      "abstract": "The use of Artificial Intelligence (AI) in education is transforming various dimensions of the education system, such as assessment support, feedback and grading. It plays an active role in STEM education, including science education. Assessment in STEM education involves evidence evaluation, causal reasoning and justification. For STEM education, ensuring that assessments are valid, teachers have confidence in the results, and ethical issues are properly addressed is important for the responsible use of AI. This systematic review examines how artificial intelligence is being used to support assessment and feedback in STEM education, with particular attention to its accuracy, validity, usefulness, educators’ perceptions and ethical implications. The present study followed the PRISMA guidelines to review empirical papers published from 2020 to 2025. Searches were conducted in February 2026 in Web of Science Core Collection, IEEE Xplore and EBSCOhost (including ERIC and Academic Search Complete), supplemented by backward and forward citation tracking. Heterogeneity precluded meta-analysis. In total, 25 records met the eligibility criteria for inclusion in this systematic review. Previous studies have examined the use of AI in assessment and feedback across STEM education, reporting potential benefits as well as concerns about accuracy, validity, teacher trust and ethical issues. The results revealed five major themes relating to AI-supported assessment and feedback in STEM education: perceived efficiency and immediacy; accuracy, validity and trust; feedback usefulness and learning outcomes; human judgement and hybrid use; and ethics and institutional trust. Risk of bias or methodological quality was appraised for all 25 studies with design-appropriate instruments (ROBINS-I, RoB 2, AXIS, MMAT and the JBI checklist); most appraisals indicated moderate to serious concerns, limiting confidence in the findings. The findings highlight the potential of AI to support assessment and feedback in STEM education, while also showing the importance of accuracy, teacher involvement, fairness and appropriate ethical safeguards. Keywords: artificial intelligence; STEM education; automated assessment; feedback; teacher perceptions; ethics; systematic review",
+      "venue": "AI-Enhanced Learning"
+    },
+    {
+      "title": "Generative AI in teaching and learning in higher education: A systematic review",
+      "date": "2026-12",
+      "url": "https://doi.org/10.20897/jirais/20148",
+      "category": "assessment",
+      "subcategory": "method",
+      "authors": [
+        "Philip Dorsah"
+      ],
+      "abstract": "This systematic review examined opportunities, challenges, adoption patterns, and emerging frameworks for integrating generative artificial intelligence (GenAI) in higher education. Focus: The review focused on the applications of GenAI tools, such as ChatGPT, Gemini, and Copilot, in teaching, learning, and assessment; the benefits and challenges associated with their use; factors influencing their adoption; and emerging frameworks for responsible integration. The study adopted a systematic review approach, synthesizing evidence from 27 studies published between 2023 and 2026. The findings revealed that GenAI enhances personalized learning, creativity, efficiency, and assessment innovation through applications such as writing support, multimodal learning, automated grading, feedback provision, and content generation. However, its integration presents challenges, including academic integrity concerns, ethical and trust issues, inequitable access, and overreliance on AI-generated outputs. Adoption patterns are influenced by performance expectancy, trust, and AI literacy, with students generally demonstrating greater receptiveness than faculty. Emerging frameworks, including Swiss-cheese integrity, AIA-PCEK, SAGE, and GenAI-TPACK, guide responsible integration, though empirical validation remains limited. The review concludes that higher education institutions should move beyond restrictive bans towards structured institutional policies, comprehensive teacher training, and equitable access strategies. Coordinated efforts among institutional leaders, educators, students, and researchers are recommended to promote responsible GenAI integration while safeguarding academic integrity, equity, and meaningful learning outcomes.",
+      "venue": "Journal of Interdisciplinary Research in Artificial Intelligence and Society"
     }
   ]
 }
