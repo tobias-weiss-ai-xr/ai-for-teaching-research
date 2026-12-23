@@ -220,21 +220,21 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**1929 papers** across **8 categories**.  
-Sources: **arXiv** 204 (11%).  
+**1959 papers** across **8 categories**.  
+Sources: **arXiv** 204 (10%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| assessment | **323** | 184 | ████████████ |
-| ethics | **278** | 176 | ██████████░░ |
-| adaptive-learning | **252** | 160 | █████████░░░ |
-| learning-analytics | **227** | 109 | ████████░░░░ |
-| intelligent-tutoring | **225** | 137 | ████████░░░░ |
-| content-generation | **220** | 157 | ████████░░░░ |
-| survey | **204** | 109 | ████████░░░░ |
-| teacher-support | **200** | 160 | ███████░░░░░ |
+| assessment | **325** | 185 | ████████████ |
+| ethics | **283** | 179 | ██████████░░ |
+| adaptive-learning | **254** | 160 | █████████░░░ |
+| learning-analytics | **231** | 112 | █████████░░░ |
+| intelligent-tutoring | **227** | 138 | ████████░░░░ |
+| content-generation | **226** | 162 | ████████░░░░ |
+| survey | **208** | 112 | ████████░░░░ |
+| teacher-support | **205** | 164 | ████████░░░░ |
 
 ### By year
 
@@ -242,41 +242,41 @@ Sources: **arXiv** 204 (11%).
 |------|--------|-|
 | 2022 | 2 | █░░░░░░░░░░░ |
 | 2023 | 14 | █░░░░░░░░░░░ |
-| 2024 | 250 | ███░░░░░░░░░ |
-| 2025 | 556 | ██████░░░░░░ |
-| 2026 | 1107 | ████████████ |
+| 2024 | 251 | ███░░░░░░░░░ |
+| 2025 | 566 | ██████░░░░░░ |
+| 2026 | 1126 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Teacher Support | 200 | 13.3/mo | 80% | 513 |
-| Content Generation | 220 | 13.1/mo | 71% | 305 |
-| Intelligent Tutoring | 225 | 11.4/mo | 61% | 206 |
-| Adaptive Learning | 252 | 13.3/mo | 64% | 189 |
-| Ethics | 278 | 14.7/mo | 63% | 178 |
-| Survey | 204 | 9.1/mo | 53% | 155 |
-| Learning Analytics | 227 | 9.1/mo | 48% | 150 |
-| Assessment | 323 | 15.3/mo | 57% | 129 |
+| Teacher Support | 205 | 13.7/mo | 80% | 509 |
+| Content Generation | 226 | 13.5/mo | 72% | 309 |
+| Intelligent Tutoring | 227 | 11.5/mo | 61% | 203 |
+| Adaptive Learning | 254 | 13.3/mo | 63% | 182 |
+| Ethics | 283 | 14.9/mo | 63% | 176 |
+| Survey | 208 | 9.3/mo | 54% | 161 |
+| Learning Analytics | 231 | 9.3/mo | 48% | 152 |
+| Assessment | 325 | 15.4/mo | 57% | 128 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
 | benchmark | 55 | 1.37 |
-| evaluation | 335 | 1.17 |
-| framework | 495 | 1.14 |
-| human | 361 | 1.09 |
+| evaluation | 340 | 1.17 |
+| framework | 504 | 1.14 |
+| human | 369 | 1.08 |
 | dataset | 109 | 1.07 |
-| analysis | 364 | 1.03 |
+| analysis | 370 | 1.03 |
 | autonomous | 28 | 1.03 |
-| model | 589 | 1.02 |
+| model | 601 | 1.02 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 125 |
+| Zenodo (CERN European Organization for Nuclear Research) | 130 |
 | Advances in computational intelligence and robotics book series | 63 |
 | SSRN Electronic Journal | 26 |
 | Lecture notes in networks and systems | 22 |
