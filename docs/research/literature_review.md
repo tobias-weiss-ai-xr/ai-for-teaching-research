@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-21  
-**Corpus:** 1,929 papers across 8 categories
+**Generated:** 2026-12-23  
+**Corpus:** 1,959 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Assessment & Automated Feedback | 323 |
-| 2 | Ethics, Fairness & Privacy | 278 |
-| 3 | Adaptive & Personalized Learning | 252 |
-| 4 | Learning Analytics & Student Modeling | 227 |
-| 5 | Intelligent Tutoring Systems | 225 |
-| 6 | Content Generation & Lesson Planning | 220 |
-| 7 | Surveys & Reviews | 204 |
-| 8 | Teacher Support & Classroom Analytics | 200 |
+| 1 | Assessment & Automated Feedback | 325 |
+| 2 | Ethics, Fairness & Privacy | 283 |
+| 3 | Adaptive & Personalized Learning | 254 |
+| 4 | Learning Analytics & Student Modeling | 231 |
+| 5 | Intelligent Tutoring Systems | 227 |
+| 6 | Content Generation & Lesson Planning | 226 |
+| 7 | Surveys & Reviews | 208 |
+| 8 | Teacher Support & Classroom Analytics | 205 |
 
 **Time span:** 2022–2026 (median year 2024)
-**Dominant aspects:** Evaluation (983), Method (837), Theory (62)
+**Dominant aspects:** Evaluation (998), Method (852), Theory (62)
 
 ---
 
@@ -29,14 +29,14 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Teacher Support | 200 | 160 | 30 | +433% | 80% | 13.3 |
-| Content Generation | 220 | 157 | 47 | +234% | 71% | 13.1 |
-| Intelligent Tutoring | 225 | 137 | 56 | +145% | 61% | 11.4 |
-| Adaptive Learning | 252 | 160 | 71 | +125% | 64% | 13.3 |
-| Ethics | 278 | 176 | 82 | +115% | 63% | 14.7 |
-| Survey | 204 | 109 | 54 | +102% | 53% | 9.1 |
-| Learning Analytics | 227 | 109 | 54 | +102% | 48% | 9.1 |
-| Assessment | 323 | 184 | 107 | +72% | 57% | 15.3 |
+| Teacher Support | 205 | 164 | 31 | +429% | 80% | 13.7 |
+| Content Generation | 226 | 162 | 48 | +238% | 72% | 13.5 |
+| Intelligent Tutoring | 227 | 138 | 57 | +142% | 61% | 11.5 |
+| Adaptive Learning | 254 | 160 | 73 | +119% | 63% | 13.3 |
+| Ethics | 283 | 179 | 84 | +113% | 63% | 14.9 |
+| Survey | 208 | 112 | 54 | +107% | 54% | 9.3 |
+| Learning Analytics | 231 | 112 | 55 | +104% | 48% | 9.3 |
+| Assessment | 325 | 185 | 108 | +71% | 57% | 15.4 |
 
 ---
 
@@ -60,7 +60,7 @@
 
 ### Assessment & Automated Feedback (`assessment`)
 
-**Corpus size:** 323 papers
+**Corpus size:** 325 papers
 
 **Recent papers:**
 
@@ -72,7 +72,7 @@
 
 ### Ethics, Fairness & Privacy (`ethics`)
 
-**Corpus size:** 278 papers
+**Corpus size:** 283 papers
 
 **Recent papers:**
 
@@ -84,7 +84,7 @@
 
 ### Adaptive & Personalized Learning (`adaptive-learning`)
 
-**Corpus size:** 252 papers
+**Corpus size:** 254 papers
 
 **Recent papers:**
 
@@ -96,31 +96,31 @@
 
 ### Learning Analytics & Student Modeling (`learning-analytics`)
 
-**Corpus size:** 227 papers
+**Corpus size:** 231 papers
 
 **Recent papers:**
 
 - [2026-12] Learning Analytics in Mathematics: Modelling Assessment and Behavioural Predictors of Student P — https://doi.org/10.1007/978-3-032-37880-4_16
 - [2026-12] A Mobile Teacher-Student Interaction System with Descriptive Learning Analytics — https://doi.org/10.70267/ic-ccet.2026.25.210218
-- [2026-11] Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark Observational Anal — https://arxiv.org/abs/2611.27005
+- [2026-12] The Development of Analytical Thinking Ability and Learning Achievement in Biology through the  — https://so06.tci-thaijo.org/index.php/JER/article/view/295018
 
 ---
 
 ### Intelligent Tutoring Systems (`intelligent-tutoring`)
 
-**Corpus size:** 225 papers
+**Corpus size:** 227 papers
 
 **Recent papers:**
 
 - [2026-12] Brain-Wave Driven Offline Audio-Book Reader, Interactive AI Tutor, and Intelligent Sleep-Cycle  — https://doi.org/10.5281/zenodo.24714123
 - [2026-12] Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier — https://arxiv.org/abs/2612.02860
-- [2026-11] To Align Long, Plan Short: Simulating Diverse Profile-Aligned Students by Realizing Short-Term  — https://arxiv.org/abs/2611.02002
+- [2026-12] Intelligent Tutoring Systems and Adaptive Learning Technologies — https://doi.org/10.2174/9798898819125126010005
 
 ---
 
 ### Content Generation & Lesson Planning (`content-generation`)
 
-**Corpus size:** 220 papers
+**Corpus size:** 226 papers
 
 **Recent papers:**
 
@@ -132,7 +132,7 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 204 papers
+**Corpus size:** 208 papers
 
 **Recent papers:**
 
@@ -144,7 +144,7 @@
 
 ### Teacher Support & Classroom Analytics (`teacher-support`)
 
-**Corpus size:** 200 papers
+**Corpus size:** 205 papers
 
 **Recent papers:**
 
