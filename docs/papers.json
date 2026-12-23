@@ -25962,18 +25962,6 @@
       "venue": "Journal of Interdisciplinary Research in Artificial Intelligence and Society"
     },
     {
-      "title": "AI and Intelligent Tutoring Systems: A New Paradigm for Student-Centered Learning",
-      "date": "2025-03",
-      "url": "https://researchcorridor.org/article/view/258",
-      "category": "intelligent-tutoring",
-      "subcategory": "method",
-      "authors": [
-        "Muhammad Ali"
-      ],
-      "abstract": "Artificial Intelligence (AI) has revolutionized education by introducing Intelligent Tutoring Systems (ITS), which personalize learning experiences based on students' unique needs and cognitive abilities. These systems leverage machine learning, natural language processing, and adaptive algorithms to provide real-time feedback, customized learning paths, and interactive engagement. Unlike traditional educational models, ITS fosters a student-centered approach, enabling learners to progress at their own pace while receiving tailored guidance. The integration of AI-driven ITS enhances student motivation, improves knowledge retention, and supports diverse learning styles. By analyzing student interactions, ITS can predict learning difficulties, suggest remedial actions, and optimize curriculum delivery. Furthermore, AI-powered tutors can bridge educational gaps in underprivileged regions by providing access to quality learning resources. However, challenges such as ethical concerns, data privacy, and the need for continuous algorithm refinement must be addressed to ensure equitable and effective implementation. Recent studies highlight the efficacy of AI in education, emphasizing its role in promoting engagement and academic performance. For instance, research suggests that students using ITS show significant improvement in problem-solving skills and conceptual understanding (Anderson et al., 2021). Additionally, AI has proven instrumental in language learning, where adaptive learning platforms facilitate personalized feedback and error correction (Johnson & Li, 2022). While ITS holds immense potential, future research must focus on refining AI-driven pedagogical strategies and ensuring inclusivity in AI-assisted education.",
-      "venue": "AI EDIFY Journal"
-    },
-    {
       "title": "Intelligent Tutoring Systems and Adaptive Learning Technologies",
       "date": "2026-12",
       "url": "https://doi.org/10.2174/9798898819125126010005",
@@ -25984,42 +25972,6 @@
       ],
       "abstract": "This chapter examines the incorporation of Intelligent Tutoring Systems (ITS) and Adaptive Learning Technologies within contemporary educational settings, particularly in higher education. It commences by presenting the concepts and significance of these technologies in modern pedagogy. The segment dedicated to Intelligent Tutoring Systems and Virtual Teaching Assistants offers a thorough understanding of ITS, elaborating on their definition, advantages, operational mechanisms, instructional models, and practical applications. Despite their promise, ITS encounters obstacles such as intricate programming demands, restricted communication capabilities, delayed technical assistance, and a lack of scalable authoring tools, all of which are critically analyzed alongside suggested solutions. The chapter subsequently shifts to Adaptive Learning Platforms, highlighting their functionality, adaptability, and responsiveness to individual learning requirements in university classrooms. It classifies various adaptive learning experiences and pinpoints essential factors that affect system adaptability. Moreover, it assesses the influence of Artificial Intelligence in Education (AIED) on classroom interactions and underscores prominent adaptive platforms, including Whatfix, EdApp, 360 Learning, Adaptemy, Knewton, Realizeit, and Pearson Interactive Labs. In addition, the chapter provides advice on choosing appropriate platforms, delineates their pedagogical advantages, and recognizes the constraints of technology integration. It stresses the importance of upholding academic integrity through responsible AI utilization, particularly in written evaluations. The concluding section discusses the notion of humanizing AI writing, reviewing tools such as Jasper, Writesonic, Hemingway Editor, Sudowrite, QuillBot, and ChatGPT (including Claude and Gemini), and their contributions to fostering ethical and effective student writing practices.",
       "venue": "BENTHAM SCIENCE PUBLISHERS eBooks"
-    },
-    {
-      "title": "AI-Powered Adaptive Learning: Revolutionizing Personalized Education",
-      "date": "2025-03",
-      "url": "https://researchcorridor.org/article/view/242",
-      "category": "adaptive-learning",
-      "subcategory": "method",
-      "authors": [
-        "Shujaat Naseeb khan"
-      ],
-      "abstract": "AbstractArtificial Intelligence (AI) has transformed the educational landscape by introducing adaptive learning systems that tailor instruction to individual learner needs. AI-powered adaptive learning leverages machine learning algorithms, natural language processing, and data analytics to create personalized learning experiences. These systems continuously assess student performance, identify knowledge gaps, and adjust content delivery to optimize learning outcomes. By providing real-time feedback, AI enhances engagement, fosters motivation, and supports differentiated instruction, making education more inclusive and effective. Moreover, AI-driven analytics enable educators to design evidence-based pedagogical strategies, improving student retention and performance. The integration of AI in education also facilitates self-paced learning, allowing students to progress at their own speed while receiving targeted interventions. AI-powered chatbots, intelligent tutoring systems, and virtual mentors further enrich the learning environment by providing immediate assistance and guidance. However, challenges such as data privacy, algorithmic bias, and the digital divide must be addressed to ensure ethical implementation and equitable access. Future advancements in AI will continue to refine adaptive learning technologies, enhancing their predictive capabilities and scalability. As AI reshapes personalized education, it holds the potential to revolutionize traditional learning paradigms, making education more student-centered, efficient, and impactful.",
-      "venue": "AI EDIFY Journal"
-    },
-    {
-      "title": "Personalized Learning through AI: Opportunities and Challenges in Adaptive Educational Technologies",
-      "date": "2025-03",
-      "url": "https://researchcorridor.org/article/view/245",
-      "category": "adaptive-learning",
-      "subcategory": "method",
-      "authors": [
-        "Ahmed Raza"
-      ],
-      "abstract": "The rapid advancement of Artificial Intelligence (AI) has transformed the educational landscape, enabling personalized learning experiences that cater to individual student needs. Adaptive educational technologies powered by AI leverage data-driven insights to modify instructional content, pace, and assessment based on learner performance. This study explores the opportunities and challenges associated with AI-driven personalized learning, highlighting its role in fostering student engagement, improving learning outcomes, and addressing diverse learning styles (Holmes et al., 2021). The research examines AI’s ability to provide real-time feedback, automate assessments, and facilitate differentiated instruction, thereby enhancing the overall learning experience. However, the implementation of AI in personalized learning is not without challenges. Issues such as data privacy, algorithmic bias, digital divide, and the potential over-reliance on AI-based education pose significant concerns (Williamson & Eynon, 2020). Additionally, while AI-powered learning platforms excel in providing individualized learning paths, the absence of human interaction and emotional intelligence may limit the holistic development of students (Selwyn, 2019). This study emphasizes the need for a balanced approach, integrating AI-driven personalization with human-led pedagogical strategies to ensure ethical, inclusive, and effective education. By analyzing case studies and recent advancements in AI-based education, the study aims to provide recommendations for optimizing AI’s role in personalized learning while mitigating associated risks.",
-      "venue": "AI EDIFY Journal"
-    },
-    {
-      "title": "AI-Powered Assessment and Feedback: Enhancing Student Engagement and Performance",
-      "date": "2025-03",
-      "url": "https://researchcorridor.org/article/view/251",
-      "category": "assessment",
-      "subcategory": "evaluation",
-      "authors": [
-        "Fahad Sheikh"
-      ],
-      "abstract": "The integration of artificial intelligence (AI) in education has transformed traditional assessment and feedback mechanisms, leading to more personalized and efficient learning experiences. AI-powered assessment tools leverage machine learning and natural language processing to automate grading, provide real-time feedback, and tailor learning pathways based on student performance. These technologies enhance student engagement by offering immediate, actionable insights that promote self-regulated learning and motivation (Luckin, 2018). Additionally, AI-driven feedback systems reduce the administrative burden on educators, allowing them to focus on instructional strategies and individualized support (Holmes et al., 2021). However, while AI-powered assessments offer numerous advantages, they also raise challenges related to data privacy, algorithmic bias, and the depersonalization of learning experiences (Selwyn, 2022). Ethical concerns regarding the fairness and transparency of AI algorithms necessitate the development of responsible AI frameworks to ensure equitable learning opportunities for all students (Williamson & Eynon, 2020). Furthermore, the effectiveness of AI-based feedback depends on its alignment with pedagogical best practices, emphasizing the need for teacher involvement in designing and interpreting AI-generated insights (Zhai, 2022). This study explores the role of AI in enhancing student engagement and performance through automated assessment and feedback. It examines the benefits, challenges, and future directions of AI-driven evaluation systems in education. The findings contribute to the ongoing discourse on the collaborative integration of AI in pedagogy, ensuring that technology serves as a supportive tool rather than a replacement for human educators. By adopting a balanced, human-AI hybrid approach, educational institutions can harness the potential of AI while preserving the essential elements of teacher-student interaction and critical thinking.",
-      "venue": "AI EDIFY Journal"
     },
     {
       "title": "Augmented Pedagogy: Generative AI in Lesson Planning, Content Creation, and Assessment",
@@ -26045,20 +25997,6 @@
       ],
       "abstract": "Lesson planning is changing as a result of quick integration of artificial intelligence in education, but there are practical issues with its widespread use in classrooms. The study described and comprehended the high school science teachers' lived experiences as they switch from conventional approaches to AI-assisted lesson planning and material development. Using a phenomenological research design, data were gathered through semi-structured interviews with eight (8) High School science teachers and analyzed thematically. The results showed two main themes: (1) Moving from Writing by Hand to Using AI Prompts, which shows how teachers switch from manual drafting to prompt-based generation while adapting outputs to the materials present at school and in the locality and (2) Promise and Pitfalls of AI Lesson Prep, which highlights time-saving gains along with incorrect science facts, slow school internet, missing laboratory supplies, and trial-and-error prompting. The study concluded that although AI expedites lesson planning, its value in the classroom still depends on precise prompt writing, thorough fact-checking, and adaptation of local resources. To put this into practice, school administrators should improve campus internet access and hold hands-on Learning Action Cell (LAC) workshops on contextualized prompt writing and content verification for science instructors.",
       "venue": "International Journal of Research and Innovation in Social Science"
-    },
-    {
-      "title": "INVESTIGATING THE ROLE OF GENERATIVE AI IN TRANSFORMING TEACHING, LEARNING,AND ASSESSMENT PRACTICES",
-      "date": "2025-10",
-      "url": "https://doi.org/10.63878/jalt1314",
-      "category": "content-generation",
-      "subcategory": "method",
-      "authors": [
-        "Sidra Sohail",
-        "Shumaila Parveen",
-        "Than Dar"
-      ],
-      "abstract": "The integration of generative artificial intelligence (GenAI) tools such as ChatGPT, Claude, and Gemini into educational contexts has ushered in a paradigm shift in how teaching, learning, and assessment are designed and delivered. This study investigates the multifaceted role of GenAI in transforming educational practices, drawing insights from educators and learners across secondary and tertiary institutions. Employing a mixed-methods approach, the research explores how GenAI supports instructional efficiency, personalized learning, and novel assessment formats, while also raising concerns regarding academic integrity, policy clarity, and digital equity. Quantitative survey data (n = 300) reveals that a significant portion of educators use GenAI for lesson planning, grading support, and content generation, reporting time savings and increased differentiation. Students report using GenAI for idea generation, language refinement, and exam preparation, citing increased confidence and comprehension. However, both groups express uncertainty about ethical boundaries and inconsistent institutional guidelines. Thematic analysis of interviews (n = 40) surfaces four core themes: empowerment through personalization, enhanced efficiency with caveats, ethical ambiguity, and the urgent need for AI literacy and policy development. This study contributes to the emerging literature on AI in education by offering a nuanced, data-driven understanding of the promises and perils of GenAI adoption. The findings emphasize the need for rethinking pedagogical design, assessment models, and institutional policies to ensure that GenAI is integrated responsibly, equitably, and effectively. The study concludes with actionable recommendations for educators, policymakers, and technology developers to co-create future-ready educational ecosystems that preserve human creativity, integrity, and critical thinking.",
-      "venue": "Journal of Applied Linguistics and TESOL (JALT)"
     },
     {
       "title": "Research on AI-enabled Supporting Approaches for Incorporating Literary Creative Expression into Chinese Micro-teaching",
@@ -26119,18 +26057,6 @@
       ],
       "abstract": "Urban-rural gaps in digital pedagogical readiness among preservice teachers pose persistent challenges to achieving Sustainable Development Goal 4 (SDG4). Although AI-powered instructional systems are increasingly introduced in teacher education to support real-time feedback, personalised learning, and data-informed pedagogical decision-making, empirical evidence regarding preservice teachers' acceptance of such systems and their actual pedagogical impact remains limited. This study examines preservice EFL teachers' perceptions of an AI-powered synchronous classroom (AISC) learning environment, the effects of the AISC-multimodal learning analytics (MMLA) model on teaching quality and student learning outcomes during microteaching practice, and the role of AI-generated multimodal analytics in supporting pedagogical decision-making and professional competence. A quantitative quasi-experimental design involved 100 preservice EFL teachers from four teacher education institutes, assigned to an intervention group (n = 50) that used the AISC-MMLA system during synchronous microteaching or a control group (n = 50) that engaged in conventional synchronous microteaching without AI-supported analytics. Data were collected using a validated AISC Perception Scale and AI-generated multimodal indicators-speech analytics, attention-related metrics, and interaction logs-and analysed with independent-samples t-tests and multiple regression. The intervention group reported significantly more positive perceptions of the AISC environment (M = 4.28, SD = 0.51), demonstrated higher teaching quality (β = 0.42, p < .001), and achieved greater student learning gains (β = 0.37, p < .001). AI-generated multimodal analytics provided actionable real-time feedback that enhanced preservice teachers' technology-mediated pedagogical competence. The AISC model, strengthened by MMLA-driven insights, offers a scalable and data-informed pathway to improving teaching quality and enhancing student learning outcomes in underserved contexts, helping reduce pedagogical gaps between urban and rural training environments and equipping preservice teachers with the digital competencies required for future-ready classrooms.",
       "venue": "Journal of International Education and Development"
-    },
-    {
-      "title": "The Role of AI in Teacher Professional Development: Implications for AI Literacy and Training",
-      "date": "2025-03",
-      "url": "https://researchcorridor.org/article/view/246",
-      "category": "teacher-support",
-      "subcategory": "evaluation",
-      "authors": [
-        "Kiran Fatima"
-      ],
-      "abstract": "Artificial Intelligence (AI) is transforming various aspects of education, including teacher professional development (TPD). As AI-driven tools become more integrated into educational settings, teachers must develop AI literacy and acquire necessary training to effectively utilize AI in classrooms. This study explores the role of AI in TPD, focusing on how AI-powered platforms support teacher learning, instructional design, and personalized professional growth. AI-driven analytics, intelligent tutoring systems, and adaptive learning platforms provide educators with real-time feedback, lesson planning support, and automated assessment tools, thereby enhancing their pedagogical effectiveness (Chen & Zhang, 2023). Additionally, AI-based chatbots and virtual assistants serve as professional learning companions, offering on-demand guidance for teachers (Smith & Johnson, 2021). However, despite its benefits, AI integration in TPD presents challenges, including ethical concerns, biases in AI algorithms, and resistance to technological adoption among educators (Garcia & Thomas, 2021). This research emphasizes the importance of AI literacy programs that equip teachers with the knowledge to critically assess AI-driven recommendations and ethically apply AI in teaching practices (Robinson & Clarke, 2023). The study also highlights the need for continuous professional development initiatives that ensure educators remain updated with emerging AI advancements in education (Davis & Wilson, 2020). Findings suggest that AI-supported TPD enhances teacher engagement, facilitates differentiated instruction, and reduces administrative burdens, allowing teachers to focus on student-centered learning (Kim & Park, 2023). The study concludes that for AI to be effectively utilized in teacher training, structured AI literacy programs and ongoing professional development initiatives must be implemented. These findings provide valuable insights for policymakers, educational institutions, and technology developers aiming to integrate AI into teacher training programs.",
-      "venue": "AI EDIFY Journal"
     },
     {
       "title": "Re-thinking Teacher Competence in the Age of Generative AI: Beyond Digital Literacy in English Language Teaching",
@@ -26197,19 +26123,6 @@
       "venue": "Annals of economics and finance"
     },
     {
-      "title": "Digital Learning Environments and Student Satisfaction: A Learning Analytics Perspective",
-      "date": "2026-10",
-      "url": "https://doi.org/10.34190/ecel.25.1.5521",
-      "category": "learning-analytics",
-      "subcategory": "method",
-      "authors": [
-        "Sarmite Mickevica",
-        "Signe Bāliņa"
-      ],
-      "abstract": "Higher education is increasingly characterised by heterogeneous student populations, digitally mediated learning environments, and the growing use of artificial intelligence (AI). This study examines how student complexity, digital readiness, learning-environment preferences, and perceived employability may inform the development of AI-enabled Student Relationship Management (SRM). The conceptual framework integrates relationship marketing, the Industrial Marketing and Purchasing (IMP) network perspective, the Nordic School’s value co-creation logic, and learning analytics. Using EUROSTUDENT 8 data, the study combines a comparative descriptive analysis of six European higher education systems with exploratory correlation analysis across all countries for which comparable indicators are available. The findings reveal a pronounced “working student” profile among mature learners, characterised by substantial employment alongside continued academic commitments. Digital access and self-assessed professional digital skills are comparatively well-established across age groups, while high digital readiness shows no meaningful association with high perceived employability. Most importantly, greater online-learning intensity does not automatically produce stronger alignment with student preferences. Higher employment intensity is associated with stronger preferences for online learning, yet some mature student groups experience more online provision than they would ideally prefer. The findings therefore highlight a critical distinction between digitalisation and flexibility. AI-enabled SRM may contribute by supporting adaptive alignment between institutional delivery models, student circumstances, and differentiated support needs rather than by increasing digital intensity alone. The study contributes to educational technology and relationship-management literature by demonstrating that the strategic necessity of AI-enabled SRM arises primarily from growing student complexity and institutional adaptability challenges rather than from deficiencies in baseline digital readiness.",
-      "venue": "European Conference on e-Learning"
-    },
-    {
       "title": "The Ethical Compass of Digital Classrooms: Teachers’ Perspectives on AI Ethics in Education",
       "date": "2026-03",
       "url": "https://doi.org/10.29329/tayjournal.2026.1427.04",
@@ -26234,18 +26147,6 @@
       "venue": "DergiPark"
     },
     {
-      "title": "DESIGNING A STUDENT-CENTRIC FRAMEWORK FOR EXPLAINABLE AI IN ADAPTIVE LEARNING SYSTEMS: TOWARDS TRANSPARENT, TRUSTWORTHY, AND ETHICAL AI IN EDUCATION",
-      "date": "2025-07",
-      "url": "https://doi.org/10.63878/qrjs12",
-      "category": "ethics",
-      "subcategory": "method",
-      "authors": [
-        "Hareem Arif"
-      ],
-      "abstract": "The integration of Artificial Intelligence (AI) technologies into educational environments—particularly through Adaptive Learning Systems (ALS)—has fundamentally transformed the delivery of instruction and personalized learning. These intelligent systems leverage machine learning algorithms to continuously analyze learner data and adapt content, pacing, and pedagogical strategies to individual student needs, leading to enhanced engagement and improved learning outcomes. However, this rapid digital evolution has surfaced critical concerns about the opacity, fairness, and accountability of AI-driven decisions. Often referred to as “black-box” systems, many AI models offer little to no insight into how they arrive at recommendations or interventions, thereby posing challenges related to transparency, interpretability, trust, and ethical governance. This paper argues that to responsibly integrate AI in education, especially in contexts where student data and futures are at stake, it is essential to move beyond system performance and embrace Explainable AI (XAI)—a design philosophy and technical paradigm focused on making AI decision-making understandable to humans. We propose a student-centric framework for XAI in ALS, which places learners and educators at the center of AI design and deployment processes. The framework is informed by interdisciplinary literature and practical case studies in educational technology and AI ethics. It emphasizes three foundational pillars: (1) Human-centered design, which ensures that AI interfaces and feedback mechanisms are accessible and usable by students and educators alike; (2) Stakeholder collaboration, which fosters ongoing dialogue between developers, teachers, learners, ethicists, and policymakers; and (3) Ethical integration, which embeds principles such as fairness, inclusivity, data privacy, and algorithmic accountability into the development lifecycle of adaptive learning tools. The framework also outlines actionable strategies to ensure that explanations provided by AI systems are contextually meaningful, developmentally appropriate, and pedagogically aligned. It considers the differentiated cognitive needs of various learner groups and promotes educational transparency as a right, not a privilege. Ultimately, this student-centric XAI framework aims to cultivate trustworthy, ethical, and pedagogically sound AI systems that not only support learning but also uphold the rights, agency, and dignity of learners in the digital age. By advocating for transparency and ethical accountability, this work contributes to the growing body of research on responsible AI in education and offers practical guidance for institutions aiming to deploy adaptive technologies in equitable and explainable ways.",
-      "venue": "Qualitative Research Journal for Social Studies"
-    },
-    {
       "title": "Ethical Considerations in AI",
       "date": "2026-12",
       "url": "https://doi.org/10.1108/978-1-83742-630-020271013",
@@ -26258,19 +26159,6 @@
       ],
       "abstract": "Artificial intelligence (AI) has moved from a supplemental digital tool to an innovative catalyst in healthcare, education, business, public administration, and the arts. AI can bring major benefits in terms of efficiency, personalization and scalability, but its widespread deployment raises important ethical concerns related to privacy, bias, transparency, accountability, and human oversight. This research looks at the ethical consequences of using AI in mental health, a particularly sensitive area where algorithmic decisions can have a huge impact on people’s health. This study adopted a mixed-methods approach, incorporating a bibliometric analysis based on Lotka’s and Bradford’s Laws alongside an in-depth analysis of ethical dilemmas in AI-enhanced mental healthcare. The bibliometric analysis shows an interdisciplinary, fast-moving research area with key authors, core journals, and emerging publication trends at the intersection of AI, healthcare, technology, and policy. This study discusses ethical dilemmas in psycho-diagnostic algorithms, digital phenotyping, conversational agents (CAs), and generative AI. It points out problems of algorithmic bias, the absence of regulatory mechanisms, insufficient informed consent, low transparency, and the growing risk of psychological dependence. To tackle these challenges, the chapter proposes an integrated lifecycle governance framework that combines principles of biomedical ethics, the ethics of care, and AI governance. The framework emphasizes clinical validation, participatory design, fairness auditing, ongoing evaluation, and accountability after deployment. These findings contribute to the responsible AI discourse by highlighting the role of ethical alignment in AI-driven mental healthcare for safety, equity, transparency, and public trust, thereby enabling a human-centered and reliable mental health ecosystem.",
       "venue": "Emerald Group Publishing Limited eBooks"
-    },
-    {
-      "title": "Beyond Engagement: A Human Flourishing Framework for Emotion-Aware AI in Education",
-      "date": "2026-10",
-      "url": "https://doi.org/10.34190/ecel.25.1.5456",
-      "category": "ethics",
-      "subcategory": "evaluation",
-      "authors": [
-        "Spyros Kontis",
-        "Sofia Anastasiadou"
-      ],
-      "abstract": "Emotion-aware artificial intelligence (AI) is increasingly used to infer learners' affective states, such as frustration, confusion, or engagement, and to adapt instruction in response. These capabilities may make learning environments more responsive, but they also raise questions about privacy, surveillance, bias, and the treatment of emotional experience as data. Evaluation has therefore moved beyond accuracy alone. Trustworthy AI stresses transparency and oversight; AI Ethics adds fairness and harm prevention; Human-Centred AI foregrounds learner agency. These perspectives are necessary, yet they do not fully settle a further educational question: against what longer-term human purpose should emotion-aware AI be judged? This conceptual paper proposes the Human Flourishing Framework (HFF) as a normative evaluative perspective for addressing that question. It is not presented as a computational layer or a causal model. Instead, it examines the conditions created around AI-mediated learning within a wider educational ecosystem. The framework organises five dimensions, Emotional Autonomy, Psychological Safety, Transparency and Data Dignity, Fairness and Inclusion, and Human Flourishing, across Foundation, Empowerment, and Outcome layers. Its purpose is to examine whether the design and use of emotion-aware AI support or constrain learners' longer-term development, without attributing flourishing to the technology itself. The paper clarifies the framework's epistemological and theoretical positioning, distinguishes flourishing from related concepts such as capability, agency, and self-regulation, and translates the HFF dimensions into indicative system requirements. The contribution is conceptual rather than empirical. The framework has not yet been validated or operationalised as a measurement model; future work will therefore require longitudinal, multi-level, and cross-cultural research capable of studying AI-mediated learning within its wider educational context.",
-      "venue": "European Conference on e-Learning"
     },
     {
       "title": "AI systems for generation and grading of mathematics questions",
@@ -26311,19 +26199,6 @@
       ],
       "abstract": "The rapid integration of generative artificial intelligence (GenAI) into higher education has created opportunities for learning while raising concerns about its potential cognitive, behavioural, and academic consequences. This systematic review examines these risks and explores their implications for students and higher education institutions. The conceptual foundation is grounded in Self-Regulated Learning Theory which explains how students regulate their cognitive processes and learning behaviours, providing a framework for understanding potential GenAI-related risks to learning and academic performance. The included research encompasses surveys, qualitative investigations, and experimental and quasi-experimental designs across diverse educational contexts. Findings indicate concerns involving cognitive offloading, reduced independent reasoning, cognitive fatigue, AI dependence, procrastination, assignment delegation, academic integrity, and the reliability of AI-generated information. However, the evidence also demonstrates potential benefits for writing development, feedback, and problem-solving when AI is incorporated into structured learning activities. The review highlights that outcomes depend on patterns of use, student engagement, and instructional design. It recommends strengthening AI literacy, establishing transparent institutional policies, and designing assessments that preserve independent thinking and academic responsibility. By integrating three interconnected risk domains, this review provides a comprehensive perspective on the challenges of GenAI adoption and identifies priorities for future research into responsible educational integration.",
       "venue": "Interpersona An International Journal on Personal Relationships"
-    },
-    {
-      "title": "AI-Driven Content Creation and Curation in Digital Marketing Education: Tools and Techniques",
-      "date": "2024-05",
-      "url": "https://doi.org/10.62904/8fbh3144",
-      "category": "survey",
-      "subcategory": "method",
-      "authors": [
-        "Bismanjeet Singh",
-        "Ajay Kumar Pathania"
-      ],
-      "abstract": "This research paper investigates the utilization of artificial intelligence (AI) technologies for content creation and curation within the realm of digital marketing education and its subsequent impact on student engagement and learning outcomes. As digital marketing continues to evolve rapidly, educators are increasingly turning to AI-driven tools to tailor content delivery to the individual needs and preferences of students. Drawing upon a comprehensive review of literature spanning AI, education, and digital marketing, this study establishes a theoretical framework to elucidate the mechanisms through which AI-driven content influences student learning experiences. Employing a mixed-methods research design, the study incorporates both quantitative surveys and qualitative interviews to gather insights from students and instructors alike. The results reveal compelling trends indicating that AI-driven content not only enhances student engagement but also contributes to improved learning outcomes by fostering deeper comprehension and retention of digital marketing concepts. However, amidst the myriad benefits, the study also uncovers challenges such as algorithm bias and technological limitations that warrant careful consideration. This paper underscores the critical importance of pedagogical innovation and the ethical use of AI technologies in digital marketing education. By harnessing the power of AI to deliver personalized, adaptive learning experiences, educators can empower students to thrive in an increasingly competitive and dynamic industry landscape. Ultimately, this research contributes to a deeper understanding of the transformative potential of AI in shaping the future of education and preparing students for success in the ever-evolving field of digital marketing.",
-      "venue": "International Journal of Engineering Science and Humanities"
     },
     {
       "title": "Challenges and Opportunities of Generative AI in Higher Education: A Theme-Based Review and the GRAIL-HE Framework for Responsible Adoption",
