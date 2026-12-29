@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 1,949 papers across 8 categories
+**Generated:** 2026-12-29  
+**Corpus:** 2,156 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Assessment & Automated Feedback | 324 |
-| 2 | Ethics, Fairness & Privacy | 281 |
-| 3 | Adaptive & Personalized Learning | 252 |
-| 4 | Learning Analytics & Student Modeling | 230 |
-| 5 | Intelligent Tutoring Systems | 226 |
-| 6 | Content Generation & Lesson Planning | 225 |
-| 7 | Surveys & Reviews | 207 |
-| 8 | Teacher Support & Classroom Analytics | 204 |
+| 1 | Assessment & Automated Feedback | 353 |
+| 2 | Ethics, Fairness & Privacy | 332 |
+| 3 | Adaptive & Personalized Learning | 271 |
+| 4 | Learning Analytics & Student Modeling | 257 |
+| 5 | Surveys & Reviews | 244 |
+| 6 | Intelligent Tutoring Systems | 236 |
+| 7 | Teacher Support & Classroom Analytics | 235 |
+| 8 | Content Generation & Lesson Planning | 228 |
 
 **Time span:** 2022–2026 (median year 2024)
-**Dominant aspects:** Evaluation (995), Method (845), Theory (62)
+**Dominant aspects:** Evaluation (1095), Method (944), Theory (67)
 
 ---
 
@@ -29,14 +29,14 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Teacher Support | 204 | 164 | 30 | +447% | 80% | 13.7 |
-| Content Generation | 225 | 162 | 47 | +245% | 72% | 13.5 |
-| Intelligent Tutoring | 226 | 138 | 56 | +146% | 61% | 11.5 |
-| Adaptive Learning | 252 | 160 | 71 | +125% | 64% | 13.3 |
-| Ethics | 281 | 178 | 83 | +114% | 63% | 14.8 |
-| Survey | 207 | 112 | 54 | +107% | 54% | 9.3 |
-| Learning Analytics | 230 | 111 | 55 | +102% | 48% | 9.2 |
-| Assessment | 324 | 185 | 107 | +73% | 57% | 15.4 |
+| Teacher Support | 235 | 187 | 37 | +405% | 80% | 15.6 |
+| Content Generation | 228 | 164 | 48 | +242% | 72% | 13.7 |
+| Intelligent Tutoring | 236 | 141 | 60 | +135% | 60% | 11.8 |
+| Adaptive Learning | 271 | 173 | 77 | +125% | 64% | 14.4 |
+| Ethics | 332 | 209 | 102 | +105% | 63% | 17.4 |
+| Survey | 244 | 129 | 66 | +96% | 53% | 10.8 |
+| Learning Analytics | 257 | 119 | 64 | +86% | 46% | 9.9 |
+| Assessment | 353 | 195 | 120 | +62% | 55% | 16.2 |
 
 ---
 
@@ -48,10 +48,10 @@
 | `assessment/theory` | 2 |
 | `intelligent-tutoring/application` | 3 |
 | `learning-analytics/theory` | 3 |
-| `survey/application` | 3 |
 | `assessment/application` | 4 |
 | `content-generation/theory` | 5 |
-| `learning-analytics/application` | 5 |
+| `ethics/application` | 5 |
+| `survey/application` | 5 |
 
 ---
 
@@ -60,7 +60,7 @@
 
 ### Assessment & Automated Feedback (`assessment`)
 
-**Corpus size:** 324 papers
+**Corpus size:** 353 papers
 
 **Recent papers:**
 
@@ -72,7 +72,7 @@
 
 ### Ethics, Fairness & Privacy (`ethics`)
 
-**Corpus size:** 281 papers
+**Corpus size:** 332 papers
 
 **Recent papers:**
 
@@ -84,7 +84,7 @@
 
 ### Adaptive & Personalized Learning (`adaptive-learning`)
 
-**Corpus size:** 252 papers
+**Corpus size:** 271 papers
 
 **Recent papers:**
 
@@ -96,7 +96,7 @@
 
 ### Learning Analytics & Student Modeling (`learning-analytics`)
 
-**Corpus size:** 230 papers
+**Corpus size:** 257 papers
 
 **Recent papers:**
 
@@ -106,33 +106,9 @@
 
 ---
 
-### Intelligent Tutoring Systems (`intelligent-tutoring`)
-
-**Corpus size:** 226 papers
-
-**Recent papers:**
-
-- [2026-12] Brain-Wave Driven Offline Audio-Book Reader, Interactive AI Tutor, and Intelligent Sleep-Cycle  — https://doi.org/10.5281/zenodo.24714123
-- [2026-12] Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier — https://arxiv.org/abs/2612.02860
-- [2026-12] Intelligent Tutoring Systems and Adaptive Learning Technologies — https://doi.org/10.2174/9798898819125126010005
-
----
-
-### Content Generation & Lesson Planning (`content-generation`)
-
-**Corpus size:** 225 papers
-
-**Recent papers:**
-
-- [2026-12] EFL professors’ continuance intention to use ChatGPT in Iraqi Kurdistan higher education — https://doi.org/10.1007/s44163-026-02961-y
-- [2026-12] Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge — https://arxiv.org/abs/2612.02922
-- [2026-12] AI Tools for Faculty: A Hands-on Guide to Teaching, Learning, Evaluation, Administration and Le — https://doi.org/10.5281/zenodo.25294842
-
----
-
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 207 papers
+**Corpus size:** 244 papers
 
 **Recent papers:**
 
@@ -142,15 +118,39 @@
 
 ---
 
+### Intelligent Tutoring Systems (`intelligent-tutoring`)
+
+**Corpus size:** 236 papers
+
+**Recent papers:**
+
+- [2026-12] Brain-Wave Driven Offline Audio-Book Reader, Interactive AI Tutor, and Intelligent Sleep-Cycle  — https://doi.org/10.5281/zenodo.24714123
+- [2026-12] Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier — https://arxiv.org/abs/2612.02860
+- [2026-12] Intelligent Tutoring Systems and Adaptive Learning Technologies — https://doi.org/10.2174/9798898819125126010005
+
+---
+
 ### Teacher Support & Classroom Analytics (`teacher-support`)
 
-**Corpus size:** 204 papers
+**Corpus size:** 235 papers
 
 **Recent papers:**
 
 - [2026-12] Teacher Readiness to Integrate Artificial Intelligence into Classroom Instruction in Bangladesh — https://doi.org/10.54536/ajds.v4i2.9025
 - [2026-12] Teaching in the Mirror: Hermeneutic Phenomenology of Teacher Identity and Emotional Agency in A — https://doi.org/10.1016/j.amper.2026.100298
 - [2026-12] Learning to Teach AI by Teaching AI: A Self-Study of a University Teacher Educator's AI-TPACK D — https://doi.org/10.57760/sciencedb.01e2p
+
+---
+
+### Content Generation & Lesson Planning (`content-generation`)
+
+**Corpus size:** 228 papers
+
+**Recent papers:**
+
+- [2026-12] EFL professors’ continuance intention to use ChatGPT in Iraqi Kurdistan higher education — https://doi.org/10.1007/s44163-026-02961-y
+- [2026-12] Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge — https://arxiv.org/abs/2612.02922
+- [2026-12] AI Tools for Faculty: A Hands-on Guide to Teaching, Learning, Evaluation, Administration and Le — https://doi.org/10.5281/zenodo.25294842
 
 ---
 
