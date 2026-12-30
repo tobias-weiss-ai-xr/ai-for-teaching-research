@@ -28929,6 +28929,99 @@
       ],
       "abstract": "The rapid integration of generative artificial intelligence (AI) in higher education since 2023 has outpaced institutional preparedness, creating a persistent gap between student practices and established ethical standards. This paper draws on mixed-method surveys and a focused literature review to examine student motivations, ethical dilemmas, gendered responses, and institutional readiness for AI adoption. We find that 92% of students use AI tools primarily to save time and improve work quality, yet only 36% receive formal guidance, producing a de facto \"shadow pedagogy\" of unguided workflows. Notably, 18% of students reported integrating AI-constructed material into assignments, which suggests confusion about integrity expectations and compromises the integrity of the assessment. Female students expressed greater concern about abuse and distortion of information than male students, revealing a gendered difference in awareness of risk and AI literacies. Correspondingly, 72% of educators use AI, but only 14% feel at ease doing so, reflecting limited training and uneven policy responses. We argue that institutions must adopt comprehensive AI literacy programs that integrate technical skills and ethical reasoning, alongside clear AI-use policies and assessment practices that promote transparency. The paper proposes an Ethical AI Integration Model centered on literacy, gender-inclusive support, and assessment redesign to guide responsible adoption, protect academic integrity, and foster equitable educational outcomes in an AI-driven landscape.",
       "venue": "arXiv"
+    },
+    {
+      "title": "Deep Learning and Transformer Models for Educational Chatbots: Enhancing Intelligent Tutoring Systems",
+      "date": "2025-09",
+      "url": "https://doi.org/10.4018/979-8-3373-6791-0.ch005",
+      "category": "intelligent-tutoring",
+      "subcategory": "method",
+      "authors": [
+        "Siva Subramanian R",
+        "G. Anurekha",
+        "C. Gomathi"
+      ],
+      "abstract": "The integration of deep learning and transformer models has revolutionized educational chatbots, enhancing the capabilities of intelligent tutoring systems (ITS). This chapter explores the evolution of AI-driven chatbots, focusing on Recurrent Neural Networks (RNNs), Long Short-Term Memory (LSTM), Convolutional Neural Networks (CNNs), and reinforcement learning for adaptive learning experiences. Additionally, transformer-based models enable superior natural language understanding (NLU), improving chatbot interactions in education. Key applications include personalized tutoring, automated grading, multilingual support, and student progress tracking. However, challenges such as data bias, explainability, privacy concerns, and scalability persist. Future advancements in few-shot learning, knowledge graphs, sentiment-aware tutoring, and AI-human collaboration will further enhance AI-powered education. This chapter highlights emerging trends, challenges, and research directions in AI-driven intelligent tutoring systems.",
+      "venue": "Advances in computational intelligence and robotics book series"
+    },
+    {
+      "title": "MAESTRO: Multilingual AI-driven Educational System for TRaining and Online learning",
+      "date": "2026-12",
+      "url": "https://hdl.handle.net/10125/114325",
+      "category": "content-generation",
+      "subcategory": "evaluation",
+      "authors": [
+        "Yijun Zhao",
+        "Fernando Martinez",
+        "Joseph Margolis"
+      ],
+      "abstract": "Generative AI and large language models (LLMs) have transformed education by enabling a new generation of AI agents that facilitate scalability, accessibility, and personalization. However, many of these tools function in isolation, and an integrated platform that delivers a cohesive pedagogical learning experience has yet to emerge. This paper presents MAESTRO, a comprehensive AI-powered platform designed to streamline the creation and delivery of educational content. For instructors, MAESTRO offers two content generation pipelines that transform existing slide decks or text-based lesson outlines into narrated video lectures using LLMs, voice cloning, and text-to-speech technologies. For students, the system provides a dedicated workspace to browse and view these lectures at their own pace, along with a safeguarded chatbot that supports real-time, context-aware Q&A on the lecture material. MAESTRO reduces the time and effort required of instructors, supports multilingual delivery, and promotes accessibility for students in diverse educational settings. Evaluation of the system was conducted by releasing two MAESTRO-generated sample lectures that supplemented traditional instruction in three data mining courses at a U.S. institution. Feedback from students during these initial deployments indicated strong engagement and generally positive reception. Public access to sample lectures is provided, with plans to expand the content library and support a broader range of learners.",
+      "venue": "ScholarSpace (University of Hawaii at Manoa)"
+    },
+    {
+      "title": "FROM ALGORITHMS TO ACTION: DESIGNING EXPLAINABLE, HUMAN-CENTERED AI DASHBOARDS FOR EDUCATORS",
+      "date": "2026-12",
+      "url": "https://doi.org/10.5281/zenodo.25720802",
+      "category": "teacher-support",
+      "subcategory": "method",
+      "authors": [
+        "DR MITAL VORA"
+      ],
+      "abstract": "FROM ALGORITHMS TO ACTION: DESIGNING EXPLAINABLE, HUMAN-CENTERED AI DASHBOARDS FOR EDUCATORS DR. MITAL VORA ASSISTANT PROFESSOR, T. N. RAO COLLEGE, RAJKOT Abstract Artificial Intelligence (AI) is increasingly used in education to analyze student data, identify learning patterns, predict academic problems, and support teaching decisions. However, predictions alone are not enough for educational decision-making. Teachers need to understand why an AI system produces a particular result, what is the meaning of that result from a classroom context, and what action may be appropriate. This chapter presents a conceptual framework for designing explainable, human-centered AI dashboards for educators. It draws on existing research in explainable AI (XAI), learning analytics, and human-centered AI. The proposed framework consists of seven interconnected layers: Educational Data, AI Analytics, Explainability, Pedagogical Translation, Human-Centered Dashboard, Teacher Decision and Feedback and Improvement. Its central contribution is the Pedagogical Translation Layer that links technical explanations to meaningful educational interpretations and potential teaching responses. The framework places teachers at the center of decision-making and emphasizes transparency, privacy, fairness and oversight by humans. As a conceptual proposal it has to be assessed in future in real educational environments. Keywords: Explainable AI, learning analytics, human-centered AI, educational dashboards, teacher decision-making",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "title": "ผลการจัดการเรียนรู้แบบซิปปา (CIPPA) ในรายวิชาสังคมศึกษา ศาสนา และวัฒนธรรม ที่มีต่อทักษะ การคิดวิเคราะห์ ผลสัมฤทธิ์ทางการเรียน และความพึงพอใจของนักเรียนชั้นประถมศึกษาปีที่ 3",
+      "date": "2026-12",
+      "url": "https://so01.tci-thaijo.org/index.php/CAS/article/view/293154",
+      "category": "learning-analytics",
+      "subcategory": "evaluation",
+      "authors": [
+        "Prapatsorn Nava",
+        "Rattanaporn Kongpolprom"
+      ],
+      "abstract": "This research aimed to examine: 1) formative analytical thinking skills compared against a 70% criterion; 2) posttest learning achievement compared against a 70% criterion; and 3) satisfaction of Grade 3 students in Social Studies, Religion, and Culture on Basic Economics taught using the CIPPA Model. A pre-experimental one-group posttest-only design combined with formative assessment was employed. The target group consisted of all 11 Grade 3 students (complete population without sampling) enrolled in the second semester of the 2025 academic year at Ban Phon Than School, under the Roi Et Primary Educational Service Area Office 2. The research instruments included: 1) eight CIPPA Model lesson plans (8 hours); 2) a 40-item four-choice analytical thinking test administered cumulatively at the end of each lesson plan (5 items per plan, IOC > 0.50); 3) a 30-item four-choice learning achievement test (IOC > 0.50, KR-20 = 0.82 specifically for the achievement test); and 4) an 8-item five-point rating scale satisfaction questionnaire. Data were analyzed using population mean (), population standard deviation (), and percentage. The findings revealed that: 1) students, cumulative formative analytical thinking score averaged 36.09 out of 40 ( = 1.68), or 90.23%; 2) students, posttest learning achievement score averaged 24.64 out of 30 ( = 1.82), or 82.12%, with both exceeding the 70% criterion and all students passing; and 3) students' overall satisfaction was at a high level ( = 4.32, = 0.37).",
+      "venue": "College of Asian Scholar Journal"
+    },
+    {
+      "title": "ChatGPT as a Stable and Fair Tool for Automated Essay Scoring",
+      "date": "2025-07",
+      "url": "https://doi.org/10.3390/educsci15080946",
+      "category": "assessment",
+      "subcategory": "evaluation",
+      "authors": [
+        "Francisco García-Varela",
+        "Miguél Nussbaum",
+        "Marcelo Mendoza"
+      ],
+      "abstract": "The evaluation of open-ended questions is typically performed by human instructors using predefined criteria to uphold academic standards. However, manual grading presents challenges, including high costs, rater fatigue, and potential bias, prompting interest in automated essay scoring systems. While automated essay scoring tools can assess content, coherence, and grammar, discrepancies between human and automated scoring have raised concerns about their reliability as standalone evaluators. Large language models like ChatGPT offer new possibilities, but their consistency and fairness in feedback remain underexplored. This study investigates whether ChatGPT can provide stable and fair essay scoring—specifically, whether identical student responses receive consistent evaluations across multiple AI interactions using the same criteria. The study was conducted in two marketing courses at an engineering school in Chile, involving 40 students. Results showed that ChatGPT, when unprompted or using minimal guidance, produced volatile grades and shifting criteria. Incorporating the instructor’s rubric reduced this variability but did not eliminate it. Only after providing an example-rich rubric, a standardized output format, low temperature settings, and a normalization process based on decision tables did ChatGPT-4o demonstrate consistent and fair grading. Based on these findings, we developed a scalable algorithm that automatically generates effective grading rubrics and decision tables with minimal human input. The added value of this work lies in the development of a scalable algorithm capable of automatically generating normalized rubrics and decision tables for new questions, thereby extending the accessibility and reliability of automated assessment.",
+      "venue": "Education Sciences"
+    },
+    {
+      "title": "Physicians and AI in healthcare: insights from a mixed-methods study in Poland on adoption and challenges",
+      "date": "2025-03",
+      "url": "https://doi.org/10.3389/fdgth.2025.1556921",
+      "category": "survey",
+      "subcategory": "evaluation",
+      "authors": [
+        "Ewelina Kowalewska"
+      ],
+      "abstract": "Introduction: Understanding healthcare professionals' attitudes towards artificial intelligence (AI) in medicine is crucial for improving patient care and clinical practice. This study combines a systematic review and a survey targeting Polish physicians to explore these attitudes. While many healthcare professionals express enthusiasm and readiness for AI integration, others remain skeptical due to concerns about reliability, ethical implications, and legal accountability. The systematic review highlighted AI's potential benefits, such as improved diagnostic accuracy and workflow efficiency, alongside challenges like data privacy and the need for validation in atypical scenarios. Materials and methods: This study combines insights from a systematic review and a targeted survey to assess healthcare professionals' attitudes toward AI. The survey focused on Polish physicians, a group uniquely positioned to provide insights due to their healthcare system's specific challenges. Results: The survey revealed optimism among Polish physicians (n86), with 68% ready to adopt AI tools, but underscored the necessity of tailored education and clear implementation guidelines. Discussion: This study provides valuable insights into the dual narrative of optimism and skepticism surrounding AI in healthcare, emphasizing the importance of addressing barriers to maximize its benefits globally.",
+      "venue": "Frontiers in Digital Health"
+    },
+    {
+      "title": "Investigating The Impact of Artificial Intelligence on Quality Assurance in Higher Education: A Systematic Review",
+      "date": "2025-10",
+      "url": "https://doi.org/10.70670/sra.v3i4.1183",
+      "category": "survey",
+      "subcategory": "evaluation",
+      "authors": [
+        "Muhammad Ehtsham",
+        "Faisal Imran",
+        "Khalid Feroz Channa"
+      ],
+      "abstract": "This systematic review investigated the influence of artificial intelligence on quality assurance practices within higher education institutions located in Pakistan, considering the Revised Quality Assurance Framework of the Higher Education Commission. The researchers focused on 20 public and private universities in the four provinces of Pakistan and the federally administered territories of the Pakistan region, analyzing the incorporation of AI across the three components of the framework: PREE (8 standards), RIPE (16 standards), and REEQAB (14 standards). The studies employed a mixed-methods design, integrating the analysis of documents on institutional quality assurance - reports, HEC policies and AI implementation in conjunction with structured surveys and semi-structured interviews with quality assurance leads, academic managers and educators. The systematic review was guided by the PRISMA approach, using documents dated 2015-2025. The answer AI technologies brought significant advancements in the automation of curriculum assessment and accreditation, the evaluation of research, and the monitoring of quality and control systems. The main challenges identified respond to insufficient infrastructure, weak technical capacities, poor finances and organizational reluctance to change. The most marked disparity in the degree of AI uptake provision across the country was evident in the difference in implementation between urban and rural institutions. The urban institutions of education AI displayed far more advanced implementation than their rural counterparts. Results underlined the necessity of establishing sophisticated AI training initiatives to accompany the growing investment, along with the standardization of execution frameworks and policy adjustments, to ensure AI's full capabilities are harnessed to bolster the quality assurance frameworks in Pakistani higher education institutions.",
+      "venue": "Social Science Review Archives"
     }
   ]
 }

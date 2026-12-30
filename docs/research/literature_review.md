@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-29  
-**Corpus:** 2,156 papers across 8 categories
+**Generated:** 2026-12-30  
+**Corpus:** 2,163 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Assessment & Automated Feedback | 353 |
+| 1 | Assessment & Automated Feedback | 354 |
 | 2 | Ethics, Fairness & Privacy | 332 |
 | 3 | Adaptive & Personalized Learning | 271 |
-| 4 | Learning Analytics & Student Modeling | 257 |
-| 5 | Surveys & Reviews | 244 |
-| 6 | Intelligent Tutoring Systems | 236 |
-| 7 | Teacher Support & Classroom Analytics | 235 |
-| 8 | Content Generation & Lesson Planning | 228 |
+| 4 | Learning Analytics & Student Modeling | 258 |
+| 5 | Surveys & Reviews | 246 |
+| 6 | Intelligent Tutoring Systems | 237 |
+| 7 | Teacher Support & Classroom Analytics | 236 |
+| 8 | Content Generation & Lesson Planning | 229 |
 
 **Time span:** 2022–2026 (median year 2024)
-**Dominant aspects:** Evaluation (1095), Method (944), Theory (67)
+**Dominant aspects:** Evaluation (1100), Method (946), Theory (67)
 
 ---
 
@@ -29,14 +29,14 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Teacher Support | 235 | 187 | 37 | +405% | 80% | 15.6 |
-| Content Generation | 228 | 164 | 48 | +242% | 72% | 13.7 |
-| Intelligent Tutoring | 236 | 141 | 60 | +135% | 60% | 11.8 |
+| Teacher Support | 236 | 188 | 37 | +408% | 80% | 15.7 |
+| Content Generation | 229 | 165 | 48 | +244% | 72% | 13.8 |
+| Intelligent Tutoring | 237 | 141 | 61 | +131% | 60% | 11.8 |
 | Adaptive Learning | 271 | 173 | 77 | +125% | 64% | 14.4 |
 | Ethics | 332 | 209 | 102 | +105% | 63% | 17.4 |
-| Survey | 244 | 129 | 66 | +96% | 53% | 10.8 |
-| Learning Analytics | 257 | 119 | 64 | +86% | 46% | 9.9 |
-| Assessment | 353 | 195 | 120 | +62% | 55% | 16.2 |
+| Survey | 246 | 129 | 68 | +90% | 52% | 10.8 |
+| Learning Analytics | 258 | 120 | 64 | +88% | 46% | 10.0 |
+| Assessment | 354 | 195 | 121 | +61% | 55% | 16.2 |
 
 ---
 
@@ -60,7 +60,7 @@
 
 ### Assessment & Automated Feedback (`assessment`)
 
-**Corpus size:** 353 papers
+**Corpus size:** 354 papers
 
 **Recent papers:**
 
@@ -96,7 +96,7 @@
 
 ### Learning Analytics & Student Modeling (`learning-analytics`)
 
-**Corpus size:** 257 papers
+**Corpus size:** 258 papers
 
 **Recent papers:**
 
@@ -108,7 +108,7 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 244 papers
+**Corpus size:** 246 papers
 
 **Recent papers:**
 
@@ -120,7 +120,7 @@
 
 ### Intelligent Tutoring Systems (`intelligent-tutoring`)
 
-**Corpus size:** 236 papers
+**Corpus size:** 237 papers
 
 **Recent papers:**
 
@@ -132,7 +132,7 @@
 
 ### Teacher Support & Classroom Analytics (`teacher-support`)
 
-**Corpus size:** 235 papers
+**Corpus size:** 236 papers
 
 **Recent papers:**
 
@@ -144,7 +144,7 @@
 
 ### Content Generation & Lesson Planning (`content-generation`)
 
-**Corpus size:** 228 papers
+**Corpus size:** 229 papers
 
 **Recent papers:**
 
