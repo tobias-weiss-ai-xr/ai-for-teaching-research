@@ -220,20 +220,20 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2163 papers** across **8 categories**.  
+**2171 papers** across **8 categories**.  
 Sources: **arXiv** 211 (10%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| assessment | **354** | 195 | ████████████ |
-| ethics | **332** | 209 | ███████████░ |
-| adaptive-learning | **271** | 173 | █████████░░░ |
-| learning-analytics | **258** | 120 | █████████░░░ |
+| assessment | **356** | 197 | ████████████ |
+| ethics | **333** | 210 | ███████████░ |
+| adaptive-learning | **272** | 173 | █████████░░░ |
+| learning-analytics | **261** | 122 | █████████░░░ |
 | survey | **246** | 129 | ████████░░░░ |
 | intelligent-tutoring | **237** | 141 | ████████░░░░ |
-| teacher-support | **236** | 188 | ████████░░░░ |
+| teacher-support | **237** | 189 | ████████░░░░ |
 | content-generation | **229** | 165 | ████████░░░░ |
 
 ### By year
@@ -242,41 +242,41 @@ Sources: **arXiv** 211 (10%).
 |------|--------|-|
 | 2022 | 2 | █░░░░░░░░░░░ |
 | 2023 | 14 | █░░░░░░░░░░░ |
-| 2024 | 285 | ███░░░░░░░░░ |
-| 2025 | 638 | ██████░░░░░░ |
-| 2026 | 1224 | ████████████ |
+| 2024 | 286 | ███░░░░░░░░░ |
+| 2025 | 640 | ██████░░░░░░ |
+| 2026 | 1229 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Teacher Support | 236 | 15.7/mo | 80% | 488 |
+| Teacher Support | 237 | 15.8/mo | 80% | 490 |
 | Content Generation | 229 | 13.8/mo | 72% | 316 |
 | Intelligent Tutoring | 237 | 11.8/mo | 60% | 191 |
-| Adaptive Learning | 271 | 14.4/mo | 64% | 188 |
-| Ethics | 332 | 17.4/mo | 63% | 168 |
+| Adaptive Learning | 272 | 14.4/mo | 64% | 185 |
+| Ethics | 333 | 17.5/mo | 63% | 169 |
 | Survey | 246 | 10.8/mo | 52% | 142 |
-| Learning Analytics | 258 | 10.0/mo | 46% | 134 |
-| Assessment | 354 | 16.2/mo | 55% | 116 |
+| Learning Analytics | 261 | 10.2/mo | 47% | 137 |
+| Assessment | 356 | 16.4/mo | 55% | 118 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
 | benchmark | 56 | 1.31 |
-| evaluation | 369 | 1.17 |
-| framework | 547 | 1.14 |
-| human | 415 | 1.1 |
+| evaluation | 371 | 1.17 |
+| framework | 549 | 1.15 |
+| human | 417 | 1.1 |
 | dataset | 114 | 1.07 |
 | autonomous | 29 | 1.06 |
-| analysis | 406 | 1.03 |
-| system | 802 | 1.01 |
+| analysis | 410 | 1.03 |
+| system | 805 | 1.01 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 139 |
+| Zenodo (CERN European Organization for Nuclear Research) | 140 |
 | Advances in computational intelligence and robotics book series | 71 |
 | SSRN Electronic Journal | 28 |
 | arXiv | 22 |

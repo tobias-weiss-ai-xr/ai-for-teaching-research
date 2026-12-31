@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-30  
-**Corpus:** 2,163 papers across 8 categories
+**Generated:** 2026-12-31  
+**Corpus:** 2,171 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Assessment & Automated Feedback | 354 |
-| 2 | Ethics, Fairness & Privacy | 332 |
-| 3 | Adaptive & Personalized Learning | 271 |
-| 4 | Learning Analytics & Student Modeling | 258 |
+| 1 | Assessment & Automated Feedback | 356 |
+| 2 | Ethics, Fairness & Privacy | 333 |
+| 3 | Adaptive & Personalized Learning | 272 |
+| 4 | Learning Analytics & Student Modeling | 261 |
 | 5 | Surveys & Reviews | 246 |
 | 6 | Intelligent Tutoring Systems | 237 |
-| 7 | Teacher Support & Classroom Analytics | 236 |
+| 7 | Teacher Support & Classroom Analytics | 237 |
 | 8 | Content Generation & Lesson Planning | 229 |
 
 **Time span:** 2022–2026 (median year 2024)
-**Dominant aspects:** Evaluation (1100), Method (946), Theory (67)
+**Dominant aspects:** Evaluation (1105), Method (949), Theory (67)
 
 ---
 
@@ -29,14 +29,14 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Teacher Support | 236 | 188 | 37 | +408% | 80% | 15.7 |
+| Teacher Support | 237 | 189 | 37 | +411% | 80% | 15.8 |
 | Content Generation | 229 | 165 | 48 | +244% | 72% | 13.8 |
 | Intelligent Tutoring | 237 | 141 | 61 | +131% | 60% | 11.8 |
-| Adaptive Learning | 271 | 173 | 77 | +125% | 64% | 14.4 |
-| Ethics | 332 | 209 | 102 | +105% | 63% | 17.4 |
+| Adaptive Learning | 272 | 173 | 78 | +122% | 64% | 14.4 |
+| Ethics | 333 | 210 | 102 | +106% | 63% | 17.5 |
 | Survey | 246 | 129 | 68 | +90% | 52% | 10.8 |
-| Learning Analytics | 258 | 120 | 64 | +88% | 46% | 10.0 |
-| Assessment | 354 | 195 | 121 | +61% | 55% | 16.2 |
+| Learning Analytics | 261 | 122 | 64 | +91% | 47% | 10.2 |
+| Assessment | 356 | 197 | 121 | +63% | 55% | 16.4 |
 
 ---
 
@@ -60,7 +60,7 @@
 
 ### Assessment & Automated Feedback (`assessment`)
 
-**Corpus size:** 354 papers
+**Corpus size:** 356 papers
 
 **Recent papers:**
 
@@ -72,7 +72,7 @@
 
 ### Ethics, Fairness & Privacy (`ethics`)
 
-**Corpus size:** 332 papers
+**Corpus size:** 333 papers
 
 **Recent papers:**
 
@@ -84,7 +84,7 @@
 
 ### Adaptive & Personalized Learning (`adaptive-learning`)
 
-**Corpus size:** 271 papers
+**Corpus size:** 272 papers
 
 **Recent papers:**
 
@@ -96,7 +96,7 @@
 
 ### Learning Analytics & Student Modeling (`learning-analytics`)
 
-**Corpus size:** 258 papers
+**Corpus size:** 261 papers
 
 **Recent papers:**
 
@@ -132,7 +132,7 @@
 
 ### Teacher Support & Classroom Analytics (`teacher-support`)
 
-**Corpus size:** 236 papers
+**Corpus size:** 237 papers
 
 **Recent papers:**
 
