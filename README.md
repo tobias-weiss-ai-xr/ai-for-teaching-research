@@ -227,14 +227,14 @@ Sources: **arXiv** 211 (10%).
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| assessment | **356** | 197 | ████████████ |
-| ethics | **333** | 210 | ███████████░ |
-| adaptive-learning | **272** | 173 | █████████░░░ |
-| learning-analytics | **261** | 122 | █████████░░░ |
-| survey | **246** | 129 | ████████░░░░ |
-| intelligent-tutoring | **237** | 141 | ████████░░░░ |
-| teacher-support | **237** | 189 | ████████░░░░ |
-| content-generation | **229** | 165 | ████████░░░░ |
+| assessment | **356** | 177 | ████████████ |
+| ethics | **333** | 183 | ███████████░ |
+| adaptive-learning | **272** | 161 | █████████░░░ |
+| learning-analytics | **261** | 114 | █████████░░░ |
+| survey | **246** | 120 | ████████░░░░ |
+| intelligent-tutoring | **237** | 133 | ████████░░░░ |
+| teacher-support | **237** | 182 | ████████░░░░ |
+| content-generation | **229** | 159 | ████████░░░░ |
 
 ### By year
 
@@ -250,27 +250,27 @@ Sources: **arXiv** 211 (10%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Teacher Support | 237 | 15.8/mo | 80% | 490 |
-| Content Generation | 229 | 13.8/mo | 72% | 316 |
-| Intelligent Tutoring | 237 | 11.8/mo | 60% | 191 |
-| Adaptive Learning | 272 | 14.4/mo | 64% | 185 |
-| Ethics | 333 | 17.5/mo | 63% | 169 |
-| Survey | 246 | 10.8/mo | 52% | 142 |
-| Learning Analytics | 261 | 10.2/mo | 47% | 137 |
-| Assessment | 356 | 16.4/mo | 55% | 118 |
+| Teacher Support | 237 | 15.2/mo | 77% | 390 |
+| Content Generation | 229 | 13.2/mo | 69% | 264 |
+| Intelligent Tutoring | 237 | 11.1/mo | 56% | 158 |
+| Adaptive Learning | 272 | 13.4/mo | 59% | 142 |
+| Survey | 246 | 10.0/mo | 49% | 118 |
+| Learning Analytics | 261 | 9.5/mo | 44% | 111 |
+| Ethics | 333 | 15.2/mo | 55% | 101 |
+| Assessment | 356 | 14.8/mo | 50% | 92 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| benchmark | 56 | 1.31 |
-| evaluation | 371 | 1.17 |
-| framework | 549 | 1.15 |
-| human | 417 | 1.1 |
-| dataset | 114 | 1.07 |
-| autonomous | 29 | 1.06 |
-| analysis | 410 | 1.03 |
-| system | 805 | 1.01 |
+| benchmark | 54 | 1.36 |
+| evaluation | 347 | 1.18 |
+| framework | 514 | 1.16 |
+| autonomous | 29 | 1.14 |
+| human | 383 | 1.09 |
+| dataset | 107 | 1.08 |
+| analysis | 381 | 1.04 |
+| model | 594 | 1.02 |
 
 ### Top venues
 
@@ -297,7 +297,7 @@ Sources: **arXiv** 211 (10%).
 | `learning-analytics/theory` | 3 |
 | `assessment/application` | 4 |
 
-*Generated 2026-12 by `scripts/standard_stats.py`.*
+*Generated 2027-01 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 

@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
+**Generated:** 2027-01-01  
 **Corpus:** 2,171 papers across 8 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -29,14 +29,14 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Teacher Support | 237 | 189 | 37 | +411% | 80% | 15.8 |
-| Content Generation | 229 | 165 | 48 | +244% | 72% | 13.8 |
-| Intelligent Tutoring | 237 | 141 | 61 | +131% | 60% | 11.8 |
-| Adaptive Learning | 272 | 173 | 78 | +122% | 64% | 14.4 |
-| Ethics | 333 | 210 | 102 | +106% | 63% | 17.5 |
-| Survey | 246 | 129 | 68 | +90% | 52% | 10.8 |
-| Learning Analytics | 261 | 122 | 64 | +91% | 47% | 10.2 |
-| Assessment | 356 | 197 | 121 | +63% | 55% | 16.4 |
+| Teacher Support | 237 | 182 | 44 | +314% | 77% | 15.2 |
+| Content Generation | 229 | 159 | 54 | +194% | 69% | 13.2 |
+| Intelligent Tutoring | 237 | 133 | 66 | +102% | 56% | 11.1 |
+| Adaptive Learning | 272 | 161 | 88 | +83% | 59% | 13.4 |
+| Survey | 246 | 120 | 71 | +69% | 49% | 10.0 |
+| Learning Analytics | 261 | 114 | 68 | +68% | 44% | 9.5 |
+| Ethics | 333 | 183 | 125 | +46% | 55% | 15.2 |
+| Assessment | 356 | 177 | 124 | +43% | 50% | 14.8 |
 
 ---
 
