@@ -29129,6 +29129,143 @@
       ],
       "abstract": "This article examines the relationship between artificial intelligence (AI) and educational ethics, focusing on the challenges of algorithmic fairness, student data privacy, and educators' professional responsibilities. Through a contextual approach based on a literature review, this research identifies that the use of AI in the classroom has the potential to improve learning efficiency, but also raises complex ethical dilemmas. The analysis shows that ethical digital literacy and human involvement in AI-based decision-making are key to creating equitable and digitally civilized education. The use of AI to assess student performance or personalize learning can raise algorithmic fairness issues if the data used is unrepresentative or biased. Furthermore, the collection and use of students' personal data without clear transparency can limit their privacy, adding to the ethical challenges in education. Therefore, it is important to ensure that educators are involved in any AI-based decision-making process and are provided with a sound understanding of ethical and privacy practices. The integration of AI in education needs to be done carefully, to ensure that this technology is used to support, rather than replace, human-centered educational approaches.",
       "venue": "ENGGANG: Jurnal Pendidikan, Bahasa, Sastra, Seni, dan Budaya"
+    },
+    {
+      "title": "AI Study Partner with Personalized Learning using LLM, RAG, and Adaptive AI",
+      "date": "2026-12",
+      "url": "https://doi.org/10.65521/intjournalrecadvengtech.v15i1s.4903",
+      "category": "adaptive-learning",
+      "subcategory": "evaluation",
+      "authors": [
+        "Ayush Sathawane",
+        "Abhijit Sapkal",
+        "Piyush Bodele"
+      ],
+      "abstract": "While the digitization of education has made learning resources easily accessible, students often find it difficult to access accurate information, get guidance, and track their learning progress. Traditional learning systems do not provide the individual with relevant and appropriate learning material based on their understanding, pace of learning, and specific requirements, thereby hindering the process of holistic development. This project proposes an innovative AI Study Partner that uses LLM, RAG, and Adaptive AI to offer a learning experience that is personalized, informative, and engaging. The students can ask the model any question in natural language and upload study material for reference. Unlike traditional virtual assistants or chatbots, RAG helps the model to fetch the required information from the uploaded study material and offer accurate responses. Moreover, adaptive AI tracks the progress, learning patterns, and requirements of the individual to suggest relevant study material, quizzes, and topics for revision and help. Thus, the proposed solution would help individuals to learn smarter and faster with minimal effort and time. In conclusion, this project aims to offer a solution that can be helpful in better learning and personalization while helping to make education more accessible to individuals with a lower degree of accuracy. This project will demonstrate the capabilities of LLM, RAG, and Adaptive AI in providing a better learning experience.",
+      "venue": "International Journal Of Recent Advances in Engineering & Technology"
+    },
+    {
+      "title": "Transforming Education : A Survey on AI in Personalized Learning, Adaptive Assessment, and Future Innovations",
+      "date": "2025-01",
+      "url": "https://ijsrst.com/IJSRST25121244",
+      "category": "adaptive-learning",
+      "subcategory": "method",
+      "authors": [
+        "Patha Sathvika",
+        "Poola Shiva Ram",
+        "K. Ravikanth"
+      ],
+      "abstract": "Artificial Intelligence (AI) is transforming the education sector by making learning adaptive, adaptive testing a reality, and intelligent automation. AI-powered platforms assess students' performance data and adjust the topic of learning based on it to shift as per individual requirements, deviating from the conventional one-size-fits-all approach. Through the utilization of machine learning (ML), natural language processing (NLP), and analytics, AI enables personalized teaching to allow students to learn at their pace. Adaptive learning software and Intelligent Tutoring Systems (ITS) offer instant feedback to teachers so that they can pinpoint points of knowledge deficiency and intervene in an intensive manner. Artificial intelligence (AI)-powered assessment mechanisms improve tests to be more efficient and of higher quality through the use of automatic grading, written response grading, and competency-based learning support. Moreover, AI promotes inclusion through speech-to-text, real-time language translation, as well as disability tools for disabled students. Integration of AI in education comes with significant challenges ranging from data protection and algorithmic bias to infrastructural limitations in technology and pedagogical adaptability. It is critical to an AI-proof and fair integration of AI in education that these challenges are met. The other improvements in education from AI that lie ahead involve expanded AIauthored learning material, learning process gamification with active AR and VR tech, and additional advanced AI-supported student advising. With greater innovations in AI, there will be the likelihood to enhance students' engagement rate, automate administration activities, and create more balanced data-driven education. In this research, the role of AI towards education transformation is discussed with a focus on the need for",
+      "venue": "RePEc: Research Papers in Economics"
+    },
+    {
+      "title": "The Effect of the Project-Based Learning (PjBL) Model on Students’ Analytical Thinking Skills",
+      "date": "2026-06",
+      "url": "https://doi.org/10.63757/pjipp.v3i1.61",
+      "category": "learning-analytics",
+      "subcategory": "evaluation",
+      "authors": [
+        "M. Amris Parwandi",
+        "Septiana Dwi Utami",
+        "Titi Laily Hajiriah"
+      ],
+      "abstract": "Analytical thinking is a higher-order thinking skill required for understanding complex biological concepts, including the nervous system. This study aimed to examine the effect of Project-Based Learning (PjBL) on students’ analytical thinking skills. A quantitative approach was employed using a quasi-experimental method with a nonequivalent control group design. The sample was selected through purposive sampling and comprised 61 eleventh-grade students at SMAN 1 Gunungsari, including 30 students from class XI F as the experimental group and 31 students from class XI D as the control group. Data were collected using essay tests based on five indicators of analytical thinking skills, observation sheets, and documentation. The data were analyzed using the Shapiro–Wilk test to assess normality, Levene’s test to assess homogeneity of variance, the Mann–Whitney U test to examine differences between groups, and normalized gain (N-gain) analysis to determine the level of improvement. The mean score of the experimental group increased from 52.8 to 73.6, whereas that of the control group increased from 50.6 to 61.9. The Mann–Whitney U test yielded U = 64.500, Z = −5.925, and p < 0.001, indicating a significant difference between the two groups. The experimental group achieved an N-gain of 0.44, categorized as moderate, whereas the control group obtained an N-gain of 0.23, categorized as low. These findings indicate that PjBL resulted in significantly higher analytical thinking skills and greater improvement than conventional instruction in learning the nervous system.",
+      "venue": "PAIDAGOGIA: Jurnal Inovasi Pendidikan dan Pembelajaran"
+    },
+    {
+      "title": "รูปแบบชุมชนแห่งการเรียนรู้ทางวิชาชีพ (PLC) ร่วมกับการศึกษาชั้นเรียน (LS) เพื่อพัฒนาการจัดการเรียนรู้เชิงรุก (Active Learning) ที่ส่งเสริมความสามารถด้านการคิดวิเคราะห์สำหรับนักเรียนมัธยมศึกษาตอนต้น",
+      "date": "2025-12",
+      "url": "https://so01.tci-thaijo.org/index.php/journalgrdcru/article/view/279985",
+      "category": "learning-analytics",
+      "subcategory": "evaluation",
+      "authors": [
+        "Tassaneeporn Klinkaew",
+        "Supasita Yenok",
+        "Suthasinee Khaosamang"
+      ],
+      "abstract": "This research aimed to (1) develop a model of a Professional Learning Community (PLC) integrated with Lesson Study (LS) to enhance active learning instruction that promotes students’ analytical thinking abilities, and (2) evaluate the effectiveness of the PLC-LS model in two main aspects: 1) examining teachers’ competencies in designing and implementing active learning as well as their perceptions towards the model, and 2) investigating students’ analytical thinking abilities and their perspectives on the learning management process. The target group consisted of nine lower secondary school teachers in the science and mathematics learning areas and 65 lower secondary school students. The research instruments included: (1) an assessment form for evaluating teachers’ competencies in designing active learning lesson plans, (2) an assessment form for evaluating active learning implementation, (3) group-interview form for teachers, (4) group-interview form for students, and (5) focus group discussion. Data were analyzed using mean, standard deviation, and content analysis. The findings revealed that the developed PLC-LS model to enhance active learning instruction and students’ analytical thinking abilities comprised five key components: (1) principles, (2) objectives, (3) a three-step learning management process goal setting, lesson study, and evaluation, (4) assessment and evaluation, and (5) conditions and success factors, including administrative support, participants’ understanding of the model’s principles, and teachers’ strong commitment and sense of responsibility towards the process and objectives. The model was evaluated as highly appropriate (M=4.02, SD= 0.47). In terms of effectiveness, the study found that teachers were able to design active learning effectively. The overall performance in implementing active learning is at good level (M = 2.30), and teachers expressed positive opinions toward the use of the model. For the students, it was found that their analytical thinking abilities after participating in the learning activities was significantly higher than the 70 percent criterion at the .05 level. They also expressed positive opinions toward the active learning approach.",
+      "venue": "Chandrakasem Rajabhat University Journal of Graduate School"
+    },
+    {
+      "title": "การพัฒนาผลสัมฤทธิ์ทางการเรียนและความสามารถในการคิดวิเคราะห์ โจทย์ปัญหาคณิตศาสตร์ ด้วยการจัดการเรียนรู้โดยใช้รูปแบบ SSCS ร่วมกับเทคนิค TGT สำหรับนักเรียนชั้นประถมศึกษาปีที่ 5",
+      "date": "2026-12",
+      "url": "https://so05.tci-thaijo.org/index.php/Jrru/article/view/291283",
+      "category": "learning-analytics",
+      "subcategory": "method",
+      "authors": [
+        "Ananya Jankrajang",
+        "Phochet Thamsirikhwan",
+        "Tassanee Rodmunkhong"
+      ],
+      "abstract": "The purposes of this research were: 1) to compare the mathematics learning achievement of the fifth-grade students before and after being undergone through the SSCS model integrated with the TGT technique; 2) to compare the ability of analytical thinking on mathematical problem-solving of the fifth-grade students before and after being undergone through the SSCS model integrated with the TGT technique; and 3) to examine the students' satisfaction with the learning management using the SSCS model integrated with the TGT technique. The sample consisted of 28 Grade 5 students from Wat Ket Samosorn School, Bang Nam Priao District, Chachoengsao Province. selected by cluster random sampling. The research instruments included: 1) four mathematics lesson plans on the topic of percentage, 2) a twenty-question test on mathematics learning achievement, 3) a five-question test on mathematical problem-solving analytical thinking skills, and 4) a ten-question satisfaction questionnaire toward the learning management using the SSCS model integrated with the TGT technique. Data were analyzed through using mean, standard deviation, and a dependent samples t-test. The findings revealed that: 1) The mathematics learning achievement of the students after being undergone through the SSCS model integrated with the TGT technique was statistically significantly higher than that before learning at the .05 level. 2) The mathematical problem-solving analytical thinking skills of the students after being undergone through the SSCS model integrated with the TGT technique were statistically significantly higher than that before learning at the .05 level. 3) The students' satisfaction with the learning management using the SSCS model integrated with the TGT technique was at the highest level. ( = 4.68, SD =0.30)",
+      "venue": "Journal of Rajanagarindra"
+    },
+    {
+      "title": "การพัฒนาการจัดการเรียนรู้แบบสืบเสาะหาความรู้ 5 ขั้น (5E) เพื่อส่งเสริมการคิดวิเคราะห์ เรื่อง ภัยพิบัติทางธรรมชาติ ของนักเรียนชั้นมัธยมศึกษาปีที่ 4 โรงเรียนสตรีสิริเกศ จังหวัดศรีสะเกษ",
+      "date": "2026-12",
+      "url": "https://so18.tci-thaijo.org/index.php/edusskru/article/view/2291",
+      "category": "learning-analytics",
+      "subcategory": "method",
+      "authors": [
+        "Naphaphorn Aunphan",
+        "Naphatson Chanin",
+        "Chonthicha Rojanasang"
+      ],
+      "abstract": "The objectives of this research were: 1) to develop academic achievement using the 5E inquiry-based learning model, and 2) to enhance analytical thinking skills through the 5E inquiry-based learning model within the learning unit on Natural Disasters for Matthayomsuksa 4 students. The sample consisted of 39 Matthayomsuksa 4/7 students at Satri Siriket School, selected through purposive sampling. The research instruments comprised: 1) three 5E inquiry-based learning plans on natural disasters, 2) an academic achievement test, and 3) an analytical thinking skills assessment form. Data were analyzed using descriptive statistics, specifically mean and standard deviation. Hypothesis testing to compare pre-test and post-test mean scores was conducted using a dependent samples t-test. The research findings indicate that: 1) Students who participated in learning activities based on an inquiry-based approach—focused on the topic of natural disasters—demonstrated a statistically significant improvement in performance compared to their pre-instruction levels (p < 0.05). 2) Regarding analytical thinking skills—specifically analysis, making connections, and differentiation—students showed moderate average scores across all these areas following the 5E inquiry-based learning process. These results suggest that an inquiry-based approach can effectively enhance both academic achievement and students' analytical thinking skills. This empirical evidence provides educators with concrete strategies for designing geography-related learning activities. Furthermore, it offers policy recommendations for educational institutions to refine curricula and structure learning activities within the Social Studies, Religion, and Culture subject area, thereby effectively fostering analytical thinking skills across various grade levels.",
+      "venue": "Journal of Education and Human Development Sisaket Rajabhat University"
+    },
+    {
+      "title": "การพัฒนาการจัดการเรียนรู้โดยใช้การสร้างแบบจำลองทางคณิตศาสตร์ตามแนวคิดคณิตศาสตร์เชิงวิพากษ์ เพื่อส่งเสริมสมรรถนะด้านคุณลักษณะการเป็นผู้ประกอบการเพื่อสังคม เรื่อง เรขาคณิตวิเคราะห์ สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 4",
+      "date": "2026-12",
+      "url": "https://so01.tci-thaijo.org/index.php/cmujedu/article/view/289780",
+      "category": "learning-analytics",
+      "subcategory": "method",
+      "authors": [
+        "Siraprapa Phonkhun",
+        "Artorn Nokkaew"
+      ],
+      "abstract": "This classroom action research aimed to investigate learning management using mathematical modelling based on critical mathematics education on the topic of analytic geometry and to examine Grade 10 students’ social entrepreneurial orientation competencies, consisting of social innovation, social risk-taking, social proactivity, and social value orientation. The participants were 43 Grade 10 students. The research instruments included lesson plans, learning reflection forms, activity sheets, a social entrepreneurial orientation competency assessment, and students’ self-assessment forms. Qualitative data were analyzed using content analysis, while quantitative data were analyzed using descriptive statistics. The findings indicated that the learning management promoting social entrepreneurial orientation competencies was a seven-step mathematical modelling process based on critical mathematics education. The approach used the flood problem as a context of a social problem to stimulate students to pose questions concerning social justice. Students applied their knowledge of analytic geometry to construct mathematical models for designing a support system and identifying flood-prone areas. Classroom activities also incorporated dialogic discussions that encouraged critical reflection while acknowledging the uncertainty of mathematical solutions in social contexts. These activities promoted students’ willingness to make decisions under conditions of uncertainty, accept social risks, and emphasize social value creation by prioritizing assistance for vulnerable groups based on necessity and fairness. Furthermore, students demonstrated continuous development throughout the three action research cycles. Following the intervention, most students achieved good to very good levels of social entrepreneurial orientation competency, and their mean self-assessment score increased from 1.97, which was at the fair level, to 3.10, which was at the good level. Among the four competency dimensions, social proactivity showed the greatest improvement.",
+      "venue": "Journal of Inclusive and Innovative Education"
+    },
+    {
+      "title": "Perceived AI ethics and motivated learning behaviour in higher education: development and validation of the artificial intelligence ethics in education scale (AIEES)",
+      "date": "2026-12",
+      "url": "https://doi.org/10.1080/2331186x.2026.2784567",
+      "category": "ethics",
+      "subcategory": "method",
+      "authors": [
+        "Vrinda Acharya",
+        "Venisha Jenifer Dmello",
+        "Princia Nikitha Dias"
+      ],
+      "abstract": "Growing use of artificial intelligence (AI) in higher education raises ethical concerns among students. Existing scales assess related constructs such as AI reflection, awareness, ethics attitudes, and integrity in academic work. Yet, within the education-focused measures, we did not identify a scale that integrate students’ assessment of AI tools used for academic study with their expectations concerning accountability. Drawing on prior literature, the present study developed and validated the Artificial Intelligence Ethics in Education Scale (AIEES), which is intended to assess students’ perceptions of ethical AI use in higher education, with AI-assisted feedback as a motivating application. Adopting a multistage psychometric scale development framework, the study executed four sequential phases: item generation, expert content validation, exploratory principal component analysis, and partial least squares structural equation modelling. Data were collected from higher education students across various universities in India. The study identified a higher-order construct with four dimensions: fairness, accountability, privacy, and reliability and transparency. The AIEES was positively associated with motivated learning behaviour, which provides evidence of nomological validity for the scale. The findings provide a validated measure of students’ perceptions of ethical AI use in academic study; its suitability for AI-assisted feedback settings requires further testing.",
+      "venue": "Cogent Education"
+    },
+    {
+      "title": "From AI Literacy to Demonstrated Competence: A Review of Assessment Methods for Teachers’ Generative AI Skills",
+      "date": "2026-12",
+      "url": "https://doi.org/10.64643/jatir.141488",
+      "category": "survey",
+      "subcategory": "method",
+      "authors": [
+        "Manpreet Kaur"
+      ],
+      "abstract": "Generative artificial intelligence (GenAI) is increasingly used by teachers for lesson planning, content creation, feedback and academic support. Although many educators are familiar with AI tools, familiarity does not necessarily establish that they can use these systems accurately, ethically and effectively in teaching. This narrative review examines the distinction between AI literacy and demonstrated professional competence, compares methods for assessing teachers’ GenAI skills, and outlines practical recommendations for teacher education. The discussion draws on the supplied teacher-assessment manuscript and related publications covering higher education and responsible AI applications in other fields. Self-report surveys are useful for identifying training needs, but performance tasks, verification exercises, portfolios and classroom observation are needed to assess practical judgment. A simple six-domain assessment framework is proposed, including tool selection, prompting, fact-checking, pedagogical adaptation, assessment integrity and ethical practice. The review concludes that teacher competence should be assessed through observable actions and validated scoring procedures rather than confidence alone. The article is a narrative review, not a completed systematic or PRISMA review.",
+      "venue": ""
+    },
+    {
+      "title": "Exploring the Concept of Explainable AI and Developing Information Governance Standards for Enhancing Trust and Transparency in Handling Customer Data",
+      "date": "2024-06",
+      "url": "https://doi.org/10.9734/jerr/2024/v26i71206",
+      "category": "survey",
+      "subcategory": "method",
+      "authors": [
+        "Omobolaji Olufunmilayo Olateju",
+        "Samuel Ufom Okon",
+        "Oluwaseun Oladeji Olaniyi"
+      ],
+      "abstract": "The increasing integration of Artificial Intelligence (AI) systems in diverse sectors has raised concerns regarding transparency, trust, and ethical data handling. This study investigates the impact of Explainable AI (XAI) models and robust information governance standards on enhancing trust, transparency, and ethical use of customer data. A mixed-methods approach was employed, combining a comprehensive literature review with a survey of 342 respondents across various industries. The findings reveal that the implementation of XAI significantly increases user trust in AI systems compared to black-box models. Additionally, a strong positive correlation was found between XAI adoption and the ethical use of customer data, highlighting the importance of transparency frameworks and governance mechanisms. Furthermore, the study underscores the critical role of user education in fostering trust and facilitating informed decision-making regarding AI interactions. The results emphasize the need for organizations to prioritize the integration of XAI techniques, establish robust information governance frameworks, invest in user education, and foster a culture of transparency and ethical data use. These recommendations provide a roadmap for organizations to harness the benefits of AI while mitigating potential risks and ensuring responsible and trustworthy AI practices.",
+      "venue": "Journal of Engineering Research and Reports"
     }
   ]
 }

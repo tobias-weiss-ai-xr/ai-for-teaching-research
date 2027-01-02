@@ -220,7 +220,7 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2171 papers** across **8 categories**.  
+**2181 papers** across **8 categories**.  
 Sources: **arXiv** 211 (10%).  
 
 ### Top categories
@@ -228,10 +228,10 @@ Sources: **arXiv** 211 (10%).
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | assessment | **356** | 177 | ████████████ |
-| ethics | **333** | 183 | ███████████░ |
-| adaptive-learning | **272** | 161 | █████████░░░ |
-| learning-analytics | **261** | 114 | █████████░░░ |
-| survey | **246** | 120 | ████████░░░░ |
+| ethics | **334** | 184 | ███████████░ |
+| adaptive-learning | **274** | 162 | █████████░░░ |
+| learning-analytics | **266** | 118 | █████████░░░ |
+| survey | **248** | 121 | ████████░░░░ |
 | intelligent-tutoring | **237** | 133 | ████████░░░░ |
 | teacher-support | **237** | 182 | ████████░░░░ |
 | content-generation | **229** | 159 | ████████░░░░ |
@@ -242,9 +242,9 @@ Sources: **arXiv** 211 (10%).
 |------|--------|-|
 | 2022 | 2 | █░░░░░░░░░░░ |
 | 2023 | 14 | █░░░░░░░░░░░ |
-| 2024 | 286 | ███░░░░░░░░░ |
-| 2025 | 640 | ██████░░░░░░ |
-| 2026 | 1229 | ████████████ |
+| 2024 | 287 | ███░░░░░░░░░ |
+| 2025 | 642 | ██████░░░░░░ |
+| 2026 | 1236 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -253,10 +253,10 @@ Sources: **arXiv** 211 (10%).
 | Teacher Support | 237 | 15.2/mo | 77% | 390 |
 | Content Generation | 229 | 13.2/mo | 69% | 264 |
 | Intelligent Tutoring | 237 | 11.1/mo | 56% | 158 |
-| Adaptive Learning | 272 | 13.4/mo | 59% | 142 |
-| Survey | 246 | 10.0/mo | 49% | 118 |
-| Learning Analytics | 261 | 9.5/mo | 44% | 111 |
-| Ethics | 333 | 15.2/mo | 55% | 101 |
+| Adaptive Learning | 274 | 13.5/mo | 59% | 141 |
+| Survey | 248 | 10.1/mo | 49% | 119 |
+| Learning Analytics | 266 | 9.8/mo | 44% | 115 |
+| Ethics | 334 | 15.3/mo | 55% | 102 |
 | Assessment | 356 | 14.8/mo | 50% | 92 |
 
 ### Trending keywords
@@ -265,12 +265,12 @@ Sources: **arXiv** 211 (10%).
 |---------|--------|-------|
 | benchmark | 54 | 1.36 |
 | evaluation | 347 | 1.18 |
-| framework | 514 | 1.16 |
+| framework | 516 | 1.16 |
 | autonomous | 29 | 1.14 |
 | human | 383 | 1.09 |
 | dataset | 107 | 1.08 |
-| analysis | 381 | 1.04 |
-| model | 594 | 1.02 |
+| analysis | 385 | 1.04 |
+| model | 600 | 1.02 |
 
 ### Top venues
 
